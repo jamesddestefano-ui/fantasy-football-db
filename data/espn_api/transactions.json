@@ -1,13 +1,13 @@
 {
  "league": "mongo",
- "observed_at": "2026-11-28T21:02:15Z",
+ "observed_at": "2026-11-29T19:10:14Z",
  "season": 2026,
  "authority": "ESPN transaction log (read-only). Completed (EXECUTED) rows are ownership evidence; ingest into data/imports is a separate reviewed step.",
  "raw_type_counts": {
   "DRAFT": 192,
-  "FREEAGENT": 141,
+  "FREEAGENT": 142,
   "FUTURE_ROSTER": 42,
-  "ROSTER": 602,
+  "ROSTER": 606,
   "TRADE_DECLINE": 1,
   "TRADE_PROPOSAL": 6,
   "WAIVER": 245
@@ -11996,6 +11996,38 @@
     }
    ],
    "drops": []
+  },
+  {
+   "id": "aa885eb3-9576-442b-b073-1f50a81e3ac7",
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "team_id": 6,
+   "team": "T.N.T",
+   "bid": 0,
+   "scoring_period": 12,
+   "processed_at": "2026-11-29T17:54:11Z",
+   "adds": [
+    {
+     "type": "ADD",
+     "espn_id": "2576925",
+     "name": "Darren Waller",
+     "position": "TE",
+     "nfl_team": "CAR",
+     "from_team_id": 0,
+     "to_team_id": 6
+    }
+   ],
+   "drops": [
+    {
+     "type": "DROP",
+     "espn_id": "2991662",
+     "name": "Mack Hollins",
+     "position": "WR",
+     "nfl_team": "NE",
+     "from_team_id": 6,
+     "to_team_id": 0
+    }
+   ]
   }
  ]
 }
