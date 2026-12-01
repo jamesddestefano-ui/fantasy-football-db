@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-11-28T10:30:01-05:00",
+  "generated_at": "2026-12-01T10:46:41-05:00",
   "schema_version": 1,
   "system": "PRIME_MONGO_FANTASY_WATCH",
   "season": 2026,
   "total_decisions": 37,
-  "reviewed_decisions": 32,
-  "pending_decisions": 5,
-  "wins": 14,
+  "reviewed_decisions": 37,
+  "pending_decisions": 0,
+  "wins": 16,
   "losses": 5,
-  "neutral": 13,
+  "neutral": 16,
   "outcome_grade_distribution": {
     "A": 3,
-    "B": 11,
-    "C": 13,
+    "B": 13,
+    "C": 16,
     "D": 5
   },
   "process_grade_distribution": {
     "A": 2,
-    "B": 23,
+    "B": 28,
     "C": 7
   },
   "confidence_calibration": {
@@ -30,17 +30,17 @@
     },
     "2": {
       "count": 12,
-      "success_rate": 0.455,
-      "average_outcome_grade": 2.545,
-      "average_process_grade": 2.636,
-      "reviewed_count": 11
+      "success_rate": 0.5,
+      "average_outcome_grade": 2.583,
+      "average_process_grade": 2.667,
+      "reviewed_count": 12
     },
     "3": {
       "count": 20,
-      "success_rate": 0.375,
-      "average_outcome_grade": 2.188,
-      "average_process_grade": 2.938,
-      "reviewed_count": 16
+      "success_rate": 0.35,
+      "average_outcome_grade": 2.2,
+      "average_process_grade": 2.95,
+      "reviewed_count": 20
     },
     "4": {
       "count": 5,
@@ -60,10 +60,10 @@
   "decision_type_performance": {
     "ADD": {
       "count": 15,
-      "success_rate": 0.5,
-      "average_outcome_grade": 2.417,
-      "average_process_grade": 2.75,
-      "reviewed_count": 12
+      "success_rate": 0.4,
+      "average_outcome_grade": 2.333,
+      "average_process_grade": 2.8,
+      "reviewed_count": 15
     },
     "INJURY_CONTINGENCY": {
       "count": 6,
@@ -74,10 +74,10 @@
     },
     "START_SIT": {
       "count": 11,
-      "success_rate": 0.222,
-      "average_outcome_grade": 2.111,
-      "average_process_grade": 2.667,
-      "reviewed_count": 9
+      "success_rate": 0.364,
+      "average_outcome_grade": 2.273,
+      "average_process_grade": 2.727,
+      "reviewed_count": 11
     },
     "STREAM": {
       "count": 5,
@@ -130,21 +130,21 @@
     },
     "4-7 team: spend now, FAAB is worthless if eliminated": {
       "count": 1,
-      "success_rate": null,
-      "average_outcome_grade": null,
-      "average_process_grade": null,
-      "reviewed_count": 0,
-      "false_positive_rate": null,
+      "success_rate": 0.0,
+      "average_outcome_grade": 2.0,
+      "average_process_grade": 3.0,
+      "reviewed_count": 1,
+      "false_positive_rate": 0.0,
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
     "All of James's other WRs have already played (Thu/Fri games), so a $0 Monday-night WR is the only fill": {
       "count": 1,
-      "success_rate": null,
-      "average_outcome_grade": null,
-      "average_process_grade": null,
-      "reviewed_count": 0,
-      "false_positive_rate": null,
+      "success_rate": 1.0,
+      "average_outcome_grade": 3.0,
+      "average_process_grade": 3.0,
+      "reviewed_count": 1,
+      "false_positive_rate": 0.0,
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
@@ -200,21 +200,21 @@
     },
     "Bijan and Sampson return from bye - +19.4 ESPN over Black/Ekeler": {
       "count": 1,
-      "success_rate": null,
-      "average_outcome_grade": null,
-      "average_process_grade": null,
-      "reviewed_count": 0,
-      "false_positive_rate": null,
+      "success_rate": 1.0,
+      "average_outcome_grade": 3.0,
+      "average_process_grade": 3.0,
+      "reviewed_count": 1,
+      "false_positive_rate": 0.0,
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
     "Bijan and Sampson still benched on ESPN": {
       "count": 1,
-      "success_rate": null,
-      "average_outcome_grade": null,
-      "average_process_grade": null,
-      "reviewed_count": 0,
-      "false_positive_rate": null,
+      "success_rate": 0.0,
+      "average_outcome_grade": 2.0,
+      "average_process_grade": 3.0,
+      "reviewed_count": 1,
+      "false_positive_rate": 0.0,
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
@@ -270,11 +270,11 @@
     },
     "Commanders top ESPN D/ST projection in the pool (+1.6 over Jets)": {
       "count": 1,
-      "success_rate": null,
-      "average_outcome_grade": null,
-      "average_process_grade": null,
-      "reviewed_count": 0,
-      "false_positive_rate": null,
+      "success_rate": 0.0,
+      "average_outcome_grade": 2.0,
+      "average_process_grade": 3.0,
+      "reviewed_count": 1,
+      "false_positive_rate": 0.0,
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
@@ -310,11 +310,11 @@
     },
     "Darnold is the 4th QB, injured and uncertain - cleanest drop": {
       "count": 1,
-      "success_rate": null,
-      "average_outcome_grade": null,
-      "average_process_grade": null,
-      "reviewed_count": 0,
-      "false_positive_rate": null,
+      "success_rate": 0.0,
+      "average_outcome_grade": 2.0,
+      "average_process_grade": 3.0,
+      "reviewed_count": 1,
+      "false_positive_rate": 0.0,
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
@@ -460,11 +460,11 @@
     },
     "Flournoy edges Downs on both sources": {
       "count": 1,
-      "success_rate": null,
-      "average_outcome_grade": null,
-      "average_process_grade": null,
-      "reviewed_count": 0,
-      "false_positive_rate": null,
+      "success_rate": 1.0,
+      "average_outcome_grade": 3.0,
+      "average_process_grade": 3.0,
+      "reviewed_count": 1,
+      "false_positive_rate": 0.0,
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
@@ -510,11 +510,11 @@
     },
     "Giants backup is NFL.com's top stream": {
       "count": 1,
-      "success_rate": null,
-      "average_outcome_grade": null,
-      "average_process_grade": null,
-      "reviewed_count": 0,
-      "false_positive_rate": null,
+      "success_rate": 0.0,
+      "average_outcome_grade": 2.0,
+      "average_process_grade": 3.0,
+      "reviewed_count": 1,
+      "false_positive_rate": 0.0,
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
@@ -650,11 +650,11 @@
     },
     "McMillan limited Friday with optimistic coach comments - likely plays": {
       "count": 1,
-      "success_rate": null,
-      "average_outcome_grade": null,
-      "average_process_grade": null,
-      "reviewed_count": 0,
-      "false_positive_rate": null,
+      "success_rate": 1.0,
+      "average_outcome_grade": 3.0,
+      "average_process_grade": 3.0,
+      "reviewed_count": 1,
+      "false_positive_rate": 0.0,
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
@@ -700,11 +700,11 @@
     },
     "Okonkwo leads Freiermuth on both sources": {
       "count": 1,
-      "success_rate": null,
-      "average_outcome_grade": null,
-      "average_process_grade": null,
-      "reviewed_count": 0,
-      "false_positive_rate": null,
+      "success_rate": 1.0,
+      "average_outcome_grade": 3.0,
+      "average_process_grade": 3.0,
+      "reviewed_count": 1,
+      "false_positive_rate": 0.0,
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
@@ -770,11 +770,11 @@
     },
     "Raiders defense bottom-5 vs QBs; rushing floor": {
       "count": 1,
-      "success_rate": null,
-      "average_outcome_grade": null,
-      "average_process_grade": null,
-      "reviewed_count": 0,
-      "false_positive_rate": null,
+      "success_rate": 0.0,
+      "average_outcome_grade": 2.0,
+      "average_process_grade": 3.0,
+      "reviewed_count": 1,
+      "false_positive_rate": 0.0,
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
@@ -830,21 +830,21 @@
     },
     "Tez Johnson is the top-projected ESPN free-agent WR playing Monday (6.43)": {
       "count": 1,
-      "success_rate": null,
-      "average_outcome_grade": null,
-      "average_process_grade": null,
-      "reviewed_count": 0,
-      "false_positive_rate": null,
+      "success_rate": 1.0,
+      "average_outcome_grade": 3.0,
+      "average_process_grade": 3.0,
+      "reviewed_count": 1,
+      "false_positive_rate": 0.0,
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
     "Two independent waiver columns name Commanders a top stream": {
       "count": 1,
-      "success_rate": null,
-      "average_outcome_grade": null,
-      "average_process_grade": null,
-      "reviewed_count": 0,
-      "false_positive_rate": null,
+      "success_rate": 0.0,
+      "average_outcome_grade": 2.0,
+      "average_process_grade": 3.0,
+      "reviewed_count": 1,
+      "false_positive_rate": 0.0,
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
@@ -860,31 +860,31 @@
     },
     "Watson beats Mendoza by 4.4 ESPN / 4.3 FP and is consensus streamer #1-2": {
       "count": 1,
-      "success_rate": null,
-      "average_outcome_grade": null,
-      "average_process_grade": null,
-      "reviewed_count": 0,
-      "false_positive_rate": null,
+      "success_rate": 0.0,
+      "average_outcome_grade": 2.0,
+      "average_process_grade": 3.0,
+      "reviewed_count": 1,
+      "false_positive_rate": 0.0,
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
     "Watson is free - no FAAB cost": {
       "count": 1,
-      "success_rate": null,
-      "average_outcome_grade": null,
-      "average_process_grade": null,
-      "reviewed_count": 0,
-      "false_positive_rate": null,
+      "success_rate": 0.0,
+      "average_outcome_grade": 2.0,
+      "average_process_grade": 3.0,
+      "reviewed_count": 1,
+      "false_positive_rate": 0.0,
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
     "Watson leads every QB on James's roster on both sources": {
       "count": 1,
-      "success_rate": null,
-      "average_outcome_grade": null,
-      "average_process_grade": null,
-      "reviewed_count": 0,
-      "false_positive_rate": null,
+      "success_rate": 0.0,
+      "average_outcome_grade": 2.0,
+      "average_process_grade": 3.0,
+      "reviewed_count": 1,
+      "false_positive_rate": 0.0,
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
@@ -1170,46 +1170,47 @@
     }
   },
   "major_error_counts": {
-    "PROCESS_GOOD_VARIANCE_BAD": 6,
+    "PROCESS_GOOD_VARIANCE_BAD": 7,
     "MATCHUP_OVERWEIGHTED": 5,
-    "FAAB_OVERPAY": 3,
-    "START_SIT_ERROR": 3,
+    "FAAB_OVERPAY": 4,
+    "START_SIT_ERROR": 4,
     "INJURY_MISREAD": 2,
-    "NEWS_REACTION_TOO_SLOW": 1
+    "NEWS_REACTION_TOO_SLOW": 1,
+    "FAAB_UNDERBID": 1
   },
   "timing_failures": 1,
   "data_quality_failures": 0,
   "user_action_performance": {
     "followed": {
-      "count": 21,
-      "success_rate": 0.476,
-      "average_outcome_grade": 2.476,
-      "average_process_grade": 2.905,
-      "reviewed_count": 21
+      "count": 23,
+      "success_rate": 0.522,
+      "average_outcome_grade": 2.522,
+      "average_process_grade": 2.913,
+      "reviewed_count": 23
     },
     "ignored": {
-      "count": 5,
-      "success_rate": 0.4,
-      "average_outcome_grade": 2.2,
-      "average_process_grade": 2.4,
-      "reviewed_count": 5
-    },
-    "overrode": {
       "count": 6,
       "success_rate": 0.333,
       "average_outcome_grade": 2.167,
-      "average_process_grade": 3.0,
+      "average_process_grade": 2.5,
       "reviewed_count": 6
+    },
+    "overrode": {
+      "count": 8,
+      "success_rate": 0.25,
+      "average_outcome_grade": 2.125,
+      "average_process_grade": 3.0,
+      "reviewed_count": 8
     }
   },
   "mongo_outcome_metrics": {
-    "reviewed_decisions": 32,
-    "actual_acquisitions": 15,
+    "reviewed_decisions": 37,
+    "actual_acquisitions": 18,
     "tracked_value_count": {
-      "recommended_faab": 17,
-      "actual_faab_cost": 16,
-      "winning_faab": 5,
-      "next_highest_bid": 3,
+      "recommended_faab": 20,
+      "actual_faab_cost": 19,
+      "winning_faab": 6,
+      "next_highest_bid": 4,
       "faab_saved_or_overspent": 2,
       "points_added_above_replacement": 1,
       "starter_bench_differential": 0,
@@ -1217,9 +1218,9 @@
       "roster_value_improvement": 0
     },
     "averages": {
-      "recommended_faab": 1.882,
-      "actual_faab_cost": 2.188,
-      "winning_faab": 4.4,
+      "recommended_faab": 2.1,
+      "actual_faab_cost": 1.842,
+      "winning_faab": 4.5,
       "next_highest_bid": 3.0,
       "faab_saved_or_overspent": 0.5,
       "points_added_above_replacement": 0.0,
@@ -1242,7 +1243,7 @@
     "misleading_pulses": 0,
     "too_late_pulses": 0,
     "usefulness_grade_distribution": {
-      "ACCURATE_NOT_ACTIONABLE": 4,
+      "ACCURATE_NOT_ACTIONABLE": 5,
       "DUPLICATIVE": 1,
       "USEFUL": 4
     },
@@ -1251,11 +1252,12 @@
         "count": 2,
         "success_rate": 1.0,
         "average_outcome_grade": 3.0,
-        "average_process_grade": 4.0,
-        "reviewed_count": 1,
+        "average_process_grade": 3.5,
+        "reviewed_count": 2,
         "used_count": 2,
         "changed_decision_count": 0,
         "usefulness_grade_distribution": {
+          "ACCURATE_NOT_ACTIONABLE": 1,
           "USEFUL": 1
         }
       },
@@ -1279,11 +1281,12 @@
         "count": 2,
         "success_rate": 1.0,
         "average_outcome_grade": 3.0,
-        "average_process_grade": 4.0,
-        "reviewed_count": 1,
+        "average_process_grade": 3.5,
+        "reviewed_count": 2,
         "used_count": 2,
         "changed_decision_count": 0,
         "usefulness_grade_distribution": {
+          "ACCURATE_NOT_ACTIONABLE": 1,
           "USEFUL": 1
         }
       },
@@ -1306,10 +1309,10 @@
   "system_performance": {
     "CLAUDE_MONGO_BRAIN": {
       "count": 31,
-      "success_rate": 0.423,
-      "average_outcome_grade": 2.346,
-      "average_process_grade": 2.808,
-      "reviewed_count": 26
+      "success_rate": 0.419,
+      "average_outcome_grade": 2.355,
+      "average_process_grade": 2.839,
+      "reviewed_count": 31
     },
     "PRIME_MONGO_FANTASY_WATCH": {
       "count": 6,
