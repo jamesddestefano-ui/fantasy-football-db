@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-01T10:46:41-05:00",
+  "generated_at": "2026-12-01T11:19:17-05:00",
   "schema_version": 1,
   "system": "PRIME_MONGO_FANTASY_WATCH",
   "season": 2026,
-  "total_decisions": 37,
+  "total_decisions": 40,
   "reviewed_decisions": 37,
-  "pending_decisions": 0,
+  "pending_decisions": 3,
   "wins": 16,
   "losses": 5,
   "neutral": 16,
@@ -29,14 +29,14 @@
       "reviewed_count": 0
     },
     "2": {
-      "count": 12,
+      "count": 14,
       "success_rate": 0.5,
       "average_outcome_grade": 2.583,
       "average_process_grade": 2.667,
       "reviewed_count": 12
     },
     "3": {
-      "count": 20,
+      "count": 21,
       "success_rate": 0.35,
       "average_outcome_grade": 2.2,
       "average_process_grade": 2.95,
@@ -72,6 +72,13 @@
       "average_process_grade": 3.0,
       "reviewed_count": 6
     },
+    "LINEUP": {
+      "count": 1,
+      "success_rate": null,
+      "average_outcome_grade": null,
+      "average_process_grade": null,
+      "reviewed_count": 0
+    },
     "START_SIT": {
       "count": 11,
       "success_rate": 0.364,
@@ -85,6 +92,13 @@
       "average_outcome_grade": 2.6,
       "average_process_grade": 3.2,
       "reviewed_count": 5
+    },
+    "WAIVER_CLAIM": {
+      "count": 2,
+      "success_rate": null,
+      "average_outcome_grade": null,
+      "average_process_grade": null,
+      "reviewed_count": 0
     }
   },
   "signal_performance": {
@@ -318,6 +332,16 @@
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
+    "Darnold is the only QB with a game (Watson out, Mendoza bye)": {
+      "count": 1,
+      "success_rate": null,
+      "average_outcome_grade": null,
+      "average_process_grade": null,
+      "reviewed_count": 0,
+      "false_positive_rate": null,
+      "false_negative_rate": null,
+      "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
+    },
     "Demercado backup covers a Montgomery absence Thursday": {
       "count": 1,
       "success_rate": 1.0,
@@ -428,6 +452,26 @@
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
+    "FAAB has little value after Week 14 at 4-8; $12 still leaves $15": {
+      "count": 1,
+      "success_rate": null,
+      "average_outcome_grade": null,
+      "average_process_grade": null,
+      "reviewed_count": 0,
+      "false_positive_rate": null,
+      "false_negative_rate": null,
+      "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
+    },
+    "FLEX ranking all eligible: Burden > Ekeler ~ Sampson > Downs > Black > Flournoy > Freiermuth": {
+      "count": 1,
+      "success_rate": null,
+      "average_outcome_grade": null,
+      "average_process_grade": null,
+      "reviewed_count": 0,
+      "false_positive_rate": null,
+      "false_negative_rate": null,
+      "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
+    },
     "Favorable QB schedule ahead; can be the QB through Week 14 over Mendoza/Darnold": {
       "count": 1,
       "success_rate": 1.0,
@@ -488,6 +532,16 @@
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
+    "Flournoy scored 0.0 and 0.0-ish last two weeks; benched": {
+      "count": 1,
+      "success_rate": null,
+      "average_outcome_grade": null,
+      "average_process_grade": null,
+      "reviewed_count": 0,
+      "false_positive_rate": null,
+      "false_negative_rate": null,
+      "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
+    },
     "Four starters on bye - every open slot must be refilled": {
       "count": 1,
       "success_rate": 0.0,
@@ -525,6 +579,26 @@
       "average_process_grade": 3.0,
       "reviewed_count": 1,
       "false_positive_rate": 0.0,
+      "false_negative_rate": null,
+      "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
+    },
+    "James is the underdog by ~23 on current slots and 4-8 - needs upside, not floor": {
+      "count": 1,
+      "success_rate": null,
+      "average_outcome_grade": null,
+      "average_process_grade": null,
+      "reviewed_count": 0,
+      "false_positive_rate": null,
+      "false_negative_rate": null,
+      "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
+    },
+    "Jets D/ST is on bye and dead weight this week": {
+      "count": 1,
+      "success_rate": null,
+      "average_outcome_grade": null,
+      "average_process_grade": null,
+      "reviewed_count": 0,
+      "false_positive_rate": null,
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
@@ -818,6 +892,16 @@
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
+    "Shipley is the only waiver RB with a lead-back path for both remaining regular-season weeks (ARI, IND)": {
+      "count": 1,
+      "success_rate": null,
+      "average_outcome_grade": null,
+      "average_process_grade": null,
+      "reviewed_count": 0,
+      "false_positive_rate": null,
+      "false_negative_rate": null,
+      "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
+    },
     "Taylor injury creates TE risk": {
       "count": 1,
       "success_rate": 0.0,
@@ -838,6 +922,16 @@
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
+    "Top ESPN D/ST projection in the pool": {
+      "count": 1,
+      "success_rate": null,
+      "average_outcome_grade": null,
+      "average_process_grade": null,
+      "reviewed_count": 0,
+      "false_positive_rate": null,
+      "false_negative_rate": null,
+      "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
+    },
     "Two independent waiver columns name Commanders a top stream": {
       "count": 1,
       "success_rate": 0.0,
@@ -845,6 +939,16 @@
       "average_process_grade": 3.0,
       "reviewed_count": 1,
       "false_positive_rate": 0.0,
+      "false_negative_rate": null,
+      "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
+    },
+    "Two-week value: at ARI then vs IND, versus Packers vs BUF in Wk14": {
+      "count": 1,
+      "success_rate": null,
+      "average_outcome_grade": null,
+      "average_process_grade": null,
+      "reviewed_count": 0,
+      "false_positive_rate": null,
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
@@ -865,6 +969,16 @@
       "average_process_grade": 3.0,
       "reviewed_count": 1,
       "false_positive_rate": 0.0,
+      "false_negative_rate": null,
+      "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
+    },
+    "Watson is dead roster weight (season-ending)": {
+      "count": 1,
+      "success_rate": null,
+      "average_outcome_grade": null,
+      "average_process_grade": null,
+      "reviewed_count": 0,
+      "false_positive_rate": null,
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
@@ -1230,15 +1344,15 @@
     }
   },
   "nfl_pulse_performance": {
-    "pulses_considered": 10,
-    "pulses_used": 9,
+    "pulses_considered": 11,
+    "pulses_used": 10,
     "pulses_rejected": 1,
-    "decision_lineages_considered": 10,
-    "decision_lineages_used": 9,
+    "decision_lineages_considered": 12,
+    "decision_lineages_used": 11,
     "actions_changed_by_pulse": 5,
     "successful_actions_changed_by_pulse": 2,
     "unsuccessful_actions_changed_by_pulse": 0,
-    "average_information_lead_time_minutes": 681.222,
+    "average_information_lead_time_minutes": 615.364,
     "highly_useful_pulses": 0,
     "misleading_pulses": 0,
     "too_late_pulses": 0,
@@ -1249,12 +1363,12 @@
     },
     "pulse_category_performance": {
       "INJURY_DESIGNATION": {
-        "count": 2,
+        "count": 4,
         "success_rate": 1.0,
         "average_outcome_grade": 3.0,
         "average_process_grade": 3.5,
         "reviewed_count": 2,
-        "used_count": 2,
+        "used_count": 4,
         "changed_decision_count": 0,
         "usefulness_grade_distribution": {
           "ACCURATE_NOT_ACTIONABLE": 1,
@@ -1278,12 +1392,12 @@
     },
     "pulse_source_performance": {
       "Grok Pulse overnight": {
-        "count": 2,
+        "count": 4,
         "success_rate": 1.0,
         "average_outcome_grade": 3.0,
         "average_process_grade": 3.5,
         "reviewed_count": 2,
-        "used_count": 2,
+        "used_count": 4,
         "changed_decision_count": 0,
         "usefulness_grade_distribution": {
           "ACCURATE_NOT_ACTIONABLE": 1,
@@ -1308,7 +1422,7 @@
   },
   "system_performance": {
     "CLAUDE_MONGO_BRAIN": {
-      "count": 31,
+      "count": 34,
       "success_rate": 0.419,
       "average_outcome_grade": 2.355,
       "average_process_grade": 2.839,
