@@ -1,4 +1,4 @@
-# Mongo FAAB market (as of 2026-12-02T08:52:47Z)
+# Mongo FAAB market (as of 2026-12-02T11:52:29Z)
 
 _What Mongo managers actually pay. Use for bid sizing; never availability._
 
@@ -8,26 +8,26 @@ _What Mongo managers actually pay. Use for bid sizing; never availability._
 |---|---|---|
 | Joe's Finest Team (JFT) | $100 | $0 |
 | Geno Smith (GENO) | $94 | $6 |
-| DeVonta Be Kidding Me (ME) | $82 | $18 |
-| Horton (CCT) | $78 | $22 |
-| Bills Mafia (BM) | $70 | $30 |
+| Horton (CCT) | $71 | $29 |
+| DeVonta Be Kidding Me (ME) | $71 | $29 |
+| Bills Mafia (BM) | $69 | $31 |
 | $Cmoney$ (C$) | $61 | $39 |
 | I Loveland Rice Krispies (AAGD) | $30 | $70 |
-| Justmyluck3 (J3) | $30 | $70 |
 | Tom Brady of Ass (JDD) | $27 | $73 |
-| T.N.T (FFT) | $25 | $75 |
-| You're a JaGoff (PbP) | $22 | $78 |
+| Justmyluck3 (J3) | $24 | $76 |
 | SHOWSTOPPERS (BE3) | $22 | $78 |
+| You're a JaGoff (PbP) | $19 | $81 |
+| T.N.T (FFT) | $16 | $84 |
 
 ## Winning bids by position (paid claims)
 
 | Pos | Claims | Paid | Median | 75th % | Max |
 |---|---|---|---|---|---|
-| D/ST | 24 | 24 | $3 | $3.2 | $7 |
+| D/ST | 26 | 26 | $3 | $3 | $7 |
 | QB | 18 | 18 | $2.5 | $7.2 | $13 |
-| RB | 24 | 24 | $6.5 | $13.2 | $23 |
-| TE | 14 | 14 | $3 | $6 | $9 |
-| WR | 28 | 28 | $4.5 | $8 | $19 |
+| RB | 25 | 25 | $7 | $13 | $23 |
+| TE | 15 | 15 | $3 | $6.5 | $9 |
+| WR | 31 | 31 | $5 | $8 | $19 |
 
 Winners typically beat the runner-up bid by **$2.0** (median).
 
@@ -48,8 +48,8 @@ Winners typically beat the runner-up bid by **$2.0** (median).
 | 9 | Elijah Mitchell (FA) | RB | Justmyluck3 | $13 | $8 |
 | 7 | Ja'Kobi Lane (BAL) | WR | I Loveland Rice Krispies | $12 | $4 |
 | 5 | Dohnte Meyers (CIN) | WR | Justmyluck3 | $11 | — |
+| 13 | Tyrone Tracy Jr. (NYG) | RB | DeVonta Be Kidding Me | $11 | — |
 | 3 | Emanuel Wilson (SEA) | RB | T.N.T | $10 | $6 |
-| 7 | C.J. Stroud (HOU) | QB | T.N.T | $10 | $10 |
 
 James: won 18 claim(s) for $73; lost 10.
 - Week 3: Tre Tucker at $4 (FAILED_INVALIDPLAYERSOURCE)

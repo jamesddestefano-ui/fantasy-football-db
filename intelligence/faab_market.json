@@ -1,6 +1,6 @@
 {
  "league": "mongo",
- "observed_at": "2026-12-02T08:52:47Z",
+ "observed_at": "2026-12-02T11:52:29Z",
  "kind": "INTELLIGENCE_FAAB_MARKET",
  "budgets": [
   {
@@ -16,22 +16,22 @@
    "spent": 6
   },
   {
-   "team": "DeVonta Be Kidding Me",
-   "abbrev": "ME",
-   "remaining": 82,
-   "spent": 18
-  },
-  {
    "team": "Horton",
    "abbrev": "CCT",
-   "remaining": 78,
-   "spent": 22
+   "remaining": 71,
+   "spent": 29
+  },
+  {
+   "team": "DeVonta Be Kidding Me",
+   "abbrev": "ME",
+   "remaining": 71,
+   "spent": 29
   },
   {
    "team": "Bills Mafia",
    "abbrev": "BM",
-   "remaining": 70,
-   "spent": 30
+   "remaining": 69,
+   "spent": 31
   },
   {
    "team": "$Cmoney$",
@@ -46,42 +46,42 @@
    "spent": 70
   },
   {
-   "team": "Justmyluck3",
-   "abbrev": "J3",
-   "remaining": 30,
-   "spent": 70
-  },
-  {
    "team": "Tom Brady of Ass",
    "abbrev": "JDD",
    "remaining": 27,
    "spent": 73
   },
   {
-   "team": "T.N.T",
-   "abbrev": "FFT",
-   "remaining": 25,
-   "spent": 75
-  },
-  {
-   "team": "You're a JaGoff",
-   "abbrev": "PbP",
-   "remaining": 22,
-   "spent": 78
+   "team": "Justmyluck3",
+   "abbrev": "J3",
+   "remaining": 24,
+   "spent": 76
   },
   {
    "team": "SHOWSTOPPERS",
    "abbrev": "BE3",
    "remaining": 22,
    "spent": 78
+  },
+  {
+   "team": "You're a JaGoff",
+   "abbrev": "PbP",
+   "remaining": 19,
+   "spent": 81
+  },
+  {
+   "team": "T.N.T",
+   "abbrev": "FFT",
+   "remaining": 16,
+   "spent": 84
   }
  ],
  "by_position": {
   "D/ST": {
-   "claims": 24,
-   "paid_claims": 24,
+   "claims": 26,
+   "paid_claims": 26,
    "median": 3.0,
-   "p75": 3.2,
+   "p75": 3.0,
    "max": 7
   },
   "QB": {
@@ -92,23 +92,23 @@
    "max": 13
   },
   "RB": {
-   "claims": 24,
-   "paid_claims": 24,
-   "median": 6.5,
-   "p75": 13.2,
+   "claims": 25,
+   "paid_claims": 25,
+   "median": 7.0,
+   "p75": 13.0,
    "max": 23
   },
   "TE": {
-   "claims": 14,
-   "paid_claims": 14,
+   "claims": 15,
+   "paid_claims": 15,
    "median": 3.0,
-   "p75": 6.0,
+   "p75": 6.5,
    "max": 9
   },
   "WR": {
-   "claims": 28,
-   "paid_claims": 28,
-   "median": 4.5,
+   "claims": 31,
+   "paid_claims": 31,
+   "median": 5.0,
    "p75": 8.0,
    "max": 19
   }
@@ -173,6 +173,11 @@
    "claims": 5,
    "spent": 28,
    "max": 10
+  },
+  "13": {
+   "claims": 7,
+   "spent": 37,
+   "max": 11
   }
  },
  "top_claims": [
@@ -384,6 +389,19 @@
    "overpay_vs_runner_up": null
   },
   {
+   "processed_at": "2026-12-02T09:11:09Z",
+   "week": 13,
+   "player": "Tyrone Tracy Jr.",
+   "position": "RB",
+   "nfl_team": "NYG",
+   "team": "DeVonta Be Kidding Me",
+   "team_id": 8,
+   "winning_bid": 11,
+   "losing_bids": [],
+   "runner_up_bid": null,
+   "overpay_vs_runner_up": null
+  },
+  {
    "processed_at": "2026-09-23T07:27:31Z",
    "week": 3,
    "player": "Emanuel Wilson",
@@ -397,22 +415,6 @@
    ],
    "runner_up_bid": 6,
    "overpay_vs_runner_up": 4
-  },
-  {
-   "processed_at": "2026-10-21T08:08:28Z",
-   "week": 7,
-   "player": "C.J. Stroud",
-   "position": "QB",
-   "nfl_team": "HOU",
-   "team": "T.N.T",
-   "team_id": 6,
-   "winning_bid": 10,
-   "losing_bids": [
-    10,
-    7
-   ],
-   "runner_up_bid": 10,
-   "overpay_vs_runner_up": 0
   }
  ],
  "median_overpay_vs_runner_up": 2.0,
@@ -2002,6 +2004,99 @@
    "team": "Bills Mafia",
    "team_id": 10,
    "winning_bid": 10,
+   "losing_bids": [],
+   "runner_up_bid": null,
+   "overpay_vs_runner_up": null
+  },
+  {
+   "processed_at": "2026-12-02T09:11:09Z",
+   "week": 13,
+   "player": "Treylon Burks",
+   "position": "WR",
+   "nfl_team": "WAS",
+   "team": "Horton",
+   "team_id": 5,
+   "winning_bid": 7,
+   "losing_bids": [],
+   "runner_up_bid": null,
+   "overpay_vs_runner_up": null
+  },
+  {
+   "processed_at": "2026-12-02T09:11:09Z",
+   "week": 13,
+   "player": "Tyrone Tracy Jr.",
+   "position": "RB",
+   "nfl_team": "NYG",
+   "team": "DeVonta Be Kidding Me",
+   "team_id": 8,
+   "winning_bid": 11,
+   "losing_bids": [],
+   "runner_up_bid": null,
+   "overpay_vs_runner_up": null
+  },
+  {
+   "processed_at": "2026-12-02T09:11:09Z",
+   "week": 13,
+   "player": "Eagles D/ST",
+   "position": "D/ST",
+   "nfl_team": "PHI",
+   "team": "You're a JaGoff",
+   "team_id": 4,
+   "winning_bid": 3,
+   "losing_bids": [],
+   "runner_up_bid": null,
+   "overpay_vs_runner_up": null
+  },
+  {
+   "processed_at": "2026-12-02T09:11:09Z",
+   "week": 13,
+   "player": "Bills D/ST",
+   "position": "D/ST",
+   "nfl_team": "BUF",
+   "team": "Bills Mafia",
+   "team_id": 10,
+   "winning_bid": 1,
+   "losing_bids": [],
+   "runner_up_bid": null,
+   "overpay_vs_runner_up": null
+  },
+  {
+   "processed_at": "2026-12-02T09:11:09Z",
+   "week": 13,
+   "player": "Sam Roush",
+   "position": "TE",
+   "nfl_team": "CHI",
+   "team": "T.N.T",
+   "team_id": 6,
+   "winning_bid": 7,
+   "losing_bids": [
+    6
+   ],
+   "runner_up_bid": 6,
+   "overpay_vs_runner_up": 1
+  },
+  {
+   "processed_at": "2026-12-02T09:11:09Z",
+   "week": 13,
+   "player": "Ted Hurst III",
+   "position": "WR",
+   "nfl_team": "TB",
+   "team": "Justmyluck3",
+   "team_id": 3,
+   "winning_bid": 6,
+   "losing_bids": [],
+   "runner_up_bid": null,
+   "overpay_vs_runner_up": null
+  },
+  {
+   "processed_at": "2026-12-02T09:11:09Z",
+   "week": 13,
+   "player": "Cooper Kupp",
+   "position": "WR",
+   "nfl_team": "SEA",
+   "team": "T.N.T",
+   "team_id": 6,
+   "winning_bid": 2,
    "losing_bids": [],
    "runner_up_bid": null,
    "overpay_vs_runner_up": null
