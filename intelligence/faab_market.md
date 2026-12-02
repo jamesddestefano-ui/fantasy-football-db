@@ -1,4 +1,4 @@
-# Mongo FAAB market (as of 2026-12-01T15:44:24Z)
+# Mongo FAAB market (as of 2026-12-02T08:52:47Z)
 
 _What Mongo managers actually pay. Use for bid sizing; never availability._
 
@@ -45,7 +45,7 @@ Winners typically beat the runner-up bid by **$2.0** (median).
 | 3 | Jonah Coleman (DEN) | RB | You're a JaGoff | $13 | $11 |
 | 4 | Sam Darnold (SEA) | QB | SHOWSTOPPERS | $13 | — |
 | 6 | Germie Bernard (PIT) | WR | Justmyluck3 | $13 | $11 |
-| 9 | Elijah Mitchell (PHI) | RB | Justmyluck3 | $13 | $8 |
+| 9 | Elijah Mitchell (FA) | RB | Justmyluck3 | $13 | $8 |
 | 7 | Ja'Kobi Lane (BAL) | WR | I Loveland Rice Krispies | $12 | $4 |
 | 5 | Dohnte Meyers (CIN) | WR | Justmyluck3 | $11 | — |
 | 3 | Emanuel Wilson (SEA) | RB | T.N.T | $10 | $6 |
