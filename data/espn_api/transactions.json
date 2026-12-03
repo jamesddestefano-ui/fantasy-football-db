@@ -1,13 +1,13 @@
 {
  "league": "mongo",
- "observed_at": "2026-12-02T11:52:29Z",
+ "observed_at": "2026-12-03T13:17:51Z",
  "season": 2026,
  "authority": "ESPN transaction log (read-only). Completed (EXECUTED) rows are ownership evidence; ingest into data/imports is a separate reviewed step.",
  "raw_type_counts": {
   "DRAFT": 192,
-  "FREEAGENT": 142,
+  "FREEAGENT": 144,
   "FUTURE_ROSTER": 44,
-  "ROSTER": 624,
+  "ROSTER": 626,
   "TRADE_DECLINE": 1,
   "TRADE_PROPOSAL": 6,
   "WAIVER": 256
@@ -12377,6 +12377,70 @@
      "position": "TE",
      "nfl_team": "NYJ",
      "from_team_id": 6,
+     "to_team_id": 0
+    }
+   ]
+  },
+  {
+   "id": "c833f876-3c6d-439a-83de-632b1c5a2863",
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "team_id": 12,
+   "team": "Geno Smith",
+   "bid": 0,
+   "scoring_period": 13,
+   "processed_at": "2026-12-02T12:16:42Z",
+   "adds": [
+    {
+     "type": "ADD",
+     "espn_id": "4360739",
+     "name": "Simi Fehoko",
+     "position": "WR",
+     "nfl_team": "ARI",
+     "from_team_id": 0,
+     "to_team_id": 12
+    }
+   ],
+   "drops": [
+    {
+     "type": "DROP",
+     "espn_id": "4697815",
+     "name": "Rachaad White",
+     "position": "RB",
+     "nfl_team": "WAS",
+     "from_team_id": 12,
+     "to_team_id": 0
+    }
+   ]
+  },
+  {
+   "id": "20b628e7-87fe-49eb-870d-a90403b102cf",
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "team_id": 4,
+   "team": "You're a JaGoff",
+   "bid": 0,
+   "scoring_period": 13,
+   "processed_at": "2026-12-02T19:57:43Z",
+   "adds": [
+    {
+     "type": "ADD",
+     "espn_id": "4367209",
+     "name": "Greg Dulcich",
+     "position": "TE",
+     "nfl_team": "MIA",
+     "from_team_id": 0,
+     "to_team_id": 4
+    }
+   ],
+   "drops": [
+    {
+     "type": "DROP",
+     "espn_id": "4427728",
+     "name": "Bam Knight",
+     "position": "RB",
+     "nfl_team": "ARI",
+     "from_team_id": 4,
      "to_team_id": 0
     }
    ]
