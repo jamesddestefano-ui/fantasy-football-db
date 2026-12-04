@@ -1,6 +1,6 @@
 # Mongo reconciliation — NEEDS_INGEST
 
-ESPN 2026-12-03T13:17:51Z vs repository (newest import 2026-10-28T08:11:00Z). Transactions checked: 401.
+ESPN 2026-12-04T19:41:23Z vs repository (newest import 2026-10-28T08:11:00Z). Transactions checked: 403.
 
 ## Completed on ESPN, not in the repository
 
@@ -23,7 +23,7 @@ ESPN 2026-12-03T13:17:51Z vs repository (newest import 2026-10-28T08:11:00Z). Tr
 
 ## Roster differences
 
-- On ESPN, not in repo: Austin Ekeler, Deshaun Watson, Fernando Mendoza, Jets D/ST, Packers D/ST, Pat Freiermuth
+- On ESPN, not in repo: Austin Ekeler, Fernando Mendoza, Jets D/ST, Packers D/ST, Pat Freiermuth
 - In repo, not on ESPN: Bam Knight, Commanders D/ST, J.J. McCarthy, Keaton Mitchell, Kendre Miller, Kyler Murray
 
 FAAB: ESPN $27 · repository $54.0
