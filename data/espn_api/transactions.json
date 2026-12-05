@@ -1,13 +1,13 @@
 {
  "league": "mongo",
- "observed_at": "2026-12-04T19:41:23Z",
+ "observed_at": "2026-12-05T19:12:59Z",
  "season": 2026,
  "authority": "ESPN transaction log (read-only). Completed (EXECUTED) rows are ownership evidence; ingest into data/imports is a separate reviewed step.",
  "raw_type_counts": {
   "DRAFT": 192,
-  "FREEAGENT": 146,
+  "FREEAGENT": 147,
   "FUTURE_ROSTER": 44,
-  "ROSTER": 636,
+  "ROSTER": 638,
   "TRADE_DECLINE": 1,
   "TRADE_PROPOSAL": 6,
   "WAIVER": 256
@@ -12505,6 +12505,38 @@
      "position": "RB",
      "nfl_team": "MIA",
      "from_team_id": 5,
+     "to_team_id": 0
+    }
+   ]
+  },
+  {
+   "id": "307baf41-b276-4a80-9f3c-d687d11c2907",
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "team_id": 4,
+   "team": "You're a JaGoff",
+   "bid": 0,
+   "scoring_period": 13,
+   "processed_at": "2026-12-05T11:22:02Z",
+   "adds": [
+    {
+     "type": "ADD",
+     "espn_id": "4596334",
+     "name": "Keaton Mitchell",
+     "position": "RB",
+     "nfl_team": "LAC",
+     "from_team_id": 0,
+     "to_team_id": 4
+    }
+   ],
+   "drops": [
+    {
+     "type": "DROP",
+     "espn_id": "4819231",
+     "name": "Kaleb Johnson",
+     "position": "RB",
+     "nfl_team": "GB",
+     "from_team_id": 4,
      "to_team_id": 0
     }
    ]
