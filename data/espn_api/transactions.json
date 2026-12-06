@@ -1,13 +1,13 @@
 {
  "league": "mongo",
- "observed_at": "2026-12-05T21:20:51Z",
+ "observed_at": "2026-12-06T19:13:48Z",
  "season": 2026,
  "authority": "ESPN transaction log (read-only). Completed (EXECUTED) rows are ownership evidence; ingest into data/imports is a separate reviewed step.",
  "raw_type_counts": {
   "DRAFT": 192,
-  "FREEAGENT": 149,
+  "FREEAGENT": 154,
   "FUTURE_ROSTER": 44,
-  "ROSTER": 640,
+  "ROSTER": 648,
   "TRADE_DECLINE": 1,
   "TRADE_PROPOSAL": 6,
   "WAIVER": 256
@@ -2586,7 +2586,7 @@
      "espn_id": "4239934",
      "name": "AJ Dillon",
      "position": "RB",
-     "nfl_team": "FA",
+     "nfl_team": "PHI",
      "from_team_id": 0,
      "to_team_id": 4
     }
@@ -2801,7 +2801,7 @@
      "espn_id": "4239934",
      "name": "AJ Dillon",
      "position": "RB",
-     "nfl_team": "FA",
+     "nfl_team": "PHI",
      "from_team_id": 4,
      "to_team_id": 0
     }
@@ -3101,7 +3101,7 @@
      "espn_id": "4239934",
      "name": "AJ Dillon",
      "position": "RB",
-     "nfl_team": "FA",
+     "nfl_team": "PHI",
      "from_team_id": 4,
      "to_team_id": 0
     }
@@ -12591,6 +12591,166 @@
      "position": "RB",
      "nfl_team": "LAC",
      "from_team_id": 4,
+     "to_team_id": 0
+    }
+   ]
+  },
+  {
+   "id": "acd63b53-98fb-4e6f-b18a-86df61e87b26",
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "team_id": 4,
+   "team": "You're a JaGoff",
+   "bid": 0,
+   "scoring_period": 13,
+   "processed_at": "2026-12-06T01:12:27Z",
+   "adds": [
+    {
+     "type": "ADD",
+     "espn_id": "4883647",
+     "name": "Elic Ayomanor",
+     "position": "WR",
+     "nfl_team": "TEN",
+     "from_team_id": 0,
+     "to_team_id": 4
+    }
+   ],
+   "drops": [
+    {
+     "type": "DROP",
+     "espn_id": "-16008",
+     "name": "Lions D/ST",
+     "position": "D/ST",
+     "nfl_team": "DET",
+     "from_team_id": 4,
+     "to_team_id": 0
+    }
+   ]
+  },
+  {
+   "id": "fd8c31c1-f2ec-44a4-a916-195004b5ae83",
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "team_id": 7,
+   "team": "SHOWSTOPPERS",
+   "bid": 0,
+   "scoring_period": 13,
+   "processed_at": "2026-12-06T05:41:21Z",
+   "adds": [
+    {
+     "type": "ADD",
+     "espn_id": "4430871",
+     "name": "Sean Tucker",
+     "position": "RB",
+     "nfl_team": "TB",
+     "from_team_id": 0,
+     "to_team_id": 7
+    }
+   ],
+   "drops": [
+    {
+     "type": "DROP",
+     "espn_id": "4429086",
+     "name": "Michael Mayer",
+     "position": "TE",
+     "nfl_team": "LV",
+     "from_team_id": 7,
+     "to_team_id": 0
+    }
+   ]
+  },
+  {
+   "id": "a430a57e-fbf3-4fd3-9f17-04b93d2057b7",
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "team_id": 7,
+   "team": "SHOWSTOPPERS",
+   "bid": 0,
+   "scoring_period": 13,
+   "processed_at": "2026-12-06T05:42:48Z",
+   "adds": [
+    {
+     "type": "ADD",
+     "espn_id": "4686612",
+     "name": "Tre' Harris",
+     "position": "WR",
+     "nfl_team": "LAC",
+     "from_team_id": 0,
+     "to_team_id": 7
+    }
+   ],
+   "drops": [
+    {
+     "type": "DROP",
+     "espn_id": "4431268",
+     "name": "Chimere Dike",
+     "position": "WR",
+     "nfl_team": "TEN",
+     "from_team_id": 7,
+     "to_team_id": 0
+    }
+   ]
+  },
+  {
+   "id": "4cf6c6dd-9ad1-478c-83fa-205834e74a3d",
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "team_id": 3,
+   "team": "Justmyluck3",
+   "bid": 0,
+   "scoring_period": 13,
+   "processed_at": "2026-12-06T14:01:41Z",
+   "adds": [
+    {
+     "type": "ADD",
+     "espn_id": "4429084",
+     "name": "Anthony Richardson Sr.",
+     "position": "QB",
+     "nfl_team": "IND",
+     "from_team_id": 0,
+     "to_team_id": 3
+    }
+   ],
+   "drops": [
+    {
+     "type": "DROP",
+     "espn_id": "3121023",
+     "name": "Dallas Goedert",
+     "position": "TE",
+     "nfl_team": "PHI",
+     "from_team_id": 3,
+     "to_team_id": 0
+    }
+   ]
+  },
+  {
+   "id": "f15a88b8-86be-40cd-805f-7509ebdfa886",
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "team_id": 6,
+   "team": "T.N.T",
+   "bid": 0,
+   "scoring_period": 13,
+   "processed_at": "2026-12-06T15:43:13Z",
+   "adds": [
+    {
+     "type": "ADD",
+     "espn_id": "4243331",
+     "name": "Cade Otton",
+     "position": "TE",
+     "nfl_team": "TB",
+     "from_team_id": 0,
+     "to_team_id": 6
+    }
+   ],
+   "drops": [
+    {
+     "type": "DROP",
+     "espn_id": "-16028",
+     "name": "Commanders D/ST",
+     "position": "D/ST",
+     "nfl_team": "WAS",
+     "from_team_id": 6,
      "to_team_id": 0
     }
    ]
