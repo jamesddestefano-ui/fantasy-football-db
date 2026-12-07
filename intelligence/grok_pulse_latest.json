@@ -1,1 +1,137 @@
-{"league": "mongo", "espn_league_id": "1470431049", "espn_team_id": 2, "team": "Tom Brady of Ass / JDD", "pulse_id": "mongo-grok-pulse-2026-12-05T092000Z", "generated_at": "2026-12-05T09:00:00Z", "completed_at": "2026-12-05T09:20:00Z", "week": 13, "season": 2026, "run_type": "overnight_4am_et", "source_status": {"official_nfl_team": "OK", "beat_reporting": "OK", "x_direct": "OK", "experts": "OK", "analytics": "LIMITED"}, "scope": {"repository": "jamesddestefano-ui/fantasy-football-db", "branch": "main", "internal_league_id": "mongo", "intelligence_only": true, "sparta_touched": false, "dfs_touched": false, "props_touched": false}, "roster_context": {"source": "Prior Pulse + ESPN board snapshot ~2026-12-02. FAAB remaining $27. Record 4-7-0. Roster 16 players including Deshaun Watson on IR. Intelligence only. Overnight Saturday Dec 5 ~4AM ET. No ownership or FAAB change by this Pulse.", "faab_remaining": 27, "roster_count": 16, "ir": ["Deshaun Watson"], "record": "4-7-0", "current_roster_names": ["Bijan Robinson", "CeeDee Lamb", "Tetairoa McMillan", "Luther Burden III", "Josh Downs", "Dylan Sampson", "Kaelon Black", "Ryan Flournoy", "Chig Okonkwo", "Sam Darnold", "Fernando Mendoza", "Packers D/ST", "Pat Freiermuth", "Austin Ekeler", "Jets D/ST", "Deshaun Watson"]}, "player_signals": [{"player": "Deshaun Watson", "team": "CLE", "status": "CONFIRMED_FACT", "summary": "Placed on injured reserve Tuesday by the Browns after surgery for fractured left tibial plateau and ligament damage (plus attributed torn ACL). Season-ending confirmed. Shedeur Sanders starter. Ownership OWNED. Unchanged from prior Pulse.", "mongo_impact": "OWNED QB on IR for season. High impact. Manager decision on roster. Intelligence only.", "urgency": "HIGH", "availability": "OWNED", "sources": ["https://www.clevelandbrowns.com/news/browns-place-qb-deshaun-watson-on-injured-reserve", "https://www.cbssports.com/fantasy/football/news/browns-deshaun-watson-heads-to-ir/"]}, {"player": "Austin Ekeler", "team": "WAS", "status": "CONFIRMED_FACT", "summary": "Full participant Friday after limited Wednesday and DNP Thursday (knee/ankle). Off the final Week 13 injury report; no game designation. Cleared to play vs Titans. Material upgrade from prior Pulse's DNP concern.", "mongo_impact": "OWNED RB. Startable / RB3-FLEX. Intelligence only.", "urgency": "LOW", "availability": "OWNED", "sources": ["https://www.nbcsports.com/fantasy/football/player-news/2026-12-04/ekeler-cleared-off-injury-report-on-friday", "https://www.fantasypros.com/nfl/news/624509/austin-ekeler-ankleknee-off-injury-report-week-13.php", "https://www.rotowire.com/football/headlines/austin-ekeler-news-set-to-play-sunday-651396"]}, {"player": "Luther Burden III", "team": "CHI", "status": "CONFIRMED_FACT", "summary": "Not listed on official Bears Week 13 injury report. Good to go for Week 13 vs JAX. Unchanged from prior.", "mongo_impact": "OWNED WR. Startable. Intelligence only.", "urgency": "LOW", "availability": "OWNED"}, {"player": "Bijan Robinson", "team": "ATL", "status": "CONFIRMED_FACT", "summary": "Full participant Thursday and Friday (NIR/rest). No game designation. Expected normal Week 13 role vs DET. Unchanged/positive from prior.", "mongo_impact": "OWNED RB. Startable. Intelligence only.", "urgency": "LOW", "availability": "OWNED", "sources": ["https://thesportswire.net/nfl/players/bijan-robinson/"]}, {"player": "Tetairoa McMillan", "team": "CAR", "status": "CONFIRMED_FACT", "summary": "No injury designation for Week 13. Unchanged.", "mongo_impact": "OWNED WR. Startable. Intelligence only.", "urgency": "LOW", "availability": "OWNED"}, {"player": "CeeDee Lamb", "team": "DAL", "status": "CONFIRMED_FACT", "summary": "No injury designation yet for Week 13 vs SEA (Monday). Official reports pending or no concern. Unchanged.", "mongo_impact": "OWNED WR. Intelligence only.", "urgency": "LOW", "availability": "OWNED"}, {"player": "Chig Okonkwo", "team": "WAS", "status": "CONFIRMED_FACT", "summary": "Full participant all week (neck). No game designation. Unchanged.", "mongo_impact": "OWNED TE. Startable. Intelligence only.", "urgency": "LOW", "availability": "OWNED"}], "waiver_signals": [], "lineup_signals": [{"type": "overnight_4am_saturday_week13", "status": "CONFIRMED_FACT", "summary": "Watson on IR (CONFIRMED, prior). Ekeler full Friday and cleared off injury report (material positive). Bijan full/no status. Burden cleared prior. Other owned no new designations. Lineup manager decision. Intelligence only.", "urgency": "HIGH for Watson IR; LOW for others"}], "expert_signals": [{"topic": "Ekeler clearance", "status": "CONFIRMED_FACT", "summary": "Ekeler full Friday, off final Week 13 injury report after earlier limited/DNP. Set to play.", "mongo_impact": "OWNED RB availability concern resolved positively.", "sources": ["https://www.nbcsports.com/fantasy/football/player-news/2026-12-04/ekeler-cleared-off-injury-report-on-friday"]}, {"topic": "Watson IR", "status": "CONFIRMED_FACT", "summary": "Browns placed Watson on IR after surgery. Season over. Unchanged.", "mongo_impact": "OWNED QB. High impact for rest of season.", "sources": ["https://www.clevelandbrowns.com/news/browns-place-qb-deshaun-watson-on-injured-reserve"]}], "material_changes": ["Austin Ekeler full practice Friday and cleared off Week 13 injury report (no designation); resolves prior DNP concern for owned RB"], "no_material_change": false, "summary": "4:00 AM ET Saturday overnight Dec 5 refresh (Week 13). Material: Austin Ekeler full Friday and off injury report / cleared to play (upgrade from DNP Thursday). Watson IR, Bijan full, Burden clear hold prior. No ownership/FAAB/lineup action. Intelligence only.", "prior_pulse_id": "mongo-grok-pulse-2026-12-04T110500Z", "prior_completed_at": "2026-12-04T11:05:00Z", "source_status_notes": "Official NFL/team OK (Friday final reports out for most). Beat reporting OK. x_direct OK. Experts OK. Analytics LIMITED."}
+{
+  "league": "mongo",
+  "espn_league_id": "1470431049",
+  "espn_team_id": 2,
+  "team": "Tom Brady of Ass / JDD",
+  "pulse_id": "mongo-grok-pulse-2026-12-07T051400Z",
+  "generated_at": "2026-12-07T05:00:00Z",
+  "completed_at": "2026-12-07T05:20:00Z",
+  "week": 13,
+  "season": 2026,
+  "run_type": "overnight_12am_et",
+  "source_status": {
+    "official_nfl_team": "OK",
+    "beat_reporting": "OK",
+    "x_direct": "OK",
+    "experts": "OK",
+    "analytics": "LIMITED"
+  },
+  "scope": {
+    "repository": "jamesddestefano-ui/fantasy-football-db",
+    "branch": "main",
+    "internal_league_id": "mongo",
+    "intelligence_only": true,
+    "sparta_touched": false,
+    "dfs_touched": false,
+    "props_touched": false
+  },
+  "roster_context": {
+    "source": "ESPN snapshot 2026-12-06T22:54:29Z. FAAB remaining $27. Record 4-8-0. Roster 16 players including Deshaun Watson on IR. Intelligence only. Overnight Sunday/Monday Dec 7 ~12AM ET. No ownership or FAAB change by this Pulse.",
+    "faab_remaining": 27,
+    "roster_count": 16,
+    "ir": ["Deshaun Watson"],
+    "record": "4-8-0",
+    "current_roster_names": ["Bijan Robinson", "CeeDee Lamb", "Tetairoa McMillan", "Luther Burden III", "Josh Downs", "Dylan Sampson", "Kaelon Black", "Ryan Flournoy", "Chig Okonkwo", "Sam Darnold", "Fernando Mendoza", "Packers D/ST", "Pat Freiermuth", "Austin Ekeler", "Jets D/ST", "Deshaun Watson"]
+  },
+  "player_signals": [
+    {
+      "player": "Deshaun Watson",
+      "team": "CLE",
+      "status": "CONFIRMED_FACT",
+      "summary": "On IR after season-ending knee surgery (fractured tibial plateau + ligaments, attributed torn ACL). Unchanged. Ownership OWNED.",
+      "mongo_impact": "OWNED QB on IR for season. High impact. Intelligence only.",
+      "urgency": "HIGH",
+      "availability": "OWNED",
+      "sources": ["https://www.clevelandbrowns.com/news/browns-place-qb-deshaun-watson-on-injured-reserve"]
+    },
+    {
+      "player": "Austin Ekeler",
+      "team": "WAS",
+      "status": "CONFIRMED_FACT",
+      "summary": "Active for Week 13 vs Titans after being cleared off injury report Friday. Prior positive holds. Played.",
+      "mongo_impact": "OWNED RB. Played. Intelligence only.",
+      "urgency": "LOW",
+      "availability": "OWNED",
+      "sources": ["https://x.com/SICscore/status/2129614613037633599"]
+    },
+    {
+      "player": "Pat Freiermuth",
+      "team": "PIT",
+      "status": "CONFIRMED_FACT",
+      "summary": "Active for SNF vs Texans after illness (DNP Thu, full Fri, questionable then active/expected). Played or confirmed active.",
+      "mongo_impact": "OWNED TE. Active. Intelligence only.",
+      "urgency": "LOW",
+      "availability": "OWNED",
+      "sources": ["https://www.fantasypros.com/nfl/news/624781/pat-freiermuth-illness-active-week-13.php", "https://www.rotowire.com/football/headlines/pat-freiermuth-news-suiting-up-in-week-13-651856"]
+    },
+    {
+      "player": "Bijan Robinson",
+      "team": "ATL",
+      "status": "CONFIRMED_FACT",
+      "summary": "No designation, full participant prior. Expected normal role. Played Week 13.",
+      "mongo_impact": "OWNED RB. Startable. Intelligence only.",
+      "urgency": "LOW",
+      "availability": "OWNED"
+    },
+    {
+      "player": "CeeDee Lamb",
+      "team": "DAL",
+      "status": "CONFIRMED_FACT",
+      "summary": "No injury designation for MNF vs SEA. On track to play.",
+      "mongo_impact": "OWNED WR. Intelligence only.",
+      "urgency": "LOW",
+      "availability": "OWNED"
+    },
+    {
+      "player": "Luther Burden III",
+      "team": "CHI",
+      "status": "CONFIRMED_FACT",
+      "summary": "Cleared prior, no designation. Played or active.",
+      "mongo_impact": "OWNED WR. Startable. Intelligence only.",
+      "urgency": "LOW",
+      "availability": "OWNED"
+    },
+    {
+      "player": "Tetairoa McMillan",
+      "team": "CAR",
+      "status": "CONFIRMED_FACT",
+      "summary": "No designation. Unchanged.",
+      "mongo_impact": "OWNED WR. Startable. Intelligence only.",
+      "urgency": "LOW",
+      "availability": "OWNED"
+    }
+  ],
+  "waiver_signals": [],
+  "lineup_signals": [
+    {
+      "type": "overnight_12am_sunday_monday_week13",
+      "status": "CONFIRMED_FACT",
+      "summary": "Record updated to 4-8-0 via ESPN. Freiermuth active after illness. Ekeler active prior. CeeDee no designation for MNF. Watson IR holds. Lineup manager decision. Intelligence only.",
+      "urgency": "MEDIUM for record; LOW for others"
+    }
+  ],
+  "expert_signals": [
+    {
+      "topic": "Freiermuth active",
+      "status": "CONFIRMED_FACT",
+      "summary": "Freiermuth (illness) active for SNF after full Friday practice.",
+      "mongo_impact": "OWNED TE available.",
+      "sources": ["https://www.fantasypros.com/nfl/news/624781/pat-freiermuth-illness-active-week-13.php"]
+    },
+    {
+      "topic": "Watson IR",
+      "status": "CONFIRMED_FACT",
+      "summary": "Season-ending IR confirmed prior. Unchanged.",
+      "mongo_impact": "OWNED QB out for season."
+    }
+  ],
+  "material_changes": [
+    "ESPN snapshot shows record updated to 4-8-0 (Week 13 Sunday result)",
+    "Pat Freiermuth active for Week 13 after illness designation (full Fri, active/expected)"
+  ],
+  "no_material_change": false,
+  "summary": "12:00 AM ET overnight Dec 7 refresh (Week 13). Material: Record to 4-8-0 from ESPN Dec 6 snapshot. Freiermuth active after illness (new confirmation). Ekeler active prior holds. CeeDee no designation for MNF. Watson IR unchanged. No ownership/FAAB/lineup action. Intelligence only.",
+  "prior_pulse_id": "mongo-grok-pulse-2026-12-05T092000Z",
+  "prior_completed_at": "2026-12-05T09:20:00Z",
+  "source_status_notes": "Official NFL/team OK (Sunday inactives/active lists out; MNF pending). Beat reporting OK. x_direct OK. Experts OK. Analytics LIMITED. ESPN ownership snapshot 2026-12-06T2254Z authoritative for roster/record/FAAB."
+}
