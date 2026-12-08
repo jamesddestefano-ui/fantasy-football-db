@@ -3,12 +3,12 @@
   "espn_league_id": "1470431049",
   "espn_team_id": 2,
   "team": "Tom Brady of Ass / JDD",
-  "pulse_id": "mongo-grok-pulse-2026-12-08T053000Z",
-  "generated_at": "2026-12-08T05:00:00Z",
-  "completed_at": "2026-12-08T05:30:00Z",
+  "pulse_id": "mongo-grok-pulse-2026-12-08T071500Z",
+  "generated_at": "2026-12-08T07:00:00Z",
+  "completed_at": "2026-12-08T07:15:00Z",
   "week": 13,
   "season": 2026,
-  "run_type": "overnight_12am_et",
+  "run_type": "overnight_2am_et",
   "source_status": {
     "official_nfl_team": "OK",
     "beat_reporting": "OK",
@@ -26,7 +26,7 @@
     "props_touched": false
   },
   "roster_context": {
-    "source": "ESPN snapshot 2026-12-06T22:54:29Z still authoritative. FAAB remaining $27. Record 4-8-0. Roster 16 players including Deshaun Watson on IR. Intelligence only. Overnight Tuesday Dec 8 ~12AM ET post-MNF Week 13. No ownership or FAAB change by this Pulse.",
+    "source": "ESPN snapshot 2026-12-06T22:54:29Z still authoritative. FAAB remaining $27. Record 4-8-0. Roster 16 players including Deshaun Watson on IR. Intelligence only. Overnight Tuesday Dec 8 ~2AM ET post-MNF Week 13. No ownership or FAAB change by this Pulse.",
     "faab_remaining": 27,
     "roster_count": 16,
     "ir": ["Deshaun Watson"],
@@ -38,8 +38,8 @@
       "player": "CeeDee Lamb",
       "team": "DAL",
       "status": "CONFIRMED_FACT",
-      "summary": "Played MNF Week 13 vs SEA. Caught a 67-yard TD early; finished with approximately 99 receiving yards and 1 TD in SEA 36-10 win over DAL. No injury reported post-game.",
-      "mongo_impact": "OWNED WR. Solid volume/TD outing despite team loss. Startable. Intelligence only.",
+      "summary": "MNF Week 13 performance holds: 67-yard TD early, approximately 99 receiving yards and 1 TD. No injury reported post-game or overnight.",
+      "mongo_impact": "OWNED WR. Solid outing. Startable. Intelligence only.",
       "urgency": "LOW",
       "availability": "OWNED"
     },
@@ -47,8 +47,8 @@
       "player": "Sam Darnold",
       "team": "SEA",
       "status": "CONFIRMED_FACT",
-      "summary": "Started and played MNF vs DAL. Efficient clean game: 10/14 for 137 yards, 0 INTs. Seahawks dominated with run game (208 rush yards). No injury. Win.",
-      "mongo_impact": "OWNED QB. Positive performance. Startable. Intelligence only.",
+      "summary": "MNF performance holds: efficient 10/14 for 137 yards, 0 INTs in SEA win. No injury. No overnight updates.",
+      "mongo_impact": "OWNED QB. Positive. Startable. Intelligence only.",
       "urgency": "LOW",
       "availability": "OWNED"
     },
@@ -56,47 +56,27 @@
       "player": "Deshaun Watson",
       "team": "CLE",
       "status": "ATTRIBUTED_REPORT",
-      "summary": "On IR after season-ending knee injury. Prior reports hold: first surgery for tibial plateau fracture + LCL; second (ACL) scheduled for March; out until late 2027; Browns expected to release him before March 13. No new updates overnight.",
+      "summary": "On IR. Prior reports hold unchanged overnight: first surgery (tibial plateau fracture + LCL); second (ACL) scheduled for March; out until late 2027; Browns expected to release before March 13.",
       "mongo_impact": "OWNED QB on IR for season and likely 2027. High impact long-term. Intelligence only.",
       "urgency": "HIGH",
       "availability": "OWNED",
       "sources": ["https://www.nfl.com/news/deshaun-watson-multiple-surgeries-browns-to-release-qb-march"]
-    },
-    {
-      "player": "Bijan Robinson",
-      "team": "ATL",
-      "status": "CONFIRMED_FACT",
-      "summary": "No new reports overnight. Prior Week 13 performance holds.",
-      "mongo_impact": "OWNED RB. Startable. Intelligence only.",
-      "urgency": "LOW",
-      "availability": "OWNED"
     }
   ],
   "waiver_signals": [],
   "lineup_signals": [
     {
-      "type": "overnight_12am_post_mnf_week13",
+      "type": "overnight_2am_post_mnf_week13",
       "status": "CONFIRMED_FACT",
-      "summary": "MNF completed: SEA 36-10 DAL. CeeDee Lamb 67-yd TD / ~99 yds, Sam Darnold efficient 10/14 137 yds 0 INT. Other owned players unchanged. Watson IR timeline holds. Record 4-8-0. Lineup manager decision for Week 14. Intelligence only.",
+      "summary": "No material changes overnight. MNF outcomes for owned CeeDee Lamb and Sam Darnold already recorded; no new injuries or designations. Watson IR timeline holds. Record 4-8-0. Lineup manager decision for Week 14. Intelligence only.",
       "urgency": "LOW"
     }
   ],
-  "expert_signals": [
-    {
-      "topic": "MNF outcomes for owned starters",
-      "status": "CONFIRMED_FACT",
-      "summary": "CeeDee productive with long TD; Darnold clean efficient in run-heavy win. No injuries.",
-      "mongo_impact": "Positive for both owned players."
-    }
-  ],
-  "material_changes": [
-    "MNF Week 13 results: CeeDee Lamb played, 67-yard TD and ~99 receiving yards in loss (CONFIRMED_FACT)",
-    "Sam Darnold played clean efficient game (10/14, 137 yds, 0 INT) in SEA win (CONFIRMED_FACT)",
-    "No new injury designations or Watson updates overnight"
-  ],
-  "no_material_change": false,
-  "summary": "12:00 AM ET overnight Dec 8 refresh (post-MNF Week 13). Material: CeeDee Lamb and Sam Darnold completed MNF with positive individual performances and no injuries. Watson IR status and long-term outlook unchanged. Record 4-8-0 holds from prior ESPN. No ownership/FAAB/lineup action. Intelligence only.",
-  "prior_pulse_id": "mongo-grok-pulse-2026-12-07T092000Z",
-  "prior_completed_at": "2026-12-07T09:20:00Z",
-  "source_status_notes": "Official NFL/team OK (MNF results confirmed via multiple reports). Beat reporting OK. x_direct OK (post-game recaps). Experts OK. Analytics LIMITED. ESPN ownership snapshot 2026-12-06T2254Z still authoritative for roster/record/FAAB; no newer snapshot found."
+  "expert_signals": [],
+  "material_changes": [],
+  "no_material_change": true,
+  "summary": "2:00 AM ET overnight Dec 8 refresh (post-MNF Week 13). No material changes since prior Pulse. CeeDee Lamb and Sam Darnold MNF performances hold with no injuries. Watson IR status and long-term outlook unchanged. Record 4-8-0 holds from prior ESPN. No ownership/FAAB/lineup action. Intelligence only.",
+  "prior_pulse_id": "mongo-grok-pulse-2026-12-08T053000Z",
+  "prior_completed_at": "2026-12-08T05:30:00Z",
+  "source_status_notes": "Official NFL/team OK (no new designations). Beat reporting OK (no new reports). x_direct OK (no material overnight posts). Experts OK. Analytics LIMITED. ESPN ownership snapshot 2026-12-06T2254Z still authoritative for roster/record/FAAB; no newer snapshot found."
 }
