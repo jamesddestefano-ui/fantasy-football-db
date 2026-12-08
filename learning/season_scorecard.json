@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-08T10:47:22-05:00",
+  "generated_at": "2026-12-08T11:16:53-05:00",
   "schema_version": 1,
   "system": "PRIME_MONGO_FANTASY_WATCH",
   "season": 2026,
-  "total_decisions": 41,
+  "total_decisions": 44,
   "reviewed_decisions": 41,
-  "pending_decisions": 0,
+  "pending_decisions": 3,
   "wins": 17,
   "losses": 6,
   "neutral": 18,
@@ -36,7 +36,7 @@
       "reviewed_count": 15
     },
     "3": {
-      "count": 21,
+      "count": 24,
       "success_rate": 0.333,
       "average_outcome_grade": 2.19,
       "average_process_grade": 2.952,
@@ -73,7 +73,7 @@
       "reviewed_count": 6
     },
     "LINEUP": {
-      "count": 1,
+      "count": 2,
       "success_rate": 0.0,
       "average_outcome_grade": 2.0,
       "average_process_grade": 3.0,
@@ -94,7 +94,7 @@
       "reviewed_count": 5
     },
     "WAIVER_CLAIM": {
-      "count": 2,
+      "count": 4,
       "success_rate": 0.0,
       "average_outcome_grade": 1.5,
       "average_process_grade": 2.5,
@@ -502,6 +502,16 @@
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
+    "Fading Ekeler's ESPN projection worked in Wk13 (5.2 on 9.38)": {
+      "count": 1,
+      "success_rate": null,
+      "average_outcome_grade": null,
+      "average_process_grade": null,
+      "reviewed_count": 0,
+      "false_positive_rate": null,
+      "false_negative_rate": null,
+      "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
+    },
     "Favorable QB schedule ahead; can be the QB through Week 14 over Mendoza/Darnold": {
       "count": 1,
       "success_rate": 1.0,
@@ -672,6 +682,16 @@
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
+    "Lamb and Flournoy on bye; FLEX2 otherwise Ekeler/Freiermuth at ~6.5-7 pts": {
+      "count": 1,
+      "success_rate": null,
+      "average_outcome_grade": null,
+      "average_process_grade": null,
+      "reviewed_count": 0,
+      "false_positive_rate": null,
+      "false_negative_rate": null,
+      "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
+    },
     "Lock beats Willis by 5.2 on ESPN league scoring and 1.4 on FantasyPros": {
       "count": 1,
       "success_rate": 1.0,
@@ -772,6 +792,16 @@
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
+    "Mendoza out-projects Darnold on ESPN and FP; Chargers defense banged up": {
+      "count": 1,
+      "success_rate": null,
+      "average_outcome_grade": null,
+      "average_process_grade": null,
+      "reviewed_count": 0,
+      "false_positive_rate": null,
+      "false_negative_rate": null,
+      "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
+    },
     "Mendoza unusable vs SEA": {
       "count": 1,
       "success_rate": 1.0,
@@ -829,6 +859,46 @@
       "average_process_grade": 3.0,
       "reviewed_count": 1,
       "false_positive_rate": 0.0,
+      "false_negative_rate": null,
+      "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
+    },
+    "Okonkwo over Freiermuth on both projections despite Wk13 result": {
+      "count": 1,
+      "success_rate": null,
+      "average_outcome_grade": null,
+      "average_process_grade": null,
+      "reviewed_count": 0,
+      "false_positive_rate": null,
+      "false_negative_rate": null,
+      "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
+    },
+    "Open roster spot: no drop cost; FAAB has little future value at 4-9": {
+      "count": 1,
+      "success_rate": null,
+      "average_outcome_grade": null,
+      "average_process_grade": null,
+      "reviewed_count": 0,
+      "false_positive_rate": null,
+      "false_negative_rate": null,
+      "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
+    },
+    "Opponent offense scoring ~12 pts with a fired OC": {
+      "count": 1,
+      "success_rate": null,
+      "average_outcome_grade": null,
+      "average_process_grade": null,
+      "reviewed_count": 0,
+      "false_positive_rate": null,
+      "false_negative_rate": null,
+      "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
+    },
+    "Packers face Buffalo; Jets are the weaker owned D/ST and the drop": {
+      "count": 1,
+      "success_rate": null,
+      "average_outcome_grade": null,
+      "average_process_grade": null,
+      "reviewed_count": 0,
+      "false_positive_rate": null,
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
@@ -902,6 +972,16 @@
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
+    "Rank all FLEX-eligible: Downs 11.12/9.92 > Tucker 8.44/9.33 > Sampson (at RB) > Hollins 8.96/8.21 > Freiermuth 6.72/7.28 > Ekeler 7.61/5.55 > Black 5.45/4.77": {
+      "count": 1,
+      "success_rate": null,
+      "average_outcome_grade": null,
+      "average_process_grade": null,
+      "reviewed_count": 0,
+      "false_positive_rate": null,
+      "false_negative_rate": null,
+      "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
+    },
     "Removes Saints-vs-McMillan negative correlation": {
       "count": 1,
       "success_rate": 0.0,
@@ -942,6 +1022,16 @@
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
+    "Stack with Mendoza vs a 1-11 Chargers team in turmoil; James is a 6.5-pt underdog so upside matters": {
+      "count": 1,
+      "success_rate": null,
+      "average_outcome_grade": null,
+      "average_process_grade": null,
+      "reviewed_count": 0,
+      "false_positive_rate": null,
+      "false_negative_rate": null,
+      "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
+    },
     "Taylor injury creates TE risk": {
       "count": 1,
       "success_rate": 0.0,
@@ -972,6 +1062,26 @@
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
+    "Top ESPN D/ST projection in the pool and FP DST10": {
+      "count": 1,
+      "success_rate": null,
+      "average_outcome_grade": null,
+      "average_process_grade": null,
+      "reviewed_count": 0,
+      "false_positive_rate": null,
+      "false_negative_rate": null,
+      "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
+    },
+    "Tucker beats every bench FLEX option on both ESPN and FP": {
+      "count": 1,
+      "success_rate": null,
+      "average_outcome_grade": null,
+      "average_process_grade": null,
+      "reviewed_count": 0,
+      "false_positive_rate": null,
+      "false_negative_rate": null,
+      "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
+    },
     "Two independent waiver columns name Commanders a top stream": {
       "count": 1,
       "success_rate": 0.0,
@@ -989,6 +1099,16 @@
       "average_process_grade": 3.0,
       "reviewed_count": 1,
       "false_positive_rate": 0.0,
+      "false_negative_rate": null,
+      "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
+    },
+    "W12/W13 reviews: $3 D/ST bids lost; proposed $5 floor": {
+      "count": 1,
+      "success_rate": null,
+      "average_outcome_grade": null,
+      "average_process_grade": null,
+      "reviewed_count": 0,
+      "false_positive_rate": null,
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
@@ -1462,7 +1582,7 @@
   },
   "system_performance": {
     "CLAUDE_MONGO_BRAIN": {
-      "count": 35,
+      "count": 38,
       "success_rate": 0.4,
       "average_outcome_grade": 2.343,
       "average_process_grade": 2.857,
