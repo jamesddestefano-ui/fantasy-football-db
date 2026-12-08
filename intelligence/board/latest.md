@@ -1,37 +1,44 @@
-# Mongo Week 13 board — Tom Brady of Ass (JDD)
+# Mongo Week 14 board — Tom Brady of Ass (JDD)
 
 _Intelligence for the Mongo Brain, not a recorded recommendation. Availability: ESPN_FREE_AGENT/ESPN_WAIVERS = in ESPN's pool at snapshot time; UNKNOWN = not verified._
 
-FAAB: **$27** · roster from ESPN_API (2026-12-05T21:20:51Z) · ESPN snapshot 2026-12-05T21:20:51Z · FantasyPros 2026-12-05T21:21:24+00:00
+FAAB: **$27** · roster from ESPN_API (2026-12-08T15:45:07Z) · ESPN snapshot 2026-12-08T15:45:07Z · FantasyPros 2026-12-08T15:45:53+00:00
 
 ## Lineup
 
 | Slot | Player | Proj | Basis |
 |---|---|---|---|
-| QB | Sam Darnold | 23.17 | espn |
-| RB | Bijan Robinson | 22.47 | espn |
-| RB | Dylan Sampson | 9.42 | espn |
-| WR | CeeDee Lamb | 21.34 | espn |
-| WR | Tetairoa McMillan | 14.24 | espn |
-| TE | Chig Okonkwo | 9.11 | espn |
-| FLEX | Luther Burden III | 12.77 | espn |
-| FLEX | Austin Ekeler | 9.37 | espn |
-| D/ST | Packers D/ST | 8.45 | espn |
+| QB | Fernando Mendoza | 22.17 | espn |
+| RB | Bijan Robinson | 19.07 | espn |
+| RB | Dylan Sampson | 9.06 | espn |
+| WR | Tetairoa McMillan | 15.36 | espn |
+| WR | Luther Burden III | 12.97 | espn |
+| TE | Chig Okonkwo | 8.6 | espn |
+| FLEX | Josh Downs | 11.12 | espn |
+| FLEX | Austin Ekeler | 7.61 | espn |
+| D/ST | Packers D/ST | 7.03 | espn |
 
-Projected: current **128.26** → suggested **130.34**
-Changes: start Austin Ekeler; bench Josh Downs
+Projected: current **101.57** → suggested **112.99**
+Changes: start Austin Ekeler, Fernando Mendoza; bench CeeDee Lamb, Sam Darnold
 
 ## Waiver targets
 
 | Pri | Player | Pos | Proj | FP waiver # | ROS | ESPN % | Replaces | Availability |
 |---|---|---|---|---|---|---|---|---|
-| HIGH | Will Shipley (PHI) | RB | 5.32 | 3 | 136 | 5% | Austin Ekeler | ESPN_FREE_AGENT |
-| LOW | Mark Andrews (BAL) | TE | 0 | — | 114 | 50% | Pat Freiermuth | ESPN_FREE_AGENT |
+| MEDIUM | Darren Waller (CAR) | TE | 7.3 | 12 | 115 | 20% | Pat Freiermuth | ESPN_WAIVERS |
+| LOW | Michael Mayer (LV) | TE | 6.22 | 13 | 114 | 21% | Pat Freiermuth | ESPN_WAIVERS |
+| LOW | Audric Estime (NO) | RB | 7.27 | 18 | 144 | 10% | Austin Ekeler | ESPN_WAIVERS |
+| LOW | Dallas Goedert (PHI) | TE | 7.8 | — | 119 | 62% | Pat Freiermuth | ESPN_WAIVERS |
+| LOW | Will Shipley (PHI) | RB | 3.4 | — | 148 | 5% | Austin Ekeler | ESPN_WAIVERS |
+| LOW | Las Vegas Raiders (LV) | D/ST | 8.98 | — | — | 3% | Jets D/ST | ESPN_WAIVERS |
+| LOW | New York Giants (NYG) | D/ST | 8.59 | — | — | 17% | Jets D/ST | ESPN_WAIVERS |
+| LOW | Carolina Panthers (CAR) | D/ST | 8.54 | — | — | 12% | Jets D/ST | ESPN_WAIVERS |
+| LOW | Indianapolis Colts (IND) | D/ST | 8.19 | — | — | 5% | Jets D/ST | ESPN_WAIVERS |
 
-## Matchup — Week 13 vs Geno Smith (4-8-0)
+## Matchup — Week 14 vs T.N.T (5-8-0)
 
-ESPN projections (current slots): you **128.26** vs **128.12** (+0.1). Close: start the best projection.
-Their starters: Justin Jefferson 19.15, Jahmyr Gibbs 29.92, Rome Odunze 12.25, Kyle Monangai 8.81, Khalil Shakir 10.67, T.J. Hockenson 12.25, Chargers D/ST 7.16, Joe Milton III 19.24, Simi Fehoko 8.67
+ESPN projections (current slots): you **101.57** vs **108.02** (-6.5). Close: start the best projection.
+Their starters: Josh Allen 22.74, Ja'Marr Chase 21.34, Aaron Jones Sr. 11.03, Jordyn Tyson 7.97, Samaje Perine 8.12, 49ers D/ST 7.37, Ollie Gordon II 14.49, Cooper Kupp 7.16, Cade Otton 7.8
 
 ## FAAB market (league winning bids)
 
@@ -40,13 +47,11 @@ Most FAAB left: JFT $100, GENO $94, CCT $71, ME $71
 
 **Repository behind ESPN:** 16 unlogged move(s); roster diff {'on_espn_not_in_repo': ['Austin Ekeler', 'Fernando Mendoza', 'Jets D/ST', 'Packers D/ST', 'Pat Freiermuth'], 'in_repo_not_on_espn': ['Bam Knight', 'Commanders D/ST', 'J.J. McCarthy', 'Keaton Mitchell', 'Kendre Miller', 'Kyler Murray']}. Use ESPN state for advice; Codex should ingest intelligence/reconcile/pending/.
 
-## Week 12 (ESPN league scoring)
+## Week 13 (ESPN league scoring)
 
-Starters scored **117.2**.
-Top bench: Sam Darnold 19.04, Fernando Mendoza 13.96, Austin Ekeler 5.9
+Starters scored **115.18**.
+Top bench: Pat Freiermuth 12.8, Ryan Flournoy 7.3, Austin Ekeler 5.2
 
 ## Notes
 
 - 1 open roster spot(s): a claim needs no drop.
-
-Not matched to FantasyPros: Jets D/ST
