@@ -7,10 +7,10 @@ _For the 2027 redraft auction. Points are ESPN league scoring, season to date._
 | Pos | Drafted | $ spent | Median $ | Max $ | Median pts | $30+ pts | $10-29 pts | $2-9 pts | $1 pts |
 |---|---|---|---|---|---|---|---|---|---|
 | QB | 20 | $128 | $4.5 | $26 | 215.8 | — | 198.2 (4) | 224.5 (13) | 202.2 (3) |
-| RB | 63 | $1027 | $8 | $67 | 92.3 | 206.7 (14) | 92.3 (15) | 85.0 (18) | 54.2 (16) |
+| RB | 63 | $1027 | $8 | $67 | 92.3 | 206.7 (14) | 92.3 (15) | 85.0 (18) | 55.6 (16) |
 | WR | 73 | $1048 | $6 | $62 | 112.9 | 184.1 (16) | 153.4 (13) | 80.9 (26) | 54.5 (18) |
 | TE | 20 | $143 | $3.0 | $34 | 102.2 | 191.1 (2) | 100.3 (2) | 146.4 (7) | 84.3 (9) |
-| D/ST | 16 | $32 | $1.5 | $5 | 88.0 | — | — | 87.0 (8) | 89.5 (8) |
+| D/ST | 16 | $32 | $1.5 | $5 | 89.5 | — | — | 89.5 (8) | 89.5 (8) |
 
 Tier cells: median points (players).
 
@@ -37,34 +37,34 @@ Tier cells: median points (players).
 |---|---|---|---|---|
 | A.J. Brown (WR) | BE3 | $44 | 23.8 | paid like WR6, scored like WR65 |
 | De'Von Achane (RB) | JDD | $36 | 24.6 | paid like RB12, scored like RB57 |
-| Jeremiyah Love (RB) | BE3 | $28 | 53.4 | paid like RB15, scored like RB48 |
-| Jadarian Price (RB) | CCT | $27 | 51.3 | paid like RB18, scored like RB50 |
-| Terry McLaurin (WR) | JFT | $12 | 46.0 | paid like WR28, scored like WR58 |
+| Jeremiyah Love (RB) | BE3 | $28 | 53.4 | paid like RB15, scored like RB49 |
+| Jadarian Price (RB) | CCT | $27 | 51.3 | paid like RB18, scored like RB51 |
+| Terry McLaurin (WR) | JFT | $12 | 46.0 | paid like WR28, scored like WR59 |
 | Ladd McConkey (WR) | PbP | $31 | 97.3 | paid like WR14, scored like WR42 |
 | Rashee Rice (WR) | AAGD | $32 | 103.8 | paid like WR13, scored like WR40 |
 | Travis Etienne Jr. (RB) | PbP | $28 | 72.2 | paid like RB16, scored like RB40 |
 | Saquon Barkley (RB) | C$ | $44 | 98.7 | paid like RB9, scored like RB30 |
-| MarShawn Lloyd (RB) | ME | $18 | 63.3 | paid like RB22, scored like RB42 |
+| MarShawn Lloyd (RB) | ME | $18 | 63.3 | paid like RB22, scored like RB43 |
+| Josh Jacobs (RB) | JFT | $10 | 54.5 | paid like RB29, scored like RB48 |
 | Davante Adams (WR) | J3 | $19 | 106.0 | paid like WR21, scored like WR39 |
-| Josh Jacobs (RB) | JFT | $10 | 54.5 | paid like RB29, scored like RB47 |
 
 ## How each manager spent
 
 | Team | Pts drafted | Top-3 share | $1 players | Priciest | QB $ | RB $ | WR $ | TE $ | D/ST $ |
 |---|---|---|---|---|---|---|---|---|---|
-| Joe's Finest Team (JFT) | 2356.0 | 52% | 0 | Ashton Jeanty $44 | 8 | 80 | 72 | 34 | 3 |
+| Joe's Finest Team (JFT) | 2367.8 | 52% | 0 | Ashton Jeanty $44 | 8 | 80 | 72 | 34 | 3 |
 | DeVonta Be Kidding Me (ME) | 2256.4 | 53% | 2 | James Cook III $47 | 9 | 114 | 60 | 13 | 4 |
-| Justmyluck3 (J3) | 2185.2 | 46% | 1 | Derrick Henry $44 | 17 | 91 | 63 | 12 | 7 |
-| I Loveland Rice Krispies (AAGD) | 2107.3 | 56% | 2 | Chase Brown $47 | 5 | 114 | 57 | 21 | 1 |
+| Justmyluck3 (J3) | 2197.2 | 46% | 1 | Derrick Henry $44 | 17 | 91 | 63 | 12 | 7 |
+| I Loveland Rice Krispies (AAGD) | 2114.9 | 56% | 2 | Chase Brown $47 | 5 | 114 | 57 | 21 | 1 |
 | You're a JaGoff (PbP) | 1988.7 | 60% | 7 | Jonathan Taylor $50 | 4 | 79 | 111 | 4 | 2 |
-| Bills Mafia (BM) | 1978.6 | 79% | 8 | Amon-Ra St. Brown $55 | 22 | 57 | 117 | 2 | 2 |
-| Horton (CCT) | 1977.7 | 52% | 7 | Kenneth Walker III $39 | 7 | 117 | 65 | 9 | 1 |
+| Bills Mafia (BM) | 1983.8 | 79% | 8 | Amon-Ra St. Brown $55 | 22 | 57 | 117 | 2 | 2 |
+| Horton (CCT) | 1983.0 | 52% | 7 | Kenneth Walker III $39 | 7 | 117 | 65 | 9 | 1 |
 | Geno Smith (GENO) | 1809.5 | 70% | 3 | Jahmyr Gibbs $67 | 5 | 85 | 100 | 8 | 2 |
-| T.N.T (FFT) | 1742.2 | 78% | 10 | Puka Nacua $62 | 26 | 12 | 127 | 33 | 2 |
-| $Cmoney$ (C$) | 1630.7 | 62% | 1 | Saquon Barkley $44 | 9 | 95 | 83 | 5 | 2 |
-| Tom Brady of Ass (JDD) | 1588.1 | 75% | 8 | Bijan Robinson $61 | 10 | 102 | 85 | 1 | 2 |
+| T.N.T (FFT) | 1746.4 | 78% | 10 | Puka Nacua $62 | 26 | 12 | 127 | 33 | 2 |
+| $Cmoney$ (C$) | 1659.2 | 62% | 1 | Saquon Barkley $44 | 9 | 95 | 83 | 5 | 2 |
+| Tom Brady of Ass (JDD) | 1610.8 | 75% | 8 | Bijan Robinson $61 | 10 | 102 | 85 | 1 | 2 |
 | SHOWSTOPPERS (BE3) | 1547.2 | 55% | 5 | A.J. Brown $44 | 6 | 81 | 108 | 1 | 4 |
 
 ## James's auction
 
-Bijan Robinson $61 → 247.2 · CeeDee Lamb $53 → 286.6 · De'Von Achane $36 → 24.6 · Tetairoa McMillan $18 → 192.2 · Luther Burden III $10 → 161.6 · Jalen Hurts $10 → 96.02 · Josh Downs $2 → 119.2 · Ray Davis $2 → 14.7 · Mark Andrews $1 → 84.3 · Eagles D/ST $1 → 69.0 · Browns D/ST $1 → 91.0 · Nicholas Singleton $1 → 1.9 · Dylan Sampson $1 → 55.3 · Ja'Kobi Lane $1 → 27.0 · Kendre Miller $1 → 40.6 · Kayshon Boutte $1 → 76.9
+Bijan Robinson $61 → 247.2 · CeeDee Lamb $53 → 307.5 · De'Von Achane $36 → 24.6 · Tetairoa McMillan $18 → 192.2 · Luther Burden III $10 → 161.6 · Jalen Hurts $10 → 96.02 · Josh Downs $2 → 119.2 · Ray Davis $2 → 14.7 · Mark Andrews $1 → 84.3 · Eagles D/ST $1 → 69.0 · Browns D/ST $1 → 91.0 · Nicholas Singleton $1 → 1.9 · Dylan Sampson $1 → 55.3 · Ja'Kobi Lane $1 → 27.0 · Kendre Miller $1 → 42.4 · Kayshon Boutte $1 → 76.9
