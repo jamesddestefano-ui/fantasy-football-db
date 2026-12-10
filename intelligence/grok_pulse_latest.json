@@ -1,1 +1,99 @@
-PLACEHOLDER
+{
+  "league": "mongo",
+  "espn_league_id": "1470431049",
+  "espn_team_id": 2,
+  "team": "Tom Brady of Ass / JDD",
+  "pulse_id": "mongo-grok-pulse-2026-12-10T071500Z",
+  "generated_at": "2026-12-10T07:00:00Z",
+  "completed_at": "2026-12-10T07:15:00Z",
+  "week": 14,
+  "season": 2026,
+  "run_type": "overnight_2am_et",
+  "source_status": {
+    "official_nfl_team": "OK",
+    "beat_reporting": "OK",
+    "x_direct": "OK",
+    "experts": "OK",
+    "analytics": "LIMITED"
+  },
+  "scope": {
+    "repository": "jamesddestefano-ui/fantasy-football-db",
+    "branch": "main",
+    "internal_league_id": "mongo",
+    "intelligence_only": true,
+    "sparta_touched": false,
+    "dfs_touched": false,
+    "props_touched": false
+  },
+  "roster_context": {
+    "source": "ESPN snapshot 2026-12-09T00:10:10Z noted in board; prior 2026-12-06T22:54:29Z still referenced. FAAB remaining $27. Record 4-8-0. Roster 16 players including Deshaun Watson on IR. Intelligence only. Overnight Thursday Dec 10 ~2AM ET. No ownership or FAAB change by this Pulse.",
+    "faab_remaining": 27,
+    "roster_count": 16,
+    "ir": ["Deshaun Watson"],
+    "record": "4-8-0",
+    "current_roster_names": ["Bijan Robinson", "CeeDee Lamb", "Tetairoa McMillan", "Luther Burden III", "Josh Downs", "Dylan Sampson", "Kaelon Black", "Ryan Flournoy", "Chig Okonkwo", "Sam Darnold", "Fernando Mendoza", "Packers D/ST", "Pat Freiermuth", "Austin Ekeler", "Jets D/ST", "Deshaun Watson"]
+  },
+  "player_signals": [
+    {
+      "player": "CeeDee Lamb",
+      "team": "DAL",
+      "status": "ATTRIBUTED_REPORT",
+      "summary": "Ankle injury report holds from prior: nursing from Week 13 MNF. Coach Schottenheimer (via Archer/ESPN) not concerned; expected available after Week 14 bye for Week 15. No new material updates overnight into 2AM ET Dec 10.",
+      "mongo_impact": "OWNED WR. Minor ankle, bye rest. Low urgency. Intelligence only.",
+      "urgency": "LOW",
+      "availability": "OWNED",
+      "sources": ["https://www.cbssports.com/fantasy/football/news/cowboys-ceedee-lamb-nursing-ankle-injury-should-play-week-15/"]
+    },
+    {
+      "player": "Sam Darnold",
+      "team": "SEA",
+      "status": "CONFIRMED_FACT",
+      "summary": "No new injury designation. Not on Week 14 injury report as of latest checks (TheSportsWire/official). Expected starter vs NYG. MNF performance holds. No overnight updates.",
+      "mongo_impact": "OWNED QB. Positive. Startable. Intelligence only.",
+      "urgency": "LOW",
+      "availability": "OWNED"
+    },
+    {
+      "player": "Deshaun Watson",
+      "team": "CLE",
+      "status": "ATTRIBUTED_REPORT",
+      "summary": "Remains on IR. Prior long-term reports (multiple surgeries, out to late 2027, expected release) hold unchanged. No new overnight reports.",
+      "mongo_impact": "OWNED QB on IR for season and likely 2027. High impact long-term. Intelligence only.",
+      "urgency": "HIGH",
+      "availability": "OWNED",
+      "sources": ["https://www.nfl.com/news/deshaun-watson-multiple-surgeries-browns-to-release-qb-march"]
+    },
+    {
+      "player": "Bijan Robinson",
+      "team": "ATL",
+      "status": "CONFIRMED_FACT",
+      "summary": "Not on Week 14 injury report. Played Week 13 (modest rushing, solid receiving). No new designation. Expected active vs CLE. Penix IR (not owned) noted but no status change for Bijan.",
+      "mongo_impact": "OWNED RB. Startable. Intelligence only.",
+      "urgency": "LOW",
+      "availability": "OWNED"
+    }
+  ],
+  "waiver_signals": [],
+  "lineup_signals": [
+    {
+      "type": "overnight_2am_week14",
+      "status": "ATTRIBUTED_REPORT",
+      "summary": "No material new injuries or status changes for owned players overnight. CeeDee Lamb ankle holds with bye. Darnold, Bijan, others no designations. Watson IR holds. DAL on bye. Record 4-8-0. Lineup manager decision for Week 14. Intelligence only.",
+      "urgency": "LOW"
+    }
+  ],
+  "expert_signals": [
+    {
+      "topic": "Week 14 injury landscape",
+      "status": "ATTRIBUTED_REPORT",
+      "summary": "Broader league: Gibbs ankle DNP Wednesday (not owned). Penix IR, Montgomery IR, Drake Maye OUT for TNF, etc. No impact on Mongo owned core.",
+      "mongo_impact": "None for owned players. Intelligence only."
+    }
+  ],
+  "material_changes": [],
+  "no_material_change": true,
+  "summary": "2:00 AM ET overnight Dec 10 refresh (Week 14). No material changes since prior Pulse. CeeDee Lamb ankle report holds (expected after bye). Darnold, Bijan no new designations. Watson IR long-term outlook unchanged. Record 4-8-0 and FAAB $27 hold. No ownership/FAAB/lineup action. Intelligence only.",
+  "prior_pulse_id": "mongo-grok-pulse-2026-12-10T051500Z",
+  "prior_completed_at": "2026-12-10T05:15:00Z",
+  "source_status_notes": "Official NFL/team OK (injury reports, coach comments). Beat reporting OK. x_direct OK (no material conflicting posts on owned). Experts OK. Analytics LIMITED. ESPN ownership snapshots available; no ownership change by this Pulse."
+}
