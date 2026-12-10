@@ -1,4 +1,4 @@
-# Mongo FAAB market (as of 2026-12-09T00:10:10Z)
+# Mongo FAAB market (as of 2026-12-10T01:26:35Z)
 
 _What Mongo managers actually pay. Use for bid sizing; never availability._
 
@@ -7,27 +7,27 @@ _What Mongo managers actually pay. Use for bid sizing; never availability._
 | Team | Left | Spent |
 |---|---|---|
 | Joe's Finest Team (JFT) | $100 | $0 |
-| Geno Smith (GENO) | $94 | $6 |
+| Geno Smith (GENO) | $79 | $21 |
 | Horton (CCT) | $71 | $29 |
 | DeVonta Be Kidding Me (ME) | $71 | $29 |
-| Bills Mafia (BM) | $69 | $31 |
 | $Cmoney$ (C$) | $61 | $39 |
+| Bills Mafia (BM) | $45 | $55 |
 | I Loveland Rice Krispies (AAGD) | $30 | $70 |
 | Tom Brady of Ass (JDD) | $27 | $73 |
-| Justmyluck3 (J3) | $24 | $76 |
 | SHOWSTOPPERS (BE3) | $22 | $78 |
-| You're a JaGoff (PbP) | $19 | $81 |
 | T.N.T (FFT) | $16 | $84 |
+| Justmyluck3 (J3) | $15 | $85 |
+| You're a JaGoff (PbP) | $15 | $85 |
 
 ## Winning bids by position (paid claims)
 
 | Pos | Claims | Paid | Median | 75th % | Max |
 |---|---|---|---|---|---|
 | D/ST | 26 | 26 | $3 | $3 | $7 |
-| QB | 18 | 18 | $2.5 | $7.2 | $13 |
-| RB | 25 | 25 | $7 | $13 | $23 |
-| TE | 15 | 15 | $3 | $6.5 | $9 |
-| WR | 31 | 31 | $5 | $8 | $19 |
+| QB | 19 | 19 | $3 | $8 | $13 |
+| RB | 27 | 27 | $9 | $13.5 | $24 |
+| TE | 16 | 16 | $4.5 | $7 | $9 |
+| WR | 32 | 32 | $4.5 | $8 | $19 |
 
 Winners typically beat the runner-up bid by **$2.0** (median).
 
@@ -35,6 +35,7 @@ Winners typically beat the runner-up bid by **$2.0** (median).
 
 | Wk | Player | Pos | Team | Bid | Runner-up |
 |---|---|---|---|---|---|
+| 14 | Isiah Pacheco (DET) | RB | Bills Mafia | $24 | — |
 | 4 | Jaylen Wright (MIA) | RB | You're a JaGoff | $23 | $12 |
 | 4 | Ollie Gordon II (MIA) | RB | T.N.T | $21 | $15 |
 | 7 | Omar Cooper Jr. (NYJ) | WR | I Loveland Rice Krispies | $19 | $10 |
@@ -49,7 +50,6 @@ Winners typically beat the runner-up bid by **$2.0** (median).
 | 7 | Ja'Kobi Lane (BAL) | WR | I Loveland Rice Krispies | $12 | $4 |
 | 5 | Dohnte Meyers (CIN) | WR | Justmyluck3 | $11 | — |
 | 13 | Tyrone Tracy Jr. (NYG) | RB | DeVonta Be Kidding Me | $11 | — |
-| 3 | Emanuel Wilson (SEA) | RB | T.N.T | $10 | $6 |
 
 James: won 18 claim(s) for $73; lost 10.
 - Week 3: Tre Tucker at $4 (FAILED_INVALIDPLAYERSOURCE)

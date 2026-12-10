@@ -1,6 +1,6 @@
 {
  "league": "mongo",
- "observed_at": "2026-12-09T00:10:10Z",
+ "observed_at": "2026-12-10T01:26:35Z",
  "kind": "INTELLIGENCE_FAAB_MARKET",
  "budgets": [
   {
@@ -12,8 +12,8 @@
   {
    "team": "Geno Smith",
    "abbrev": "GENO",
-   "remaining": 94,
-   "spent": 6
+   "remaining": 79,
+   "spent": 21
   },
   {
    "team": "Horton",
@@ -28,16 +28,16 @@
    "spent": 29
   },
   {
-   "team": "Bills Mafia",
-   "abbrev": "BM",
-   "remaining": 69,
-   "spent": 31
-  },
-  {
    "team": "$Cmoney$",
    "abbrev": "C$",
    "remaining": 61,
    "spent": 39
+  },
+  {
+   "team": "Bills Mafia",
+   "abbrev": "BM",
+   "remaining": 45,
+   "spent": 55
   },
   {
    "team": "I Loveland Rice Krispies",
@@ -52,28 +52,28 @@
    "spent": 73
   },
   {
-   "team": "Justmyluck3",
-   "abbrev": "J3",
-   "remaining": 24,
-   "spent": 76
-  },
-  {
    "team": "SHOWSTOPPERS",
    "abbrev": "BE3",
    "remaining": 22,
    "spent": 78
   },
   {
-   "team": "You're a JaGoff",
-   "abbrev": "PbP",
-   "remaining": 19,
-   "spent": 81
-  },
-  {
    "team": "T.N.T",
    "abbrev": "FFT",
    "remaining": 16,
    "spent": 84
+  },
+  {
+   "team": "Justmyluck3",
+   "abbrev": "J3",
+   "remaining": 15,
+   "spent": 85
+  },
+  {
+   "team": "You're a JaGoff",
+   "abbrev": "PbP",
+   "remaining": 15,
+   "spent": 85
   }
  ],
  "by_position": {
@@ -85,30 +85,30 @@
    "max": 7
   },
   "QB": {
-   "claims": 18,
-   "paid_claims": 18,
-   "median": 2.5,
-   "p75": 7.2,
+   "claims": 19,
+   "paid_claims": 19,
+   "median": 3.0,
+   "p75": 8.0,
    "max": 13
   },
   "RB": {
-   "claims": 25,
-   "paid_claims": 25,
-   "median": 7.0,
-   "p75": 13.0,
-   "max": 23
+   "claims": 27,
+   "paid_claims": 27,
+   "median": 9.0,
+   "p75": 13.5,
+   "max": 24
   },
   "TE": {
-   "claims": 15,
-   "paid_claims": 15,
-   "median": 3.0,
-   "p75": 6.5,
+   "claims": 16,
+   "paid_claims": 16,
+   "median": 4.5,
+   "p75": 7.0,
    "max": 9
   },
   "WR": {
-   "claims": 31,
-   "paid_claims": 31,
-   "median": 5.0,
+   "claims": 32,
+   "paid_claims": 32,
+   "median": 4.5,
    "p75": 8.0,
    "max": 19
   }
@@ -178,9 +178,27 @@
    "claims": 7,
    "spent": 37,
    "max": 11
+  },
+  "14": {
+   "claims": 5,
+   "spent": 52,
+   "max": 24
   }
  },
  "top_claims": [
+  {
+   "processed_at": "2026-12-09T08:33:10Z",
+   "week": 14,
+   "player": "Isiah Pacheco",
+   "position": "RB",
+   "nfl_team": "DET",
+   "team": "Bills Mafia",
+   "team_id": 10,
+   "winning_bid": 24,
+   "losing_bids": [],
+   "runner_up_bid": null,
+   "overpay_vs_runner_up": null
+  },
   {
    "processed_at": "2026-09-30T07:20:03Z",
    "week": 4,
@@ -400,21 +418,6 @@
    "losing_bids": [],
    "runner_up_bid": null,
    "overpay_vs_runner_up": null
-  },
-  {
-   "processed_at": "2026-09-23T07:27:31Z",
-   "week": 3,
-   "player": "Emanuel Wilson",
-   "position": "RB",
-   "nfl_team": "SEA",
-   "team": "T.N.T",
-   "team_id": 6,
-   "winning_bid": 10,
-   "losing_bids": [
-    6
-   ],
-   "runner_up_bid": 6,
-   "overpay_vs_runner_up": 4
   }
  ],
  "median_overpay_vs_runner_up": 2.0,
@@ -1178,7 +1181,7 @@
    "week": 6,
    "player": "Brandin Cooks",
    "position": "WR",
-   "nfl_team": "FA",
+   "nfl_team": "SF",
    "team": "I Loveland Rice Krispies",
    "team_id": 1,
    "winning_bid": 2,
@@ -2097,6 +2100,73 @@
    "team": "T.N.T",
    "team_id": 6,
    "winning_bid": 2,
+   "losing_bids": [],
+   "runner_up_bid": null,
+   "overpay_vs_runner_up": null
+  },
+  {
+   "processed_at": "2026-12-09T08:33:10Z",
+   "week": 14,
+   "player": "Audric Estime",
+   "position": "RB",
+   "nfl_team": "NO",
+   "team": "Justmyluck3",
+   "team_id": 3,
+   "winning_bid": 9,
+   "losing_bids": [],
+   "runner_up_bid": null,
+   "overpay_vs_runner_up": null
+  },
+  {
+   "processed_at": "2026-12-09T08:33:10Z",
+   "week": 14,
+   "player": "Cam Ward",
+   "position": "QB",
+   "nfl_team": "TEN",
+   "team": "Geno Smith",
+   "team_id": 12,
+   "winning_bid": 8,
+   "losing_bids": [
+    4
+   ],
+   "runner_up_bid": 4,
+   "overpay_vs_runner_up": 4
+  },
+  {
+   "processed_at": "2026-12-09T08:33:10Z",
+   "week": 14,
+   "player": "Isiah Pacheco",
+   "position": "RB",
+   "nfl_team": "DET",
+   "team": "Bills Mafia",
+   "team_id": 10,
+   "winning_bid": 24,
+   "losing_bids": [],
+   "runner_up_bid": null,
+   "overpay_vs_runner_up": null
+  },
+  {
+   "processed_at": "2026-12-09T08:33:10Z",
+   "week": 14,
+   "player": "AJ Barner",
+   "position": "TE",
+   "nfl_team": "SEA",
+   "team": "Geno Smith",
+   "team_id": 12,
+   "winning_bid": 7,
+   "losing_bids": [],
+   "runner_up_bid": null,
+   "overpay_vs_runner_up": null
+  },
+  {
+   "processed_at": "2026-12-09T08:33:10Z",
+   "week": 14,
+   "player": "Xavier Restrepo",
+   "position": "WR",
+   "nfl_team": "TEN",
+   "team": "You're a JaGoff",
+   "team_id": 4,
+   "winning_bid": 4,
    "losing_bids": [],
    "runner_up_bid": null,
    "overpay_vs_runner_up": null

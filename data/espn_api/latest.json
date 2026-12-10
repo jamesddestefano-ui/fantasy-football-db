@@ -2,7 +2,7 @@
  "league": "mongo",
  "espn_league_id": "1470431049",
  "season": 2026,
- "observed_at": "2026-12-09T00:10:10Z",
+ "observed_at": "2026-12-10T01:26:35Z",
  "scoring_period": 14,
  "authority": "ESPN current ownership evidence as of observed_at (read-only API). Does not by itself write transactions; availability must be re-checked before a claim.",
  "faab_budget": 100,
@@ -34,8 +34,8 @@
     "nfl_team": "ATL",
     "espn_id": "4430807",
     "injury_status": "NORMAL",
-    "proj": 19.11,
-    "pct_owned": 99.7,
+    "proj": 19.14,
+    "pct_owned": 99.9,
     "slot": "RB"
    },
    {
@@ -45,7 +45,7 @@
     "espn_id": "4241389",
     "injury_status": "NORMAL",
     "proj": 0.0,
-    "pct_owned": 99.8,
+    "pct_owned": 99.9,
     "slot": "WR"
    },
    {
@@ -55,7 +55,7 @@
     "espn_id": "4685472",
     "injury_status": "NORMAL",
     "proj": 15.35,
-    "pct_owned": 97.8,
+    "pct_owned": 97.9,
     "slot": "WR"
    },
    {
@@ -65,7 +65,7 @@
     "espn_id": "4685278",
     "injury_status": "NORMAL",
     "proj": 12.97,
-    "pct_owned": 93.8,
+    "pct_owned": 93.2,
     "slot": "FLEX"
    },
    {
@@ -75,7 +75,7 @@
     "espn_id": "4688813",
     "injury_status": "NORMAL",
     "proj": 11.12,
-    "pct_owned": 73.6,
+    "pct_owned": 77.4,
     "slot": "FLEX"
    },
    {
@@ -84,8 +84,8 @@
     "nfl_team": "CLE",
     "espn_id": "5081397",
     "injury_status": "NORMAL",
-    "proj": 9.06,
-    "pct_owned": 32.9,
+    "proj": 9.05,
+    "pct_owned": 32.8,
     "slot": "RB"
    },
    {
@@ -95,7 +95,7 @@
     "espn_id": "4696044",
     "injury_status": "NORMAL",
     "proj": 5.45,
-    "pct_owned": 33.4,
+    "pct_owned": 31.9,
     "slot": "BN"
    },
    {
@@ -105,7 +105,7 @@
     "espn_id": "5083754",
     "injury_status": "NORMAL",
     "proj": 0.0,
-    "pct_owned": 27.0,
+    "pct_owned": 24.0,
     "slot": "BN"
    },
    {
@@ -115,7 +115,7 @@
     "espn_id": "4360635",
     "injury_status": "NORMAL",
     "proj": 8.6,
-    "pct_owned": 70.0,
+    "pct_owned": 65.0,
     "slot": "TE"
    },
    {
@@ -125,7 +125,7 @@
     "espn_id": "3912547",
     "injury_status": "NORMAL",
     "proj": 16.34,
-    "pct_owned": 56.5,
+    "pct_owned": 45.3,
     "slot": "QB"
    },
    {
@@ -135,7 +135,7 @@
     "espn_id": "4837248",
     "injury_status": "NORMAL",
     "proj": 22.17,
-    "pct_owned": 28.7,
+    "pct_owned": 38.3,
     "slot": "BN"
    },
    {
@@ -145,7 +145,7 @@
     "espn_id": "-16009",
     "injury_status": "NORMAL",
     "proj": 7.09,
-    "pct_owned": 52.8,
+    "pct_owned": 42.5,
     "slot": "D/ST"
    },
    {
@@ -155,7 +155,7 @@
     "espn_id": "4361411",
     "injury_status": "NORMAL",
     "proj": 6.72,
-    "pct_owned": 36.8,
+    "pct_owned": 37.7,
     "slot": "BN"
    },
    {
@@ -165,7 +165,7 @@
     "espn_id": "3068267",
     "injury_status": "NORMAL",
     "proj": 7.61,
-    "pct_owned": 18.6,
+    "pct_owned": 16.6,
     "slot": "BN"
    },
    {
@@ -174,8 +174,8 @@
     "nfl_team": "NYJ",
     "espn_id": "-16020",
     "injury_status": "NORMAL",
-    "proj": 6.4,
-    "pct_owned": 14.8,
+    "proj": 6.39,
+    "pct_owned": 13.9,
     "slot": "BN"
    }
   ]
@@ -210,7 +210,7 @@
      "name": "Javonte Williams",
      "position": "RB",
      "nfl_team": "DAL",
-     "slot": "RB",
+     "slot": "BN",
      "proj": 0.0,
      "injury_status": "NORMAL"
     },
@@ -250,7 +250,7 @@
      "name": "Jaylen Warren",
      "position": "RB",
      "nfl_team": "PIT",
-     "slot": "FLEX",
+     "slot": "RB",
      "proj": 13.51,
      "injury_status": "NORMAL"
     },
@@ -258,7 +258,7 @@
      "name": "Trevor Lawrence",
      "position": "QB",
      "nfl_team": "JAX",
-     "slot": "QB",
+     "slot": "BN",
      "proj": 19.06,
      "injury_status": "NORMAL"
     },
@@ -266,7 +266,7 @@
      "name": "Tyler Allgeier",
      "position": "RB",
      "nfl_team": "ARI",
-     "slot": "FLEX",
+     "slot": "BN",
      "proj": 0.0,
      "injury_status": "NORMAL"
     },
@@ -274,7 +274,7 @@
      "name": "Jalen Coker",
      "position": "WR",
      "nfl_team": "CAR",
-     "slot": "BN",
+     "slot": "FLEX",
      "proj": 11.39,
      "injury_status": "NORMAL"
     },
@@ -298,7 +298,7 @@
      "name": "Kirk Cousins",
      "position": "QB",
      "nfl_team": "MIN",
-     "slot": "BN",
+     "slot": "QB",
      "proj": 20.28,
      "injury_status": "NORMAL"
     },
@@ -306,7 +306,7 @@
      "name": "Pat Bryant",
      "position": "WR",
      "nfl_team": "DEN",
-     "slot": "BN",
+     "slot": "FLEX",
      "proj": 9.96,
      "injury_status": "NORMAL"
     },
@@ -342,7 +342,7 @@
      "position": "RB",
      "nfl_team": "ATL",
      "slot": "RB",
-     "proj": 19.11,
+     "proj": 19.14,
      "injury_status": "NORMAL"
     },
     {
@@ -382,7 +382,7 @@
      "position": "RB",
      "nfl_team": "CLE",
      "slot": "RB",
-     "proj": 9.06,
+     "proj": 9.05,
      "injury_status": "NORMAL"
     },
     {
@@ -454,7 +454,7 @@
      "position": "D/ST",
      "nfl_team": "NYJ",
      "slot": "BN",
-     "proj": 6.4,
+     "proj": 6.39,
      "injury_status": "NORMAL"
     }
    ]
@@ -465,8 +465,8 @@
    "abbrev": "J3",
    "record": "6-7-0",
    "points_for": 1688.92,
-   "faab_remaining": 24,
-   "faab_spent": 76,
+   "faab_remaining": 15,
+   "faab_spent": 85,
    "roster": [
     {
      "name": "Derrick Henry",
@@ -489,7 +489,7 @@
      "position": "RB",
      "nfl_team": "HOU",
      "slot": "BN",
-     "proj": 10.52,
+     "proj": 0.0,
      "injury_status": "NORMAL"
     },
     {
@@ -573,14 +573,6 @@
      "injury_status": "NORMAL"
     },
     {
-     "name": "Germie Bernard",
-     "position": "WR",
-     "nfl_team": "PIT",
-     "slot": "FLEX",
-     "proj": 6.14,
-     "injury_status": "NORMAL"
-    },
-    {
      "name": "Seth McGowan",
      "position": "RB",
      "nfl_team": "IND",
@@ -603,6 +595,14 @@
      "slot": "BN",
      "proj": 19.43,
      "injury_status": "NORMAL"
+    },
+    {
+     "name": "Audric Estime",
+     "position": "RB",
+     "nfl_team": "NO",
+     "slot": "FLEX",
+     "proj": 7.27,
+     "injury_status": "NORMAL"
     }
    ]
   },
@@ -612,8 +612,8 @@
    "abbrev": "PbP",
    "record": "7-6-0",
    "points_for": 1654.6,
-   "faab_remaining": 19,
-   "faab_spent": 81,
+   "faab_remaining": 15,
+   "faab_spent": 85,
    "roster": [
     {
      "name": "Jonathan Taylor",
@@ -644,7 +644,7 @@
      "position": "WR",
      "nfl_team": "ATL",
      "slot": "WR",
-     "proj": 14.01,
+     "proj": 14.04,
      "injury_status": "NORMAL"
     },
     {
@@ -660,7 +660,7 @@
      "position": "TE",
      "nfl_team": "CLE",
      "slot": "TE",
-     "proj": 11.07,
+     "proj": 11.05,
      "injury_status": "NORMAL"
     },
     {
@@ -684,7 +684,7 @@
      "position": "RB",
      "nfl_team": "DEN",
      "slot": "RB",
-     "proj": 17.15,
+     "proj": 17.14,
      "injury_status": "NORMAL"
     },
     {
@@ -712,22 +712,6 @@
      "injury_status": "NORMAL"
     },
     {
-     "name": "Greg Dulcich",
-     "position": "TE",
-     "nfl_team": "MIA",
-     "slot": "BN",
-     "proj": 7.23,
-     "injury_status": "NORMAL"
-    },
-    {
-     "name": "Keaton Mitchell",
-     "position": "RB",
-     "nfl_team": "LAC",
-     "slot": "BN",
-     "proj": 9.41,
-     "injury_status": "NORMAL"
-    },
-    {
      "name": "Emanuel Wilson",
      "position": "RB",
      "nfl_team": "SEA",
@@ -741,6 +725,22 @@
      "nfl_team": "TEN",
      "slot": "BN",
      "proj": 8.55,
+     "injury_status": "NORMAL"
+    },
+    {
+     "name": "Xavier Restrepo",
+     "position": "WR",
+     "nfl_team": "TEN",
+     "slot": "BN",
+     "proj": 6.79,
+     "injury_status": "NORMAL"
+    },
+    {
+     "name": "Harrison Wallace III",
+     "position": "WR",
+     "nfl_team": "ARI",
+     "slot": "BN",
+     "proj": 0.0,
      "injury_status": "NORMAL"
     }
    ]
@@ -887,7 +887,7 @@
      "position": "WR",
      "nfl_team": "CLE",
      "slot": "FLEX",
-     "proj": 5.59,
+     "proj": 5.58,
      "injury_status": "NORMAL"
     }
    ]
@@ -946,7 +946,7 @@
      "position": "WR",
      "nfl_team": "HOU",
      "slot": "BN",
-     "proj": 8.13,
+     "proj": 8.18,
      "injury_status": "NORMAL"
     },
     {
@@ -970,7 +970,7 @@
      "position": "D/ST",
      "nfl_team": "SF",
      "slot": "D/ST",
-     "proj": 7.37,
+     "proj": 7.38,
      "injury_status": "NORMAL"
     },
     {
@@ -1108,7 +1108,7 @@
      "name": "Jakobi Meyers",
      "position": "WR",
      "nfl_team": "JAX",
-     "slot": "BN",
+     "slot": "FLEX",
      "proj": 9.7,
      "injury_status": "NORMAL"
     },
@@ -1117,7 +1117,7 @@
      "position": "TE",
      "nfl_team": "ATL",
      "slot": "TE",
-     "proj": 7.2,
+     "proj": 7.21,
      "injury_status": "NORMAL"
     },
     {
@@ -1140,7 +1140,7 @@
      "name": "Chris Rodriguez Jr.",
      "position": "RB",
      "nfl_team": "JAX",
-     "slot": "FLEX",
+     "slot": "BN",
      "proj": 4.33,
      "injury_status": "NORMAL"
     },
@@ -1223,7 +1223,7 @@
      "name": "Quinshon Judkins",
      "position": "RB",
      "nfl_team": "CLE",
-     "slot": "FLEX",
+     "slot": "RB",
      "proj": 14.93,
      "injury_status": "NORMAL"
     },
@@ -1239,7 +1239,7 @@
      "name": "Tyler Warren",
      "position": "TE",
      "nfl_team": "IND",
-     "slot": "BN",
+     "slot": "TE",
      "proj": 9.01,
      "injury_status": "NORMAL"
     },
@@ -1271,7 +1271,7 @@
      "name": "Christian Watson",
      "position": "WR",
      "nfl_team": "GB",
-     "slot": "WR",
+     "slot": "FLEX",
      "proj": 14.91,
      "injury_status": "NORMAL"
     },
@@ -1280,7 +1280,7 @@
      "position": "QB",
      "nfl_team": "SF",
      "slot": "QB",
-     "proj": 25.01,
+     "proj": 25.0,
      "injury_status": "NORMAL"
     },
     {
@@ -1295,7 +1295,7 @@
      "name": "Hunter Henry",
      "position": "TE",
      "nfl_team": "NE",
-     "slot": "TE",
+     "slot": "BN",
      "proj": 7.14,
      "injury_status": "NORMAL"
     },
@@ -1303,7 +1303,7 @@
      "name": "Keenan Allen",
      "position": "WR",
      "nfl_team": "SF",
-     "slot": "BN",
+     "slot": "WR",
      "proj": 8.52,
      "injury_status": "NORMAL"
     },
@@ -1311,7 +1311,7 @@
      "name": "Emmett Johnson",
      "position": "RB",
      "nfl_team": "KC",
-     "slot": "RB",
+     "slot": "BN",
      "proj": 6.58,
      "injury_status": "NORMAL"
     },
@@ -1339,8 +1339,8 @@
    "abbrev": "BM",
    "record": "10-3-0",
    "points_for": 1910.7,
-   "faab_remaining": 69,
-   "faab_spent": 31,
+   "faab_remaining": 45,
+   "faab_spent": 55,
    "roster": [
     {
      "name": "Jaxon Smith-Njigba",
@@ -1362,7 +1362,7 @@
      "name": "Lamar Jackson",
      "position": "QB",
      "nfl_team": "BAL",
-     "slot": "BN",
+     "slot": "IR",
      "proj": 0.0,
      "injury_status": "NORMAL"
     },
@@ -1403,7 +1403,7 @@
      "position": "WR",
      "nfl_team": "CLE",
      "slot": "FLEX",
-     "proj": 11.18,
+     "proj": 11.16,
      "injury_status": "NORMAL"
     },
     {
@@ -1412,14 +1412,6 @@
      "nfl_team": "BAL",
      "slot": "BN",
      "proj": 10.53,
-     "injury_status": "NORMAL"
-    },
-    {
-     "name": "Tyreek Hill",
-     "position": "WR",
-     "nfl_team": "FA",
-     "slot": "IR",
-     "proj": null,
      "injury_status": "NORMAL"
     },
     {
@@ -1451,15 +1443,7 @@
      "position": "QB",
      "nfl_team": "HOU",
      "slot": "QB",
-     "proj": 24.0,
-     "injury_status": "NORMAL"
-    },
-    {
-     "name": "Dalton Schultz",
-     "position": "TE",
-     "nfl_team": "HOU",
-     "slot": "BN",
-     "proj": 5.32,
+     "proj": 24.08,
      "injury_status": "NORMAL"
     },
     {
@@ -1476,6 +1460,22 @@
      "nfl_team": "BUF",
      "slot": "D/ST",
      "proj": 7.98,
+     "injury_status": "NORMAL"
+    },
+    {
+     "name": "Isiah Pacheco",
+     "position": "RB",
+     "nfl_team": "DET",
+     "slot": "BN",
+     "proj": 3.1,
+     "injury_status": "NORMAL"
+    },
+    {
+     "name": "Baker Mayfield",
+     "position": "QB",
+     "nfl_team": "TB",
+     "slot": "BN",
+     "proj": 18.21,
      "injury_status": "NORMAL"
     }
    ]
@@ -1510,7 +1510,7 @@
      "position": "WR",
      "nfl_team": "HOU",
      "slot": "WR",
-     "proj": 14.36,
+     "proj": 14.42,
      "injury_status": "NORMAL"
     },
     {
@@ -1565,7 +1565,7 @@
      "name": "Jacory Croskey-Merritt",
      "position": "RB",
      "nfl_team": "WAS",
-     "slot": "FLEX",
+     "slot": "BN",
      "proj": 10.62,
      "injury_status": "NORMAL"
     },
@@ -1573,8 +1573,8 @@
      "name": "KC Concepcion",
      "position": "WR",
      "nfl_team": "CLE",
-     "slot": "BN",
-     "proj": 11.99,
+     "slot": "FLEX",
+     "proj": 11.98,
      "injury_status": "NORMAL"
     },
     {
@@ -1582,7 +1582,7 @@
      "position": "RB",
      "nfl_team": "HOU",
      "slot": "BN",
-     "proj": 8.53,
+     "proj": 10.55,
      "injury_status": "NORMAL"
     },
     {
@@ -1602,19 +1602,11 @@
      "injury_status": "NORMAL"
     },
     {
-     "name": "Corey Kiner",
-     "position": "RB",
-     "nfl_team": "NE",
-     "slot": "BN",
-     "proj": 4.13,
-     "injury_status": "NORMAL"
-    },
-    {
      "name": "Bo Nix",
      "position": "QB",
      "nfl_team": "DEN",
      "slot": "QB",
-     "proj": 20.97,
+     "proj": 20.96,
      "injury_status": "NORMAL"
     },
     {
@@ -1623,6 +1615,14 @@
      "nfl_team": "CIN",
      "slot": "BN",
      "proj": 6.62,
+     "injury_status": "NORMAL"
+    },
+    {
+     "name": "Shedeur Sanders",
+     "position": "QB",
+     "nfl_team": "CLE",
+     "slot": "BN",
+     "proj": 20.05,
      "injury_status": "NORMAL"
     }
    ]
@@ -1633,8 +1633,8 @@
    "abbrev": "GENO",
    "record": "5-8-0",
    "points_for": 1643.56,
-   "faab_remaining": 94,
-   "faab_spent": 6,
+   "faab_remaining": 79,
+   "faab_spent": 21,
    "roster": [
     {
      "name": "Justin Jefferson",
@@ -1658,14 +1658,6 @@
      "nfl_team": "NYJ",
      "slot": "WR",
      "proj": 13.48,
-     "injury_status": "NORMAL"
-    },
-    {
-     "name": "TreVeyon Henderson",
-     "position": "RB",
-     "nfl_team": "NE",
-     "slot": "BN",
-     "proj": 0.0,
      "injury_status": "NORMAL"
     },
     {
@@ -1737,7 +1729,7 @@
      "position": "WR",
      "nfl_team": "LAR",
      "slot": "BN",
-     "proj": 9.45,
+     "proj": 9.46,
      "injury_status": "NORMAL"
     },
     {
@@ -1749,27 +1741,35 @@
      "injury_status": "NORMAL"
     },
     {
-     "name": "Chargers D/ST",
-     "position": "D/ST",
-     "nfl_team": "LAC",
-     "slot": "D/ST",
-     "proj": 7.14,
-     "injury_status": "NORMAL"
-    },
-    {
      "name": "Joe Milton III",
      "position": "QB",
      "nfl_team": "PHI",
-     "slot": "QB",
+     "slot": "BN",
      "proj": 21.2,
      "injury_status": "NORMAL"
     },
     {
-     "name": "Simi Fehoko",
-     "position": "WR",
-     "nfl_team": "ARI",
+     "name": "Cam Ward",
+     "position": "QB",
+     "nfl_team": "TEN",
+     "slot": "QB",
+     "proj": 19.74,
+     "injury_status": "NORMAL"
+    },
+    {
+     "name": "AJ Barner",
+     "position": "TE",
+     "nfl_team": "SEA",
      "slot": "BN",
-     "proj": 0.0,
+     "proj": 8.66,
+     "injury_status": "NORMAL"
+    },
+    {
+     "name": "Steelers D/ST",
+     "position": "D/ST",
+     "nfl_team": "PIT",
+     "slot": "D/ST",
+     "proj": 7.78,
      "injury_status": "NORMAL"
     }
    ]
@@ -1836,7 +1836,7 @@
      "position": "WR",
      "nfl_team": "HOU",
      "slot": "BN",
-     "proj": 8.87,
+     "proj": 8.9,
      "injury_status": "NORMAL"
     },
     {
@@ -1900,7 +1900,7 @@
      "position": "WR",
      "nfl_team": "HOU",
      "slot": "BN",
-     "proj": 8.57,
+     "proj": 8.61,
      "injury_status": "NORMAL"
     },
     {
@@ -1960,10 +1960,10 @@
   "matthew stafford": 3,
   "sam laporta": 3,
   "def:CIN": 3,
-  "germie bernard": 3,
   "seth mcgowan": 3,
   "ted hurst": 3,
   "anthony richardson": 3,
+  "audric estime": 3,
   "jonathan taylor": 4,
   "christopher olave": 4,
   "ladd mcconkey": 4,
@@ -1976,10 +1976,10 @@
   "antonio williams": 4,
   "caleb douglas": 4,
   "def:PHI": 4,
-  "greg dulcich": 4,
-  "keaton mitchell": 4,
   "emanuel wilson": 4,
   "elic ayomanor": 4,
+  "xavier restrepo": 4,
+  "harrison wallace": 4,
   "george pickens": 5,
   "breece hall": 5,
   "cameron skattebo": 5,
@@ -2057,14 +2057,14 @@
   "dalton kincaid": 10,
   "denzel boston": 10,
   "justice hill": 10,
-  "tyreek hill": 10,
   "def:JAX": 10,
   "demario douglas": 10,
   "deebo samuel": 10,
   "cj stroud": 10,
-  "dalton schultz": 10,
   "devaughn vele": 10,
   "def:BUF": 10,
+  "isiah pacheco": 10,
+  "baker mayfield": 10,
   "omarion hampton": 11,
   "saquon barkley": 11,
   "nico collins": 11,
@@ -2079,13 +2079,12 @@
   "woody marks": 11,
   "zachary charbonnet": 11,
   "def:MIN": 11,
-  "corey kiner": 11,
   "bo nix": 11,
   "michael gesicki": 11,
+  "shedeur sanders": 11,
   "justin jefferson": 12,
   "jahmyr gibbs": 12,
   "garrett wilson": 12,
-  "treveyon henderson": 12,
   "rome odunze": 12,
   "michael wilson": 12,
   "kyle monangai": 12,
@@ -2096,9 +2095,10 @@
   "sione vaki": 12,
   "konata mumpfield": 12,
   "brenton strange": 12,
-  "def:LAC": 12,
   "joe milton": 12,
-  "simi fehoko": 12,
+  "cameron ward": 12,
+  "aj barner": 12,
+  "def:PIT": 12,
   "trey mcbride": 13,
   "ashton jeanty": 13,
   "bucky irving": 13,
@@ -2118,24 +2118,14 @@
  },
  "available": [
   {
-   "name": "Steelers D/ST",
-   "position": "D/ST",
-   "nfl_team": "PIT",
-   "espn_id": "-16023",
-   "injury_status": "ACTIVE",
-   "proj": 7.78,
-   "pct_owned": 85.9,
-   "status": "WAIVERS"
-  },
-  {
    "name": "Rams D/ST",
    "position": "D/ST",
    "nfl_team": "LAR",
    "espn_id": "-16014",
    "injury_status": "ACTIVE",
-   "proj": 6.87,
-   "pct_owned": 71.8,
-   "status": "WAIVERS"
+   "proj": 6.88,
+   "pct_owned": 68.5,
+   "status": "FREEAGENT"
   },
   {
    "name": "Puka Nacua",
@@ -2144,8 +2134,8 @@
    "espn_id": "4426515",
    "injury_status": "INJURY_RESERVE",
    "proj": 0.0,
-   "pct_owned": 69.2,
-   "status": "WAIVERS"
+   "pct_owned": 67.5,
+   "status": "FREEAGENT"
   },
   {
    "name": "Dallas Goedert",
@@ -2154,8 +2144,8 @@
    "espn_id": "3121023",
    "injury_status": "QUESTIONABLE",
    "proj": 7.8,
-   "pct_owned": 62.1,
-   "status": "WAIVERS"
+   "pct_owned": 61.5,
+   "status": "FREEAGENT"
   },
   {
    "name": "Mark Andrews",
@@ -2164,18 +2154,8 @@
    "espn_id": "3116365",
    "injury_status": "ACTIVE",
    "proj": 5.66,
-   "pct_owned": 48.9,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "AJ Barner",
-   "position": "TE",
-   "nfl_team": "SEA",
-   "espn_id": "4576297",
-   "injury_status": "ACTIVE",
-   "proj": 8.66,
-   "pct_owned": 48.7,
-   "status": "WAIVERS"
+   "pct_owned": 47.8,
+   "status": "FREEAGENT"
   },
   {
    "name": "Lions D/ST",
@@ -2184,8 +2164,8 @@
    "espn_id": "-16008",
    "injury_status": "ACTIVE",
    "proj": 7.0,
-   "pct_owned": 46.9,
-   "status": "WAIVERS"
+   "pct_owned": 45.6,
+   "status": "FREEAGENT"
   },
   {
    "name": "Rachaad White",
@@ -2194,17 +2174,17 @@
    "espn_id": "4697815",
    "injury_status": "ACTIVE",
    "proj": 2.27,
-   "pct_owned": 46.3,
-   "status": "WAIVERS"
+   "pct_owned": 44.1,
+   "status": "FREEAGENT"
   },
   {
-   "name": "Cam Ward",
-   "position": "QB",
-   "nfl_team": "TEN",
-   "espn_id": "4688380",
-   "injury_status": "ACTIVE",
-   "proj": 19.74,
-   "pct_owned": 41.1,
+   "name": "TreVeyon Henderson",
+   "position": "RB",
+   "nfl_team": "NE",
+   "espn_id": "4432710",
+   "injury_status": "INJURY_RESERVE",
+   "proj": 0.0,
+   "pct_owned": 39.6,
    "status": "WAIVERS"
   },
   {
@@ -2214,18 +2194,8 @@
    "espn_id": "4428718",
    "injury_status": "ACTIVE",
    "proj": 8.44,
-   "pct_owned": 40.9,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Tyler Shough",
-   "position": "QB",
-   "nfl_team": "NO",
-   "espn_id": "4360689",
-   "injury_status": "OUT",
-   "proj": 0.0,
-   "pct_owned": 38.8,
-   "status": "WAIVERS"
+   "pct_owned": 39.4,
+   "status": "FREEAGENT"
   },
   {
    "name": "Ravens D/ST",
@@ -2234,8 +2204,8 @@
    "espn_id": "-16033",
    "injury_status": "ACTIVE",
    "proj": 7.92,
-   "pct_owned": 37.6,
-   "status": "WAIVERS"
+   "pct_owned": 38.0,
+   "status": "FREEAGENT"
   },
   {
    "name": "Romeo Doubs",
@@ -2244,18 +2214,18 @@
    "espn_id": "4361432",
    "injury_status": "ACTIVE",
    "proj": 9.4,
-   "pct_owned": 36.9,
-   "status": "WAIVERS"
+   "pct_owned": 36.6,
+   "status": "FREEAGENT"
   },
   {
-   "name": "Brian Thomas Jr.",
-   "position": "WR",
-   "nfl_team": "JAX",
-   "espn_id": "4432773",
-   "injury_status": "ACTIVE",
-   "proj": 3.67,
-   "pct_owned": 35.2,
-   "status": "WAIVERS"
+   "name": "Tyler Shough",
+   "position": "QB",
+   "nfl_team": "NO",
+   "espn_id": "4360689",
+   "injury_status": "OUT",
+   "proj": 0.0,
+   "pct_owned": 36.3,
+   "status": "FREEAGENT"
   },
   {
    "name": "Alec Pierce",
@@ -2264,18 +2234,18 @@
    "espn_id": "4360078",
    "injury_status": "INJURY_RESERVE",
    "proj": 0.0,
-   "pct_owned": 34.4,
-   "status": "WAIVERS"
+   "pct_owned": 34.0,
+   "status": "FREEAGENT"
   },
   {
-   "name": "Commanders D/ST",
-   "position": "D/ST",
-   "nfl_team": "WAS",
-   "espn_id": "-16028",
+   "name": "Brian Thomas Jr.",
+   "position": "WR",
+   "nfl_team": "JAX",
+   "espn_id": "4432773",
    "injury_status": "ACTIVE",
-   "proj": 6.84,
-   "pct_owned": 32.8,
-   "status": "WAIVERS"
+   "proj": 3.67,
+   "pct_owned": 33.5,
+   "status": "FREEAGENT"
   },
   {
    "name": "Michael Pittman Jr.",
@@ -2284,7 +2254,37 @@
    "espn_id": "4035687",
    "injury_status": "ACTIVE",
    "proj": 4.54,
-   "pct_owned": 32.5,
+   "pct_owned": 31.8,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Wan'Dale Robinson",
+   "position": "WR",
+   "nfl_team": "TEN",
+   "espn_id": "4569587",
+   "injury_status": "INJURY_RESERVE",
+   "proj": 0.0,
+   "pct_owned": 31.3,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Justin Herbert",
+   "position": "QB",
+   "nfl_team": "LAC",
+   "espn_id": "4038941",
+   "injury_status": "ACTIVE",
+   "proj": 17.69,
+   "pct_owned": 30.9,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Dalton Schultz",
+   "position": "TE",
+   "nfl_team": "HOU",
+   "espn_id": "3117256",
+   "injury_status": "ACTIVE",
+   "proj": 5.34,
+   "pct_owned": 30.0,
    "status": "WAIVERS"
   },
   {
@@ -2294,57 +2294,17 @@
    "espn_id": "4433970",
    "injury_status": "ACTIVE",
    "proj": 15.26,
-   "pct_owned": 31.8,
-   "status": "WAIVERS"
+   "pct_owned": 29.6,
+   "status": "FREEAGENT"
   },
   {
-   "name": "Wan'Dale Robinson",
+   "name": "Germie Bernard",
    "position": "WR",
-   "nfl_team": "TEN",
-   "espn_id": "4569587",
-   "injury_status": "INJURY_RESERVE",
-   "proj": 0.0,
-   "pct_owned": 31.6,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Justin Herbert",
-   "position": "QB",
-   "nfl_team": "LAC",
-   "espn_id": "4038941",
+   "nfl_team": "PIT",
+   "espn_id": "4685261",
    "injury_status": "ACTIVE",
-   "proj": 17.69,
-   "pct_owned": 31.3,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Baker Mayfield",
-   "position": "QB",
-   "nfl_team": "TB",
-   "espn_id": "3052587",
-   "injury_status": "ACTIVE",
-   "proj": 18.21,
-   "pct_owned": 30.3,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Jake Ferguson",
-   "position": "TE",
-   "nfl_team": "DAL",
-   "espn_id": "4242355",
-   "injury_status": "OUT",
-   "proj": 0.0,
-   "pct_owned": 27.7,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Patriots D/ST",
-   "position": "D/ST",
-   "nfl_team": "NE",
-   "espn_id": "-16017",
-   "injury_status": "ACTIVE",
-   "proj": 6.71,
-   "pct_owned": 27.6,
+   "proj": 6.14,
+   "pct_owned": 29.4,
    "status": "WAIVERS"
   },
   {
@@ -2355,17 +2315,47 @@
    "injury_status": "INJURY_RESERVE",
    "proj": 0.0,
    "pct_owned": 27.4,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
-   "name": "Juwan Johnson",
+   "name": "Jake Ferguson",
    "position": "TE",
-   "nfl_team": "NO",
-   "espn_id": "3929645",
+   "nfl_team": "DAL",
+   "espn_id": "4242355",
+   "injury_status": "OUT",
+   "proj": 0.0,
+   "pct_owned": 27.4,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Patriots D/ST",
+   "position": "D/ST",
+   "nfl_team": "NE",
+   "espn_id": "-16017",
    "injury_status": "ACTIVE",
-   "proj": 4.65,
-   "pct_owned": 25.7,
-   "status": "WAIVERS"
+   "proj": 6.71,
+   "pct_owned": 27.3,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Commanders D/ST",
+   "position": "D/ST",
+   "nfl_team": "WAS",
+   "espn_id": "-16028",
+   "injury_status": "ACTIVE",
+   "proj": 6.84,
+   "pct_owned": 26.6,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Darren Waller",
+   "position": "TE",
+   "nfl_team": "CAR",
+   "espn_id": "2576925",
+   "injury_status": "QUESTIONABLE",
+   "proj": 7.3,
+   "pct_owned": 26.0,
+   "status": "FREEAGENT"
   },
   {
    "name": "De'Von Achane",
@@ -2375,7 +2365,17 @@
    "injury_status": "INJURY_RESERVE",
    "proj": 0.0,
    "pct_owned": 25.4,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Juwan Johnson",
+   "position": "TE",
+   "nfl_team": "NO",
+   "espn_id": "3929645",
+   "injury_status": "ACTIVE",
+   "proj": 4.65,
+   "pct_owned": 24.7,
+   "status": "FREEAGENT"
   },
   {
    "name": "Jalen Hurts",
@@ -2384,8 +2384,8 @@
    "espn_id": "4040715",
    "injury_status": "INJURY_RESERVE",
    "proj": 0.0,
-   "pct_owned": 24.2,
-   "status": "WAIVERS"
+   "pct_owned": 24.1,
+   "status": "FREEAGENT"
   },
   {
    "name": "Travis Hunter",
@@ -2394,8 +2394,8 @@
    "espn_id": "4685415",
    "injury_status": "ACTIVE",
    "proj": 3.17,
-   "pct_owned": 22.8,
-   "status": "WAIVERS"
+   "pct_owned": 22.7,
+   "status": "FREEAGENT"
   },
   {
    "name": "MarShawn Lloyd",
@@ -2404,8 +2404,8 @@
    "espn_id": "4429023",
    "injury_status": "ACTIVE",
    "proj": 0.0,
-   "pct_owned": 22.6,
-   "status": "WAIVERS"
+   "pct_owned": 22.0,
+   "status": "FREEAGENT"
   },
   {
    "name": "Michael Mayer",
@@ -2414,8 +2414,8 @@
    "espn_id": "4429086",
    "injury_status": "ACTIVE",
    "proj": 6.22,
-   "pct_owned": 21.0,
-   "status": "WAIVERS"
+   "pct_owned": 21.4,
+   "status": "FREEAGENT"
   },
   {
    "name": "Kyler Murray",
@@ -2424,18 +2424,8 @@
    "espn_id": "3917315",
    "injury_status": "ACTIVE",
    "proj": 0.0,
-   "pct_owned": 20.8,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Darren Waller",
-   "position": "TE",
-   "nfl_team": "CAR",
-   "espn_id": "2576925",
-   "injury_status": "ACTIVE",
-   "proj": 7.3,
-   "pct_owned": 20.8,
-   "status": "WAIVERS"
+   "pct_owned": 20.3,
+   "status": "FREEAGENT"
   },
   {
    "name": "Quentin Johnston",
@@ -2445,7 +2435,7 @@
    "injury_status": "ACTIVE",
    "proj": 6.65,
    "pct_owned": 20.1,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
    "name": "Jaxson Dart",
@@ -2455,7 +2445,7 @@
    "injury_status": "INJURY_RESERVE",
    "proj": 0.0,
    "pct_owned": 19.1,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
    "name": "De'Zhaun Stribling",
@@ -2464,18 +2454,18 @@
    "espn_id": "4710714",
    "injury_status": "INJURY_RESERVE",
    "proj": 0.0,
-   "pct_owned": 17.2,
-   "status": "WAIVERS"
+   "pct_owned": 17.0,
+   "status": "FREEAGENT"
   },
   {
-   "name": "Giants D/ST",
+   "name": "Panthers D/ST",
    "position": "D/ST",
-   "nfl_team": "NYG",
-   "espn_id": "-16019",
+   "nfl_team": "CAR",
+   "espn_id": "-16029",
    "injury_status": "ACTIVE",
-   "proj": 7.76,
-   "pct_owned": 17.1,
-   "status": "WAIVERS"
+   "proj": 8.54,
+   "pct_owned": 16.6,
+   "status": "FREEAGENT"
   },
   {
    "name": "Rashid Shaheed",
@@ -2484,8 +2474,18 @@
    "espn_id": "4032473",
    "injury_status": "ACTIVE",
    "proj": 6.14,
-   "pct_owned": 16.5,
-   "status": "WAIVERS"
+   "pct_owned": 16.1,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Giants D/ST",
+   "position": "D/ST",
+   "nfl_team": "NYG",
+   "espn_id": "-16019",
+   "injury_status": "ACTIVE",
+   "proj": 7.76,
+   "pct_owned": 15.9,
+   "status": "FREEAGENT"
   },
   {
    "name": "Jayden Reed",
@@ -2495,7 +2495,7 @@
    "injury_status": "INJURY_RESERVE",
    "proj": 0.0,
    "pct_owned": 15.9,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
    "name": "Mack Hollins",
@@ -2504,28 +2504,8 @@
    "espn_id": "2991662",
    "injury_status": "ACTIVE",
    "proj": 8.97,
-   "pct_owned": 15.3,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Geno Smith",
-   "position": "QB",
-   "nfl_team": "NYJ",
-   "espn_id": "15864",
-   "injury_status": "ACTIVE",
-   "proj": 17.28,
-   "pct_owned": 15.1,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Malik Washington",
-   "position": "WR",
-   "nfl_team": "MIA",
-   "espn_id": "4569603",
-   "injury_status": "INJURY_RESERVE",
-   "proj": 0.0,
    "pct_owned": 15.0,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
    "name": "Tyjae Spears",
@@ -2534,17 +2514,37 @@
    "espn_id": "4428557",
    "injury_status": "INJURY_RESERVE",
    "proj": 0.0,
-   "pct_owned": 14.8,
-   "status": "WAIVERS"
+   "pct_owned": 14.6,
+   "status": "FREEAGENT"
   },
   {
-   "name": "Brian Robinson Jr.",
-   "position": "RB",
-   "nfl_team": "ATL",
-   "espn_id": "4241474",
+   "name": "Geno Smith",
+   "position": "QB",
+   "nfl_team": "NYJ",
+   "espn_id": "15864",
+   "injury_status": "ACTIVE",
+   "proj": 17.28,
+   "pct_owned": 14.4,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Malik Washington",
+   "position": "WR",
+   "nfl_team": "MIA",
+   "espn_id": "4569603",
    "injury_status": "INJURY_RESERVE",
    "proj": 0.0,
-   "pct_owned": 13.2,
+   "pct_owned": 13.9,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Chargers D/ST",
+   "position": "D/ST",
+   "nfl_team": "LAC",
+   "espn_id": "-16024",
+   "injury_status": "ACTIVE",
+   "proj": 7.14,
+   "pct_owned": 13.4,
    "status": "WAIVERS"
   },
   {
@@ -2554,18 +2554,18 @@
    "espn_id": "5083315",
    "injury_status": "ACTIVE",
    "proj": 4.86,
-   "pct_owned": 13.2,
-   "status": "WAIVERS"
+   "pct_owned": 13.0,
+   "status": "FREEAGENT"
   },
   {
-   "name": "Isiah Pacheco",
+   "name": "Brian Robinson Jr.",
    "position": "RB",
-   "nfl_team": "DET",
-   "espn_id": "4361529",
+   "nfl_team": "ATL",
+   "espn_id": "4241474",
    "injury_status": "INJURY_RESERVE",
-   "proj": 3.1,
-   "pct_owned": 13.1,
-   "status": "WAIVERS"
+   "proj": 0.0,
+   "pct_owned": 12.8,
+   "status": "FREEAGENT"
   },
   {
    "name": "Deshaun Watson",
@@ -2574,17 +2574,27 @@
    "espn_id": "3122840",
    "injury_status": "INJURY_RESERVE",
    "proj": 0.0,
-   "pct_owned": 12.3,
-   "status": "WAIVERS"
+   "pct_owned": 11.3,
+   "status": "FREEAGENT"
   },
   {
-   "name": "Panthers D/ST",
+   "name": "Raiders D/ST",
    "position": "D/ST",
-   "nfl_team": "CAR",
-   "espn_id": "-16029",
+   "nfl_team": "LV",
+   "espn_id": "-16013",
    "injury_status": "ACTIVE",
-   "proj": 8.54,
-   "pct_owned": 11.6,
+   "proj": 8.98,
+   "pct_owned": 11.1,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Keaton Mitchell",
+   "position": "RB",
+   "nfl_team": "LAC",
+   "espn_id": "4596334",
+   "injury_status": "ACTIVE",
+   "proj": 9.41,
+   "pct_owned": 10.2,
    "status": "WAIVERS"
   },
   {
@@ -2594,17 +2604,17 @@
    "espn_id": "8439",
    "injury_status": "ACTIVE",
    "proj": 0.0,
-   "pct_owned": 10.8,
-   "status": "WAIVERS"
+   "pct_owned": 10.0,
+   "status": "FREEAGENT"
   },
   {
-   "name": "Audric Estime",
+   "name": "Corey Kiner",
    "position": "RB",
-   "nfl_team": "NO",
-   "espn_id": "4569682",
+   "nfl_team": "NE",
+   "espn_id": "4431431",
    "injury_status": "ACTIVE",
-   "proj": 7.27,
-   "pct_owned": 10.4,
+   "proj": 4.13,
+   "pct_owned": 9.7,
    "status": "WAIVERS"
   },
   {
@@ -2614,18 +2624,8 @@
    "espn_id": "2578570",
    "injury_status": "ACTIVE",
    "proj": 14.17,
-   "pct_owned": 9.9,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Michael Penix Jr.",
-   "position": "QB",
-   "nfl_team": "ATL",
-   "espn_id": "4360423",
-   "injury_status": "OUT",
-   "proj": 0.0,
-   "pct_owned": 8.7,
-   "status": "WAIVERS"
+   "pct_owned": 9.4,
+   "status": "FREEAGENT"
   },
   {
    "name": "Dontayvion Wicks",
@@ -2634,7 +2634,27 @@
    "espn_id": "4428850",
    "injury_status": "INJURY_RESERVE",
    "proj": 0.0,
-   "pct_owned": 8.6,
+   "pct_owned": 8.3,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Tyreek Hill",
+   "position": "WR",
+   "nfl_team": "FA",
+   "espn_id": "3116406",
+   "injury_status": "SUSPENSION",
+   "proj": null,
+   "pct_owned": 8.2,
+   "status": "WAIVERS"
+  },
+  {
+   "name": "Greg Dulcich",
+   "position": "TE",
+   "nfl_team": "MIA",
+   "espn_id": "4367209",
+   "injury_status": "ACTIVE",
+   "proj": 7.23,
+   "pct_owned": 7.8,
    "status": "WAIVERS"
   },
   {
@@ -2644,18 +2664,18 @@
    "espn_id": "2573401",
    "injury_status": "ACTIVE",
    "proj": 7.02,
-   "pct_owned": 7.9,
-   "status": "WAIVERS"
+   "pct_owned": 7.5,
+   "status": "FREEAGENT"
   },
   {
-   "name": "Kimani Vidal",
-   "position": "RB",
-   "nfl_team": "LAC",
-   "espn_id": "4430968",
-   "injury_status": "DOUBTFUL",
+   "name": "Michael Penix Jr.",
+   "position": "QB",
+   "nfl_team": "ATL",
+   "espn_id": "4360423",
+   "injury_status": "INJURY_RESERVE",
    "proj": 0.0,
-   "pct_owned": 7.3,
-   "status": "WAIVERS"
+   "pct_owned": 7.1,
+   "status": "FREEAGENT"
   },
   {
    "name": "Daniel Jones",
@@ -2664,18 +2684,8 @@
    "espn_id": "3917792",
    "injury_status": "ACTIVE",
    "proj": 0.0,
-   "pct_owned": 7.2,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Shedeur Sanders",
-   "position": "QB",
-   "nfl_team": "CLE",
-   "espn_id": "4432762",
-   "injury_status": "ACTIVE",
-   "proj": 20.05,
-   "pct_owned": 7.2,
-   "status": "WAIVERS"
+   "pct_owned": 7.1,
+   "status": "FREEAGENT"
   },
   {
    "name": "Jalen McMillan",
@@ -2684,8 +2694,18 @@
    "espn_id": "4430834",
    "injury_status": "ACTIVE",
    "proj": 4.06,
-   "pct_owned": 7.2,
-   "status": "WAIVERS"
+   "pct_owned": 7.0,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Kimani Vidal",
+   "position": "RB",
+   "nfl_team": "LAC",
+   "espn_id": "4430968",
+   "injury_status": "DOUBTFUL",
+   "proj": 0.0,
+   "pct_owned": 6.7,
+   "status": "FREEAGENT"
   },
   {
    "name": "Terrance Ferguson",
@@ -2694,48 +2714,28 @@
    "espn_id": "4570037",
    "injury_status": "INJURY_RESERVE",
    "proj": 0.0,
-   "pct_owned": 6.9,
-   "status": "WAIVERS"
+   "pct_owned": 6.7,
+   "status": "FREEAGENT"
   },
   {
-   "name": "Cardinals D/ST",
-   "position": "D/ST",
-   "nfl_team": "ARI",
-   "espn_id": "-16022",
+   "name": "Eli Raridon",
+   "position": "TE",
+   "nfl_team": "NE",
+   "espn_id": "4831959",
    "injury_status": "ACTIVE",
-   "proj": 0.0,
-   "pct_owned": 6.4,
-   "status": "WAIVERS"
+   "proj": 6.87,
+   "pct_owned": 5.9,
+   "status": "FREEAGENT"
   },
   {
    "name": "Rashod Bateman",
    "position": "WR",
    "nfl_team": "BAL",
    "espn_id": "4360939",
-   "injury_status": "ACTIVE",
+   "injury_status": "QUESTIONABLE",
    "proj": 5.09,
-   "pct_owned": 6.1,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Dameon Pierce",
-   "position": "RB",
-   "nfl_team": "PHI",
-   "espn_id": "4360238",
-   "injury_status": "ACTIVE",
-   "proj": 0.0,
-   "pct_owned": 5.7,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Malik Willis",
-   "position": "QB",
-   "nfl_team": "MIA",
-   "espn_id": "4242512",
-   "injury_status": "INJURY_RESERVE",
-   "proj": 0.0,
-   "pct_owned": 5.3,
-   "status": "WAIVERS"
+   "pct_owned": 5.9,
+   "status": "FREEAGENT"
   },
   {
    "name": "Darius Cooper",
@@ -2744,18 +2744,28 @@
    "espn_id": "4715355",
    "injury_status": "ACTIVE",
    "proj": 8.67,
-   "pct_owned": 5.3,
-   "status": "WAIVERS"
+   "pct_owned": 5.9,
+   "status": "FREEAGENT"
   },
   {
-   "name": "Bam Knight",
+   "name": "Dameon Pierce",
    "position": "RB",
-   "nfl_team": "ARI",
-   "espn_id": "4427728",
-   "injury_status": "OUT",
+   "nfl_team": "PHI",
+   "espn_id": "4360238",
+   "injury_status": "ACTIVE",
    "proj": 0.0,
-   "pct_owned": 5.0,
-   "status": "WAIVERS"
+   "pct_owned": 5.4,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Malik Willis",
+   "position": "QB",
+   "nfl_team": "MIA",
+   "espn_id": "4242512",
+   "injury_status": "INJURY_RESERVE",
+   "proj": 0.0,
+   "pct_owned": 5.2,
+   "status": "FREEAGENT"
   },
   {
    "name": "Colts D/ST",
@@ -2765,17 +2775,7 @@
    "injury_status": "ACTIVE",
    "proj": 8.25,
    "pct_owned": 4.9,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Chimere Dike",
-   "position": "WR",
-   "nfl_team": "TEN",
-   "espn_id": "4431268",
-   "injury_status": "INJURY_RESERVE",
-   "proj": 0.0,
-   "pct_owned": 4.9,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
    "name": "Darnell Washington",
@@ -2784,18 +2784,28 @@
    "espn_id": "4430802",
    "injury_status": "ACTIVE",
    "proj": 4.49,
-   "pct_owned": 4.9,
-   "status": "WAIVERS"
+   "pct_owned": 4.7,
+   "status": "FREEAGENT"
   },
   {
-   "name": "Will Shipley",
+   "name": "Bam Knight",
    "position": "RB",
-   "nfl_team": "PHI",
-   "espn_id": "4431545",
+   "nfl_team": "ARI",
+   "espn_id": "4427728",
+   "injury_status": "OUT",
+   "proj": 0.0,
+   "pct_owned": 4.5,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Cardinals D/ST",
+   "position": "D/ST",
+   "nfl_team": "ARI",
+   "espn_id": "-16022",
    "injury_status": "ACTIVE",
-   "proj": 3.4,
-   "pct_owned": 4.9,
-   "status": "WAIVERS"
+   "proj": 0.0,
+   "pct_owned": 4.4,
+   "status": "FREEAGENT"
   },
   {
    "name": "Calvin Ridley",
@@ -2804,108 +2814,8 @@
    "espn_id": "3925357",
    "injury_status": "ACTIVE",
    "proj": 6.48,
-   "pct_owned": 4.4,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Kaleb Johnson",
-   "position": "RB",
-   "nfl_team": "GB",
-   "espn_id": "4819231",
-   "injury_status": "ACTIVE",
-   "proj": 0.78,
    "pct_owned": 4.3,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Ja'Kobi Lane",
-   "position": "WR",
-   "nfl_team": "BAL",
-   "espn_id": "4870847",
-   "injury_status": "ACTIVE",
-   "proj": 3.13,
-   "pct_owned": 4.2,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Andrei Iosivas",
-   "position": "WR",
-   "nfl_team": "CIN",
-   "espn_id": "4368003",
-   "injury_status": "ACTIVE",
-   "proj": 5.3,
-   "pct_owned": 4.2,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Mason Rudolph",
-   "position": "QB",
-   "nfl_team": "PIT",
-   "espn_id": "3116407",
-   "injury_status": "ACTIVE",
-   "proj": 13.27,
-   "pct_owned": 4.0,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Mac Jones",
-   "position": "QB",
-   "nfl_team": "SF",
-   "espn_id": "4241464",
-   "injury_status": "ACTIVE",
-   "proj": 0.0,
-   "pct_owned": 3.9,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Kendre Miller",
-   "position": "RB",
-   "nfl_team": "DAL",
-   "espn_id": "4599739",
-   "injury_status": "ACTIVE",
-   "proj": 0.0,
-   "pct_owned": 3.9,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Eli Raridon",
-   "position": "TE",
-   "nfl_team": "NE",
-   "espn_id": "4831959",
-   "injury_status": "ACTIVE",
-   "proj": 6.87,
-   "pct_owned": 3.8,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Drew Lock",
-   "position": "QB",
-   "nfl_team": "SEA",
-   "espn_id": "3924327",
-   "injury_status": "INJURY_RESERVE",
-   "proj": 0.0,
-   "pct_owned": 3.7,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Kayshon Boutte",
-   "position": "WR",
-   "nfl_team": "HOU",
-   "espn_id": "4429022",
-   "injury_status": "QUESTIONABLE",
-   "proj": 4.5,
-   "pct_owned": 3.6,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Emari Demercado",
-   "position": "RB",
-   "nfl_team": "HOU",
-   "espn_id": "4362478",
-   "injury_status": "ACTIVE",
-   "proj": 0.0,
-   "pct_owned": 3.2,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
    "name": "Colby Parkinson",
@@ -2914,18 +2824,108 @@
    "espn_id": "4242557",
    "injury_status": "ACTIVE",
    "proj": 7.62,
-   "pct_owned": 3.2,
-   "status": "WAIVERS"
+   "pct_owned": 4.0,
+   "status": "FREEAGENT"
   },
   {
-   "name": "Dawson Knox",
-   "position": "TE",
-   "nfl_team": "BUF",
-   "espn_id": "3930086",
+   "name": "Ja'Kobi Lane",
+   "position": "WR",
+   "nfl_team": "BAL",
+   "espn_id": "4870847",
    "injury_status": "ACTIVE",
-   "proj": 4.3,
+   "proj": 3.13,
+   "pct_owned": 4.0,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Kendre Miller",
+   "position": "RB",
+   "nfl_team": "DAL",
+   "espn_id": "4599739",
+   "injury_status": "ACTIVE",
+   "proj": 0.0,
+   "pct_owned": 3.8,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Will Shipley",
+   "position": "RB",
+   "nfl_team": "PHI",
+   "espn_id": "4431545",
+   "injury_status": "ACTIVE",
+   "proj": 3.4,
+   "pct_owned": 3.7,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Mason Rudolph",
+   "position": "QB",
+   "nfl_team": "PIT",
+   "espn_id": "3116407",
+   "injury_status": "ACTIVE",
+   "proj": 13.27,
+   "pct_owned": 3.6,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Chimere Dike",
+   "position": "WR",
+   "nfl_team": "TEN",
+   "espn_id": "4431268",
+   "injury_status": "INJURY_RESERVE",
+   "proj": 0.0,
+   "pct_owned": 3.5,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Kaleb Johnson",
+   "position": "RB",
+   "nfl_team": "GB",
+   "espn_id": "4819231",
+   "injury_status": "ACTIVE",
+   "proj": 0.78,
+   "pct_owned": 3.5,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Kayshon Boutte",
+   "position": "WR",
+   "nfl_team": "HOU",
+   "espn_id": "4429022",
+   "injury_status": "QUESTIONABLE",
+   "proj": 4.52,
+   "pct_owned": 3.5,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Andrei Iosivas",
+   "position": "WR",
+   "nfl_team": "CIN",
+   "espn_id": "4368003",
+   "injury_status": "ACTIVE",
+   "proj": 5.3,
+   "pct_owned": 3.5,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Drew Lock",
+   "position": "QB",
+   "nfl_team": "SEA",
+   "espn_id": "3924327",
+   "injury_status": "INJURY_RESERVE",
+   "proj": 0.0,
+   "pct_owned": 3.4,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Mac Jones",
+   "position": "QB",
+   "nfl_team": "SF",
+   "espn_id": "4241464",
+   "injury_status": "QUESTIONABLE",
+   "proj": 0.0,
    "pct_owned": 3.2,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
    "name": "Mason Taylor",
@@ -2934,18 +2934,48 @@
    "espn_id": "4808766",
    "injury_status": "ACTIVE",
    "proj": 6.39,
-   "pct_owned": 3.1,
-   "status": "WAIVERS"
+   "pct_owned": 3.0,
+   "status": "FREEAGENT"
   },
   {
-   "name": "Jack Bech",
-   "position": "WR",
-   "nfl_team": "LV",
-   "espn_id": "4603186",
+   "name": "Dawson Knox",
+   "position": "TE",
+   "nfl_team": "BUF",
+   "espn_id": "3930086",
    "injury_status": "ACTIVE",
-   "proj": 4.93,
+   "proj": 4.3,
    "pct_owned": 3.0,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Emari Demercado",
+   "position": "RB",
+   "nfl_team": "HOU",
+   "espn_id": "4362478",
+   "injury_status": "ACTIVE",
+   "proj": 2.39,
+   "pct_owned": 2.9,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Jaylen Wright",
+   "position": "RB",
+   "nfl_team": "MIA",
+   "espn_id": "4682745",
+   "injury_status": "ACTIVE",
+   "proj": 4.71,
+   "pct_owned": 2.9,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Tommy DeVito",
+   "position": "QB",
+   "nfl_team": "NE",
+   "espn_id": "4240391",
+   "injury_status": "ACTIVE",
+   "proj": 17.72,
+   "pct_owned": 2.9,
+   "status": "FREEAGENT"
   },
   {
    "name": "Saints D/ST",
@@ -2954,8 +2984,8 @@
    "espn_id": "-16018",
    "injury_status": "ACTIVE",
    "proj": 6.58,
-   "pct_owned": 3.0,
-   "status": "WAIVERS"
+   "pct_owned": 2.9,
+   "status": "FREEAGENT"
   },
   {
    "name": "Jaylin Noel",
@@ -2964,28 +2994,18 @@
    "espn_id": "4586312",
    "injury_status": "INJURY_RESERVE",
    "proj": 0.0,
-   "pct_owned": 3.0,
-   "status": "WAIVERS"
+   "pct_owned": 2.9,
+   "status": "FREEAGENT"
   },
   {
-   "name": "Raiders D/ST",
-   "position": "D/ST",
-   "nfl_team": "LV",
-   "espn_id": "-16013",
+   "name": "Joe Mixon",
+   "position": "RB",
+   "nfl_team": "FA",
+   "espn_id": "3116385",
    "injury_status": "ACTIVE",
-   "proj": 8.98,
-   "pct_owned": 2.8,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Evan Engram",
-   "position": "TE",
-   "nfl_team": "DEN",
-   "espn_id": "3051876",
-   "injury_status": "ACTIVE",
-   "proj": 5.36,
+   "proj": null,
    "pct_owned": 2.7,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
    "name": "Roschon Johnson",
@@ -2994,18 +3014,18 @@
    "espn_id": "4426386",
    "injury_status": "ACTIVE",
    "proj": 0.49,
-   "pct_owned": 2.7,
-   "status": "WAIVERS"
+   "pct_owned": 2.6,
+   "status": "FREEAGENT"
   },
   {
-   "name": "Jauan Jennings",
-   "position": "WR",
-   "nfl_team": "MIN",
-   "espn_id": "3886598",
+   "name": "Evan Engram",
+   "position": "TE",
+   "nfl_team": "DEN",
+   "espn_id": "3051876",
    "injury_status": "ACTIVE",
-   "proj": 0.0,
-   "pct_owned": 2.5,
-   "status": "WAIVERS"
+   "proj": 5.36,
+   "pct_owned": 2.6,
+   "status": "FREEAGENT"
   },
   {
    "name": "Jalen Nailor",
@@ -3015,7 +3035,27 @@
    "injury_status": "ACTIVE",
    "proj": 5.56,
    "pct_owned": 2.5,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Jack Bech",
+   "position": "WR",
+   "nfl_team": "LV",
+   "espn_id": "4603186",
+   "injury_status": "ACTIVE",
+   "proj": 4.93,
+   "pct_owned": 2.4,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Jauan Jennings",
+   "position": "WR",
+   "nfl_team": "FA",
+   "espn_id": "3886598",
+   "injury_status": "ACTIVE",
+   "proj": 0.0,
+   "pct_owned": 2.4,
+   "status": "FREEAGENT"
   },
   {
    "name": "Ray Davis",
@@ -3024,18 +3064,8 @@
    "espn_id": "4429501",
    "injury_status": "ACTIVE",
    "proj": 1.93,
-   "pct_owned": 2.5,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Jaylen Wright",
-   "position": "RB",
-   "nfl_team": "MIA",
-   "espn_id": "4682745",
-   "injury_status": "ACTIVE",
-   "proj": 4.71,
-   "pct_owned": 2.4,
-   "status": "WAIVERS"
+   "pct_owned": 2.3,
+   "status": "FREEAGENT"
   },
   {
    "name": "Jahan Dotson",
@@ -3043,9 +3073,9 @@
    "nfl_team": "ATL",
    "espn_id": "4361409",
    "injury_status": "QUESTIONABLE",
-   "proj": 7.01,
-   "pct_owned": 2.2,
-   "status": "WAIVERS"
+   "proj": 7.02,
+   "pct_owned": 2.1,
+   "status": "FREEAGENT"
   },
   {
    "name": "Gunnar Helm",
@@ -3054,28 +3084,8 @@
    "espn_id": "4686728",
    "injury_status": "ACTIVE",
    "proj": 5.34,
-   "pct_owned": 2.2,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Tommy DeVito",
-   "position": "QB",
-   "nfl_team": "NE",
-   "espn_id": "4240391",
-   "injury_status": "ACTIVE",
-   "proj": 17.72,
    "pct_owned": 2.1,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Dolphins D/ST",
-   "position": "D/ST",
-   "nfl_team": "MIA",
-   "espn_id": "-16015",
-   "injury_status": "ACTIVE",
-   "proj": 6.12,
-   "pct_owned": 2.1,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
    "name": "Jameis Winston",
@@ -3084,8 +3094,8 @@
    "espn_id": "2969939",
    "injury_status": "ACTIVE",
    "proj": 1.27,
-   "pct_owned": 2.1,
-   "status": "WAIVERS"
+   "pct_owned": 2.0,
+   "status": "FREEAGENT"
   },
   {
    "name": "James Conner",
@@ -3094,8 +3104,18 @@
    "espn_id": "3045147",
    "injury_status": "INJURY_RESERVE",
    "proj": 0.0,
-   "pct_owned": 2.0,
-   "status": "WAIVERS"
+   "pct_owned": 1.9,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Dolphins D/ST",
+   "position": "D/ST",
+   "nfl_team": "MIA",
+   "espn_id": "-16015",
+   "injury_status": "ACTIVE",
+   "proj": 6.06,
+   "pct_owned": 1.9,
+   "status": "FREEAGENT"
   },
   {
    "name": "Titans D/ST",
@@ -3105,17 +3125,7 @@
    "injury_status": "ACTIVE",
    "proj": 5.45,
    "pct_owned": 1.9,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Dohnte Meyers",
-   "position": "WR",
-   "nfl_team": "CIN",
-   "espn_id": "4384852",
-   "injury_status": "ACTIVE",
-   "proj": 1.76,
-   "pct_owned": 1.8,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
    "name": "Ricky Pearsall",
@@ -3125,27 +3135,17 @@
    "injury_status": "INJURY_RESERVE",
    "proj": 0.0,
    "pct_owned": 1.8,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
-   "name": "Myles Price",
+   "name": "Dohnte Meyers",
    "position": "WR",
-   "nfl_team": "MIN",
-   "espn_id": "4430656",
-   "injury_status": "QUESTIONABLE",
-   "proj": 1.07,
-   "pct_owned": 1.7,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Tez Johnson",
-   "position": "WR",
-   "nfl_team": "TB",
-   "espn_id": "4608810",
+   "nfl_team": "CIN",
+   "espn_id": "4384852",
    "injury_status": "ACTIVE",
-   "proj": 2.33,
-   "pct_owned": 1.6,
-   "status": "WAIVERS"
+   "proj": 1.76,
+   "pct_owned": 1.7,
+   "status": "FREEAGENT"
   },
   {
    "name": "Jayden Higgins",
@@ -3155,7 +3155,7 @@
    "injury_status": "INJURY_RESERVE",
    "proj": 0.0,
    "pct_owned": 1.6,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
    "name": "George Holani",
@@ -3164,8 +3164,48 @@
    "espn_id": "4429835",
    "injury_status": "INJURY_RESERVE",
    "proj": 0.0,
-   "pct_owned": 1.6,
+   "pct_owned": 1.5,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Tez Johnson",
+   "position": "WR",
+   "nfl_team": "TB",
+   "espn_id": "4608810",
+   "injury_status": "ACTIVE",
+   "proj": 2.33,
+   "pct_owned": 1.5,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Myles Price",
+   "position": "WR",
+   "nfl_team": "MIN",
+   "espn_id": "4430656",
+   "injury_status": "OUT",
+   "proj": 1.07,
+   "pct_owned": 1.5,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Simi Fehoko",
+   "position": "WR",
+   "nfl_team": "ARI",
+   "espn_id": "4360739",
+   "injury_status": "ACTIVE",
+   "proj": 0.0,
+   "pct_owned": 1.5,
    "status": "WAIVERS"
+  },
+  {
+   "name": "Falcons D/ST",
+   "position": "D/ST",
+   "nfl_team": "ATL",
+   "espn_id": "-16001",
+   "injury_status": "ACTIVE",
+   "proj": 7.57,
+   "pct_owned": 1.4,
+   "status": "FREEAGENT"
   },
   {
    "name": "Chris Brooks",
@@ -3175,37 +3215,7 @@
    "injury_status": "ACTIVE",
    "proj": 3.51,
    "pct_owned": 1.4,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "KaVontae Turpin",
-   "position": "WR",
-   "nfl_team": "DAL",
-   "espn_id": "3676833",
-   "injury_status": "OUT",
-   "proj": 0.0,
-   "pct_owned": 1.4,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Nate Boerkircher",
-   "position": "TE",
-   "nfl_team": "JAX",
-   "espn_id": "4686248",
-   "injury_status": "ACTIVE",
-   "proj": 2.78,
-   "pct_owned": 1.4,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Falcons D/ST",
-   "position": "D/ST",
-   "nfl_team": "ATL",
-   "espn_id": "-16001",
-   "injury_status": "ACTIVE",
-   "proj": 7.48,
-   "pct_owned": 1.4,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
    "name": "Isaac TeSlaa",
@@ -3214,48 +3224,18 @@
    "espn_id": "5123663",
    "injury_status": "ACTIVE",
    "proj": 4.85,
-   "pct_owned": 1.3,
-   "status": "WAIVERS"
+   "pct_owned": 1.4,
+   "status": "FREEAGENT"
   },
   {
-   "name": "Demarcus Robinson",
+   "name": "KaVontae Turpin",
    "position": "WR",
-   "nfl_team": "SF",
-   "espn_id": "3043116",
-   "injury_status": "ACTIVE",
-   "proj": 0.0,
-   "pct_owned": 1.3,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Elijah Mitchell",
-   "position": "RB",
-   "nfl_team": "FA",
-   "espn_id": "4241555",
-   "injury_status": "ACTIVE",
+   "nfl_team": "DAL",
+   "espn_id": "3676833",
+   "injury_status": "OUT",
    "proj": 0.0,
    "pct_owned": 1.2,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Darnell Mooney",
-   "position": "WR",
-   "nfl_team": "NYG",
-   "espn_id": "4040655",
-   "injury_status": "ACTIVE",
-   "proj": 5.59,
-   "pct_owned": 1.2,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Najee Harris",
-   "position": "RB",
-   "nfl_team": "FA",
-   "espn_id": "4241457",
-   "injury_status": "ACTIVE",
-   "proj": 0.0,
-   "pct_owned": 1.2,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
    "name": "Spencer Rattler",
@@ -3265,7 +3245,37 @@
    "injury_status": "ACTIVE",
    "proj": 16.81,
    "pct_owned": 1.2,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Demarcus Robinson",
+   "position": "WR",
+   "nfl_team": "SF",
+   "espn_id": "3043116",
+   "injury_status": "ACTIVE",
+   "proj": 0.0,
+   "pct_owned": 1.2,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Najee Harris",
+   "position": "RB",
+   "nfl_team": "FA",
+   "espn_id": "4241457",
+   "injury_status": "ACTIVE",
+   "proj": 0.0,
+   "pct_owned": 1.2,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Darnell Mooney",
+   "position": "WR",
+   "nfl_team": "NYG",
+   "espn_id": "4040655",
+   "injury_status": "ACTIVE",
+   "proj": 5.59,
+   "pct_owned": 1.2,
+   "status": "FREEAGENT"
   },
   {
    "name": "Kedon Slovis",
@@ -3274,8 +3284,18 @@
    "espn_id": "4428512",
    "injury_status": "ACTIVE",
    "proj": 0.0,
-   "pct_owned": 1.2,
-   "status": "WAIVERS"
+   "pct_owned": 1.1,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Elijah Mitchell",
+   "position": "RB",
+   "nfl_team": "FA",
+   "espn_id": "4241555",
+   "injury_status": "ACTIVE",
+   "proj": 0.0,
+   "pct_owned": 1.1,
+   "status": "FREEAGENT"
   },
   {
    "name": "Zavion Thomas",
@@ -3285,17 +3305,27 @@
    "injury_status": "ACTIVE",
    "proj": 4.8,
    "pct_owned": 1.1,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
-   "name": "Christian Kirk",
-   "position": "WR",
-   "nfl_team": "SF",
-   "espn_id": "3895856",
-   "injury_status": "INJURY_RESERVE",
-   "proj": 0.0,
-   "pct_owned": 1.1,
-   "status": "WAIVERS"
+   "name": "David Njoku",
+   "position": "TE",
+   "nfl_team": "LAC",
+   "espn_id": "3123076",
+   "injury_status": "QUESTIONABLE",
+   "proj": 5.93,
+   "pct_owned": 1.0,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Nate Boerkircher",
+   "position": "TE",
+   "nfl_team": "JAX",
+   "espn_id": "4686248",
+   "injury_status": "ACTIVE",
+   "proj": 2.78,
+   "pct_owned": 1.0,
+   "status": "FREEAGENT"
   },
   {
    "name": "Oronde Gadsden",
@@ -3305,7 +3335,7 @@
    "injury_status": "ACTIVE",
    "proj": 2.02,
    "pct_owned": 1.0,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
    "name": "Chris Bell",
@@ -3315,7 +3345,27 @@
    "injury_status": "ACTIVE",
    "proj": 6.21,
    "pct_owned": 1.0,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Zachariah Branch",
+   "position": "WR",
+   "nfl_team": "ATL",
+   "espn_id": "4870612",
+   "injury_status": "QUESTIONABLE",
+   "proj": 3.4,
+   "pct_owned": 1.0,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Christian Kirk",
+   "position": "WR",
+   "nfl_team": "SF",
+   "espn_id": "3895856",
+   "injury_status": "INJURY_RESERVE",
+   "proj": 0.0,
+   "pct_owned": 1.0,
+   "status": "FREEAGENT"
   },
   {
    "name": "Pierre Strong Jr.",
@@ -3325,17 +3375,7 @@
    "injury_status": "ACTIVE",
    "proj": 0.0,
    "pct_owned": 1.0,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Zachariah Branch",
-   "position": "WR",
-   "nfl_team": "ATL",
-   "espn_id": "4870612",
-   "injury_status": "ACTIVE",
-   "proj": 3.4,
-   "pct_owned": 1.0,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
    "name": "Efton Chism III",
@@ -3344,8 +3384,8 @@
    "espn_id": "4695193",
    "injury_status": "ACTIVE",
    "proj": 0.0,
-   "pct_owned": 1.0,
-   "status": "WAIVERS"
+   "pct_owned": 0.9,
+   "status": "FREEAGENT"
   },
   {
    "name": "Kyle McCord",
@@ -3354,28 +3394,18 @@
    "espn_id": "4433971",
    "injury_status": "ACTIVE",
    "proj": 12.68,
-   "pct_owned": 1.0,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "David Njoku",
-   "position": "TE",
-   "nfl_team": "LAC",
-   "espn_id": "3123076",
-   "injury_status": "ACTIVE",
-   "proj": 5.93,
    "pct_owned": 0.9,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
-   "name": "Tanner McKee",
+   "name": "Marcus Mariota",
    "position": "QB",
-   "nfl_team": "PHI",
-   "espn_id": "4685201",
+   "nfl_team": "WAS",
+   "espn_id": "2576980",
    "injury_status": "ACTIVE",
    "proj": 0.0,
    "pct_owned": 0.8,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
    "name": "Isaiah Davis",
@@ -3385,37 +3415,27 @@
    "injury_status": "ACTIVE",
    "proj": 0.0,
    "pct_owned": 0.8,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
-   "name": "Carson Beck",
+   "name": "Tanner McKee",
    "position": "QB",
-   "nfl_team": "ARI",
-   "espn_id": "4430841",
-   "injury_status": "OUT",
+   "nfl_team": "PHI",
+   "espn_id": "4685201",
+   "injury_status": "ACTIVE",
    "proj": 0.0,
    "pct_owned": 0.8,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
-   "name": "Savion Williams",
-   "position": "WR",
-   "nfl_team": "GB",
-   "espn_id": "4431487",
+   "name": "Tommy Tremble",
+   "position": "TE",
+   "nfl_team": "CAR",
+   "espn_id": "4372780",
    "injury_status": "ACTIVE",
-   "proj": 5.03,
+   "proj": 6.27,
    "pct_owned": 0.7,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Jordan Watkins",
-   "position": "WR",
-   "nfl_team": "SF",
-   "espn_id": "4431466",
-   "injury_status": "ACTIVE",
-   "proj": 1.88,
-   "pct_owned": 0.7,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
    "name": "Odell Beckham Jr.",
@@ -3425,17 +3445,27 @@
    "injury_status": "ACTIVE",
    "proj": 0.0,
    "pct_owned": 0.7,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
-   "name": "Marcus Mariota",
+   "name": "Carson Beck",
    "position": "QB",
-   "nfl_team": "WAS",
-   "espn_id": "2576980",
-   "injury_status": "ACTIVE",
+   "nfl_team": "ARI",
+   "espn_id": "4430841",
+   "injury_status": "OUT",
    "proj": 0.0,
    "pct_owned": 0.7,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Savion Williams",
+   "position": "WR",
+   "nfl_team": "GB",
+   "espn_id": "4431487",
+   "injury_status": "ACTIVE",
+   "proj": 5.03,
+   "pct_owned": 0.7,
+   "status": "FREEAGENT"
   },
   {
    "name": "Cyrus Allen",
@@ -3445,7 +3475,17 @@
    "injury_status": "ACTIVE",
    "proj": 4.63,
    "pct_owned": 0.7,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Jordan Watkins",
+   "position": "WR",
+   "nfl_team": "SF",
+   "espn_id": "4431466",
+   "injury_status": "ACTIVE",
+   "proj": 1.89,
+   "pct_owned": 0.6,
+   "status": "FREEAGENT"
   },
   {
    "name": "Kendrick Bourne",
@@ -3455,27 +3495,7 @@
    "injury_status": "INJURY_RESERVE",
    "proj": 0.0,
    "pct_owned": 0.6,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Tommy Tremble",
-   "position": "TE",
-   "nfl_team": "CAR",
-   "espn_id": "4372780",
-   "injury_status": "ACTIVE",
-   "proj": 6.27,
-   "pct_owned": 0.6,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Laquon Treadwell",
-   "position": "WR",
-   "nfl_team": "IND",
-   "espn_id": "3051889",
-   "injury_status": "ACTIVE",
-   "proj": 6.46,
-   "pct_owned": 0.6,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
    "name": "Marvin Mims Jr.",
@@ -3485,7 +3505,27 @@
    "injury_status": "ACTIVE",
    "proj": 2.83,
    "pct_owned": 0.6,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Andy Dalton",
+   "position": "QB",
+   "nfl_team": "ATL",
+   "espn_id": "14012",
+   "injury_status": "ACTIVE",
+   "proj": 12.53,
+   "pct_owned": 0.5,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Laquon Treadwell",
+   "position": "WR",
+   "nfl_team": "IND",
+   "espn_id": "3051889",
+   "injury_status": "ACTIVE",
+   "proj": 6.48,
+   "pct_owned": 0.5,
+   "status": "FREEAGENT"
   },
   {
    "name": "Gavin Bartholomew",
@@ -3495,17 +3535,7 @@
    "injury_status": "ACTIVE",
    "proj": 2.3,
    "pct_owned": 0.5,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Xavier Gipson",
-   "position": "WR",
-   "nfl_team": "NYG",
-   "espn_id": "4427278",
-   "injury_status": "ACTIVE",
-   "proj": 0.88,
-   "pct_owned": 0.5,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
    "name": "Xavier Legette",
@@ -3515,17 +3545,7 @@
    "injury_status": "INJURY_RESERVE",
    "proj": 0.0,
    "pct_owned": 0.5,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Jalon Daniels",
-   "position": "QB",
-   "nfl_team": "TB",
-   "espn_id": "4596472",
-   "injury_status": "ACTIVE",
-   "proj": 0.0,
-   "pct_owned": 0.5,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
    "name": "Carson Wentz",
@@ -3535,27 +3555,27 @@
    "injury_status": "ACTIVE",
    "proj": 0.0,
    "pct_owned": 0.5,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
-   "name": "Kyle Williams",
-   "position": "WR",
-   "nfl_team": "NE",
-   "espn_id": "4613202",
-   "injury_status": "ACTIVE",
-   "proj": 2.43,
-   "pct_owned": 0.5,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Harrison Wallace III",
-   "position": "WR",
-   "nfl_team": "ARI",
-   "espn_id": "4699354",
+   "name": "Jalon Daniels",
+   "position": "QB",
+   "nfl_team": "TB",
+   "espn_id": "4596472",
    "injury_status": "ACTIVE",
    "proj": 0.0,
    "pct_owned": 0.5,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Reggie Virgil",
+   "position": "WR",
+   "nfl_team": "ARI",
+   "espn_id": "4869132",
+   "injury_status": "ACTIVE",
+   "proj": 0.0,
+   "pct_owned": 0.5,
+   "status": "FREEAGENT"
   },
   {
    "name": "Jordan James",
@@ -3564,28 +3584,28 @@
    "espn_id": "4685397",
    "injury_status": "ACTIVE",
    "proj": 0.0,
-   "pct_owned": 0.5,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Nicholas Singleton",
-   "position": "RB",
-   "nfl_team": "TEN",
-   "espn_id": "4685555",
-   "injury_status": "ACTIVE",
-   "proj": 2.45,
-   "pct_owned": 0.5,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Andy Dalton",
-   "position": "QB",
-   "nfl_team": "ATL",
-   "espn_id": "14012",
-   "injury_status": "ACTIVE",
-   "proj": 12.78,
    "pct_owned": 0.4,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Xavier Gipson",
+   "position": "WR",
+   "nfl_team": "NYG",
+   "espn_id": "4427278",
+   "injury_status": "ACTIVE",
+   "proj": 0.88,
+   "pct_owned": 0.4,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Kyle Williams",
+   "position": "WR",
+   "nfl_team": "NE",
+   "espn_id": "4613202",
+   "injury_status": "ACTIVE",
+   "proj": 2.43,
+   "pct_owned": 0.4,
+   "status": "FREEAGENT"
   },
   {
    "name": "Tyler Huntley",
@@ -3595,7 +3615,17 @@
    "injury_status": "INJURY_RESERVE",
    "proj": 0.0,
    "pct_owned": 0.4,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Nicholas Singleton",
+   "position": "RB",
+   "nfl_team": "TEN",
+   "espn_id": "4685555",
+   "injury_status": "ACTIVE",
+   "proj": 2.45,
+   "pct_owned": 0.4,
+   "status": "FREEAGENT"
   },
   {
    "name": "Jaleel McLaughlin",
@@ -3605,17 +3635,7 @@
    "injury_status": "ACTIVE",
    "proj": 0.0,
    "pct_owned": 0.4,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Brevyn Spann-Ford",
-   "position": "TE",
-   "nfl_team": "DAL",
-   "espn_id": "4360967",
-   "injury_status": "ACTIVE",
-   "proj": 0.0,
-   "pct_owned": 0.4,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
    "name": "Kyle Juszczyk",
@@ -3625,7 +3645,7 @@
    "injury_status": "ACTIVE",
    "proj": 1.57,
    "pct_owned": 0.4,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
    "name": "Dylan Laube",
@@ -3635,7 +3655,17 @@
    "injury_status": "ACTIVE",
    "proj": 0.0,
    "pct_owned": 0.4,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Brevyn Spann-Ford",
+   "position": "TE",
+   "nfl_team": "DAL",
+   "espn_id": "4360967",
+   "injury_status": "ACTIVE",
+   "proj": 0.0,
+   "pct_owned": 0.4,
+   "status": "FREEAGENT"
   },
   {
    "name": "Malik Davis",
@@ -3645,7 +3675,7 @@
    "injury_status": "INJURY_RESERVE",
    "proj": 0.0,
    "pct_owned": 0.4,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
    "name": "Tyquan Thornton",
@@ -3655,7 +3685,17 @@
    "injury_status": "INJURY_RESERVE",
    "proj": 0.0,
    "pct_owned": 0.4,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Max Hurleman",
+   "position": "WR",
+   "nfl_team": "PIT",
+   "espn_id": "4694237",
+   "injury_status": "ACTIVE",
+   "proj": 3.11,
+   "pct_owned": 0.4,
+   "status": "FREEAGENT"
   },
   {
    "name": "Tory Horton",
@@ -3665,7 +3705,7 @@
    "injury_status": "ACTIVE",
    "proj": 2.56,
    "pct_owned": 0.3,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
    "name": "Jacob Saylors",
@@ -3675,17 +3715,7 @@
    "injury_status": "ACTIVE",
    "proj": 0.0,
    "pct_owned": 0.3,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Tyler Goodson",
-   "position": "RB",
-   "nfl_team": "DAL",
-   "espn_id": "4429676",
-   "injury_status": "INJURY_RESERVE",
-   "proj": 0.0,
-   "pct_owned": 0.3,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
    "name": "Cole Kmet",
@@ -3695,37 +3725,7 @@
    "injury_status": "INJURY_RESERVE",
    "proj": 0.0,
    "pct_owned": 0.3,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Joe Mixon",
-   "position": "RB",
-   "nfl_team": "FA",
-   "espn_id": "3116385",
-   "injury_status": "ACTIVE",
-   "proj": null,
-   "pct_owned": 0.3,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "CJ Daniels",
-   "position": "WR",
-   "nfl_team": "LAR",
-   "espn_id": "4605951",
-   "injury_status": "ACTIVE",
-   "proj": 4.72,
-   "pct_owned": 0.3,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Jashaun Corbin",
-   "position": "RB",
-   "nfl_team": "DAL",
-   "espn_id": "4372519",
-   "injury_status": "ACTIVE",
-   "proj": 0.0,
-   "pct_owned": 0.3,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
    "name": "Tua Tagovailoa",
@@ -3735,17 +3735,27 @@
    "injury_status": "ACTIVE",
    "proj": 0.0,
    "pct_owned": 0.3,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
-   "name": "Barion Brown",
-   "position": "WR",
-   "nfl_team": "NO",
-   "espn_id": "4698597",
-   "injury_status": "DOUBTFUL",
+   "name": "Tyler Goodson",
+   "position": "RB",
+   "nfl_team": "DAL",
+   "espn_id": "4429676",
+   "injury_status": "INJURY_RESERVE",
    "proj": 0.0,
    "pct_owned": 0.3,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Jawhar Jordan",
+   "position": "RB",
+   "nfl_team": "HOU",
+   "espn_id": "4429939",
+   "injury_status": "ACTIVE",
+   "proj": 5.61,
+   "pct_owned": 0.3,
+   "status": "FREEAGENT"
   },
   {
    "name": "Isaiah Williams",
@@ -3755,47 +3765,7 @@
    "injury_status": "ACTIVE",
    "proj": 0.89,
    "pct_owned": 0.3,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Luke McCaffrey",
-   "position": "WR",
-   "nfl_team": "WAS",
-   "espn_id": "4426948",
-   "injury_status": "QUESTIONABLE",
-   "proj": 0.0,
-   "pct_owned": 0.3,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Zach Ertz",
-   "position": "TE",
-   "nfl_team": "PHI",
-   "espn_id": "15835",
-   "injury_status": "ACTIVE",
-   "proj": 0.45,
-   "pct_owned": 0.3,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Brashard Smith",
-   "position": "RB",
-   "nfl_team": "KC",
-   "espn_id": "4596602",
-   "injury_status": "INJURY_RESERVE",
-   "proj": 0.0,
-   "pct_owned": 0.3,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Mitchell Evans",
-   "position": "TE",
-   "nfl_team": "CAR",
-   "espn_id": "4683243",
-   "injury_status": "ACTIVE",
-   "proj": 4.11,
-   "pct_owned": 0.3,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
    "name": "Kaytron Allen",
@@ -3805,17 +3775,37 @@
    "injury_status": "ACTIVE",
    "proj": 0.0,
    "pct_owned": 0.3,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
-   "name": "LeQuint Allen Jr.",
+   "name": "Brashard Smith",
    "position": "RB",
-   "nfl_team": "JAX",
-   "espn_id": "4911851",
-   "injury_status": "ACTIVE",
-   "proj": 1.25,
+   "nfl_team": "KC",
+   "espn_id": "4596602",
+   "injury_status": "INJURY_RESERVE",
+   "proj": 0.0,
    "pct_owned": 0.3,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Zach Ertz",
+   "position": "TE",
+   "nfl_team": "PHI",
+   "espn_id": "15835",
+   "injury_status": "ACTIVE",
+   "proj": 0.45,
+   "pct_owned": 0.3,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Luke McCaffrey",
+   "position": "WR",
+   "nfl_team": "WAS",
+   "espn_id": "4426948",
+   "injury_status": "QUESTIONABLE",
+   "proj": 0.0,
+   "pct_owned": 0.3,
+   "status": "FREEAGENT"
   },
   {
    "name": "Jalen Tolbert",
@@ -3825,7 +3815,7 @@
    "injury_status": "ACTIVE",
    "proj": 3.8,
    "pct_owned": 0.3,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
    "name": "Tyson Bagent",
@@ -3835,27 +3825,17 @@
    "injury_status": "ACTIVE",
    "proj": 0.0,
    "pct_owned": 0.3,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
-   "name": "Joe Flacco",
-   "position": "QB",
-   "nfl_team": "CIN",
-   "espn_id": "11252",
+   "name": "LeQuint Allen Jr.",
+   "position": "RB",
+   "nfl_team": "JAX",
+   "espn_id": "4911851",
    "injury_status": "ACTIVE",
-   "proj": 0.0,
+   "proj": 1.25,
    "pct_owned": 0.3,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Kevin Coleman Jr.",
-   "position": "WR",
-   "nfl_team": "MIA",
-   "espn_id": "4685307",
-   "injury_status": "ACTIVE",
-   "proj": 6.13,
-   "pct_owned": 0.3,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
    "name": "Troy Franklin",
@@ -3865,37 +3845,47 @@
    "injury_status": "ACTIVE",
    "proj": 3.37,
    "pct_owned": 0.3,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
-   "name": "Trevor Etienne",
+   "name": "Noah Gray",
+   "position": "TE",
+   "nfl_team": "KC",
+   "espn_id": "4240472",
+   "injury_status": "ACTIVE",
+   "proj": 4.58,
+   "pct_owned": 0.3,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "CJ Daniels",
+   "position": "WR",
+   "nfl_team": "LAR",
+   "espn_id": "4605951",
+   "injury_status": "ACTIVE",
+   "proj": 4.72,
+   "pct_owned": 0.2,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Jashaun Corbin",
    "position": "RB",
-   "nfl_team": "CAR",
-   "espn_id": "4685350",
+   "nfl_team": "DAL",
+   "espn_id": "4372519",
    "injury_status": "ACTIVE",
    "proj": 0.0,
-   "pct_owned": 0.3,
-   "status": "WAIVERS"
+   "pct_owned": 0.2,
+   "status": "FREEAGENT"
   },
   {
-   "name": "Eli Stowers",
-   "position": "TE",
-   "nfl_team": "PHI",
-   "espn_id": "4431574",
-   "injury_status": "ACTIVE",
-   "proj": 1.44,
-   "pct_owned": 0.3,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Tai Felton",
+   "name": "Barion Brown",
    "position": "WR",
-   "nfl_team": "MIN",
-   "espn_id": "4565185",
-   "injury_status": "ACTIVE",
-   "proj": 2.81,
-   "pct_owned": 0.3,
-   "status": "WAIVERS"
+   "nfl_team": "NO",
+   "espn_id": "4698597",
+   "injury_status": "DOUBTFUL",
+   "proj": 0.0,
+   "pct_owned": 0.2,
+   "status": "FREEAGENT"
   },
   {
    "name": "Joshua Palmer",
@@ -3904,8 +3894,28 @@
    "espn_id": "4242433",
    "injury_status": "INJURY_RESERVE",
    "proj": 0.0,
-   "pct_owned": 0.3,
-   "status": "WAIVERS"
+   "pct_owned": 0.2,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Joe Flacco",
+   "position": "QB",
+   "nfl_team": "CIN",
+   "espn_id": "11252",
+   "injury_status": "ACTIVE",
+   "proj": 0.0,
+   "pct_owned": 0.2,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Kevin Coleman Jr.",
+   "position": "WR",
+   "nfl_team": "MIA",
+   "espn_id": "4685307",
+   "injury_status": "ACTIVE",
+   "proj": 6.13,
+   "pct_owned": 0.2,
+   "status": "FREEAGENT"
   },
   {
    "name": "Demond Claiborne",
@@ -3915,77 +3925,47 @@
    "injury_status": "INJURY_RESERVE",
    "proj": 0.0,
    "pct_owned": 0.2,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
-   "name": "Noah Gray",
+   "name": "Trevor Etienne",
+   "position": "RB",
+   "nfl_team": "CAR",
+   "espn_id": "4685350",
+   "injury_status": "ACTIVE",
+   "proj": 0.0,
+   "pct_owned": 0.2,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Eli Stowers",
    "position": "TE",
-   "nfl_team": "KC",
-   "espn_id": "4240472",
+   "nfl_team": "PHI",
+   "espn_id": "4431574",
    "injury_status": "ACTIVE",
-   "proj": 4.58,
+   "proj": 1.44,
    "pct_owned": 0.2,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
-   "name": "Max Hurleman",
+   "name": "Tai Felton",
    "position": "WR",
-   "nfl_team": "PIT",
-   "espn_id": "4694237",
+   "nfl_team": "MIN",
+   "espn_id": "4565185",
    "injury_status": "ACTIVE",
-   "proj": 3.11,
+   "proj": 2.81,
    "pct_owned": 0.2,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
-   "name": "Ty Simpson",
-   "position": "QB",
-   "nfl_team": "LAR",
-   "espn_id": "4685522",
+   "name": "Mitchell Evans",
+   "position": "TE",
+   "nfl_team": "CAR",
+   "espn_id": "4683243",
    "injury_status": "ACTIVE",
-   "proj": 0.0,
+   "proj": 4.11,
    "pct_owned": 0.2,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Devin Duvernay",
-   "position": "WR",
-   "nfl_team": "FA",
-   "espn_id": "4039050",
-   "injury_status": "ACTIVE",
-   "proj": 0.0,
-   "pct_owned": 0.2,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Jaydon Blue",
-   "position": "RB",
-   "nfl_team": "FA",
-   "espn_id": "4685279",
-   "injury_status": "ACTIVE",
-   "proj": 0.0,
-   "pct_owned": 0.2,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Jalen Royals",
-   "position": "WR",
-   "nfl_team": "KC",
-   "espn_id": "5082630",
-   "injury_status": "INJURY_RESERVE",
-   "proj": 0.0,
-   "pct_owned": 0.2,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Adam Randall",
-   "position": "RB",
-   "nfl_team": "BAL",
-   "espn_id": "4685526",
-   "injury_status": "ACTIVE",
-   "proj": 0.0,
-   "pct_owned": 0.2,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
    "name": "Eli Heidenreich",
@@ -3995,7 +3975,7 @@
    "injury_status": "ACTIVE",
    "proj": 0.0,
    "pct_owned": 0.2,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
    "name": "Justin Fields",
@@ -4005,7 +3985,7 @@
    "injury_status": "ACTIVE",
    "proj": 0.0,
    "pct_owned": 0.2,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
    "name": "Case Keenum",
@@ -4015,7 +3995,47 @@
    "injury_status": "ACTIVE",
    "proj": 0.0,
    "pct_owned": 0.2,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Jaydon Blue",
+   "position": "RB",
+   "nfl_team": "FA",
+   "espn_id": "4685279",
+   "injury_status": "ACTIVE",
+   "proj": 0.0,
+   "pct_owned": 0.2,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Jalen Royals",
+   "position": "WR",
+   "nfl_team": "KC",
+   "espn_id": "5082630",
+   "injury_status": "INJURY_RESERVE",
+   "proj": 0.0,
+   "pct_owned": 0.2,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Ty Simpson",
+   "position": "QB",
+   "nfl_team": "LAR",
+   "espn_id": "4685522",
+   "injury_status": "ACTIVE",
+   "proj": 0.0,
+   "pct_owned": 0.2,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Julius Chestnut",
+   "position": "RB",
+   "nfl_team": "TEN",
+   "espn_id": "4367567",
+   "injury_status": "ACTIVE",
+   "proj": 0.0,
+   "pct_owned": 0.2,
+   "status": "FREEAGENT"
   },
   {
    "name": "Skyler Bell",
@@ -4025,27 +4045,7 @@
    "injury_status": "ACTIVE",
    "proj": 2.36,
    "pct_owned": 0.2,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Jaydn Ott",
-   "position": "RB",
-   "nfl_team": "KC",
-   "espn_id": "4685489",
-   "injury_status": "ACTIVE",
-   "proj": 0.0,
-   "pct_owned": 0.2,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Khalil Herbert",
-   "position": "RB",
-   "nfl_team": "ATL",
-   "espn_id": "4035886",
-   "injury_status": "ACTIVE",
-   "proj": 2.11,
-   "pct_owned": 0.2,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
    "name": "Noah Fant",
@@ -4055,37 +4055,37 @@
    "injury_status": "ACTIVE",
    "proj": 4.89,
    "pct_owned": 0.2,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
-   "name": "Ashton Dulin",
-   "position": "WR",
-   "nfl_team": "IND",
-   "espn_id": "4061956",
-   "injury_status": "ACTIVE",
-   "proj": 5.18,
-   "pct_owned": 0.2,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Gardner Minshew II",
-   "position": "QB",
-   "nfl_team": "ARI",
-   "espn_id": "4038524",
-   "injury_status": "INJURY_RESERVE",
-   "proj": 0.0,
-   "pct_owned": 0.2,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Lan Larison",
+   "name": "Adam Randall",
    "position": "RB",
-   "nfl_team": "NE",
-   "espn_id": "4698253",
+   "nfl_team": "BAL",
+   "espn_id": "4685526",
    "injury_status": "ACTIVE",
    "proj": 0.0,
    "pct_owned": 0.2,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Devin Duvernay",
+   "position": "WR",
+   "nfl_team": "FA",
+   "espn_id": "4039050",
+   "injury_status": "ACTIVE",
+   "proj": 0.0,
+   "pct_owned": 0.2,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Jaydn Ott",
+   "position": "RB",
+   "nfl_team": "KC",
+   "espn_id": "4685489",
+   "injury_status": "ACTIVE",
+   "proj": 0.0,
+   "pct_owned": 0.2,
+   "status": "FREEAGENT"
   },
   {
    "name": "DJ Giddens",
@@ -4095,27 +4095,57 @@
    "injury_status": "ACTIVE",
    "proj": 2.53,
    "pct_owned": 0.2,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
-   "name": "Drew Sample",
-   "position": "TE",
-   "nfl_team": "CIN",
-   "espn_id": "3127310",
+   "name": "Khalil Herbert",
+   "position": "RB",
+   "nfl_team": "ATL",
+   "espn_id": "4035886",
    "injury_status": "ACTIVE",
-   "proj": 2.35,
+   "proj": 3.44,
    "pct_owned": 0.2,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
-   "name": "Josh Johnson",
+   "name": "Gardner Minshew II",
    "position": "QB",
    "nfl_team": "ARI",
-   "espn_id": "11394",
+   "espn_id": "4038524",
+   "injury_status": "INJURY_RESERVE",
+   "proj": 0.0,
+   "pct_owned": 0.2,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Lan Larison",
+   "position": "RB",
+   "nfl_team": "NE",
+   "espn_id": "4698253",
    "injury_status": "ACTIVE",
    "proj": 0.0,
    "pct_owned": 0.2,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Ashton Dulin",
+   "position": "WR",
+   "nfl_team": "IND",
+   "espn_id": "4061956",
+   "injury_status": "ACTIVE",
+   "proj": 5.18,
+   "pct_owned": 0.2,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Bryce Lance",
+   "position": "WR",
+   "nfl_team": "NO",
+   "espn_id": "4879276",
+   "injury_status": "ACTIVE",
+   "proj": 0.42,
+   "pct_owned": 0.2,
+   "status": "FREEAGENT"
   },
   {
    "name": "Raheim Sanders",
@@ -4125,7 +4155,7 @@
    "injury_status": "ACTIVE",
    "proj": 0.53,
    "pct_owned": 0.2,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
    "name": "Jake Tonges",
@@ -4135,7 +4165,7 @@
    "injury_status": "INJURY_RESERVE",
    "proj": 0.0,
    "pct_owned": 0.2,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
    "name": "Tahj Brooks",
@@ -4145,37 +4175,37 @@
    "injury_status": "ACTIVE",
    "proj": 0.0,
    "pct_owned": 0.2,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Drew Sample",
+   "position": "TE",
+   "nfl_team": "CIN",
+   "espn_id": "3127310",
+   "injury_status": "ACTIVE",
+   "proj": 2.35,
+   "pct_owned": 0.2,
+   "status": "FREEAGENT"
   },
   {
    "name": "Skyy Moore",
    "position": "WR",
    "nfl_team": "GB",
    "espn_id": "4430191",
-   "injury_status": "ACTIVE",
+   "injury_status": "QUESTIONABLE",
    "proj": 0.52,
    "pct_owned": 0.2,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Drew Allar",
-   "position": "QB",
-   "nfl_team": "PIT",
-   "espn_id": "4714771",
-   "injury_status": "ACTIVE",
-   "proj": 0.0,
-   "pct_owned": 0.2,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
    "name": "Brandin Cooks",
    "position": "WR",
-   "nfl_team": "FA",
+   "nfl_team": "SF",
    "espn_id": "16731",
    "injury_status": "ACTIVE",
    "proj": 0.0,
    "pct_owned": 0.2,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
    "name": "Darius Slayton",
@@ -4185,17 +4215,7 @@
    "injury_status": "ACTIVE",
    "proj": 0.0,
    "pct_owned": 0.2,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Israel Abanikanda",
-   "position": "RB",
-   "nfl_team": "DAL",
-   "espn_id": "4429202",
-   "injury_status": "ACTIVE",
-   "proj": 0.0,
-   "pct_owned": 0.1,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
    "name": "Hollywood Brown",
@@ -4205,37 +4225,17 @@
    "injury_status": "ACTIVE",
    "proj": 0.0,
    "pct_owned": 0.1,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
-   "name": "Jack Endries",
-   "position": "TE",
-   "nfl_team": "CIN",
-   "espn_id": "5085189",
-   "injury_status": "ACTIVE",
-   "proj": 3.72,
-   "pct_owned": 0.1,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Camden Brown",
-   "position": "WR",
-   "nfl_team": "DAL",
-   "espn_id": "4808759",
+   "name": "Drew Allar",
+   "position": "QB",
+   "nfl_team": "PIT",
+   "espn_id": "4714771",
    "injury_status": "ACTIVE",
    "proj": 0.0,
    "pct_owned": 0.1,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Olamide Zaccheaus",
-   "position": "WR",
-   "nfl_team": "ATL",
-   "espn_id": "3917914",
-   "injury_status": "ACTIVE",
-   "proj": 1.84,
-   "pct_owned": 0.1,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
    "name": "Tyler Badie",
@@ -4245,7 +4245,7 @@
    "injury_status": "ACTIVE",
    "proj": 1.24,
    "pct_owned": 0.1,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
    "name": "Jacob Cowing",
@@ -4255,37 +4255,37 @@
    "injury_status": "ACTIVE",
    "proj": 0.0,
    "pct_owned": 0.1,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
-   "name": "Reggie Virgil",
-   "position": "WR",
+   "name": "Josh Johnson",
+   "position": "QB",
    "nfl_team": "ARI",
-   "espn_id": "4869132",
+   "espn_id": "11394",
    "injury_status": "ACTIVE",
    "proj": 0.0,
    "pct_owned": 0.1,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
-   "name": "Theo Johnson",
-   "position": "TE",
-   "nfl_team": "NYG",
-   "espn_id": "4429148",
+   "name": "Israel Abanikanda",
+   "position": "RB",
+   "nfl_team": "DAL",
+   "espn_id": "4429202",
    "injury_status": "ACTIVE",
    "proj": 0.0,
    "pct_owned": 0.1,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
-   "name": "Kaden Wetjen",
+   "name": "Olamide Zaccheaus",
    "position": "WR",
-   "nfl_team": "PIT",
-   "espn_id": "5081338",
+   "nfl_team": "ATL",
+   "espn_id": "3917914",
    "injury_status": "ACTIVE",
-   "proj": 0.0,
+   "proj": 1.84,
    "pct_owned": 0.1,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
    "name": "Elijah Arroyo",
@@ -4295,7 +4295,7 @@
    "injury_status": "INJURY_RESERVE",
    "proj": 0.0,
    "pct_owned": 0.1,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
    "name": "Devontez Walker",
@@ -4305,7 +4305,7 @@
    "injury_status": "ACTIVE",
    "proj": 1.96,
    "pct_owned": 0.1,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
    "name": "Kene Nwangwu",
@@ -4315,47 +4315,27 @@
    "injury_status": "ACTIVE",
    "proj": 0.0,
    "pct_owned": 0.1,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
-   "name": "Anthony Tyus III",
-   "position": "RB",
-   "nfl_team": "CAR",
-   "espn_id": "4709392",
-   "injury_status": "ACTIVE",
-   "proj": 0.0,
-   "pct_owned": 0.1,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Van Jefferson",
-   "position": "WR",
-   "nfl_team": "WAS",
-   "espn_id": "3930066",
-   "injury_status": "ACTIVE",
-   "proj": 5.87,
-   "pct_owned": 0.1,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Luke Schoonmaker",
+   "name": "Theo Johnson",
    "position": "TE",
-   "nfl_team": "DAL",
-   "espn_id": "4372096",
+   "nfl_team": "NYG",
+   "espn_id": "4429148",
    "injury_status": "ACTIVE",
    "proj": 0.0,
    "pct_owned": 0.1,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
-   "name": "Ronnie Rivers",
-   "position": "RB",
-   "nfl_team": "LAR",
-   "espn_id": "4243003",
+   "name": "Kaden Wetjen",
+   "position": "WR",
+   "nfl_team": "PIT",
+   "espn_id": "5081338",
    "injury_status": "ACTIVE",
    "proj": 0.0,
    "pct_owned": 0.1,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
    "name": "Ezekiel Elliott",
@@ -4365,17 +4345,17 @@
    "injury_status": "ACTIVE",
    "proj": null,
    "pct_owned": 0.1,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
-   "name": "Greg Desrosiers Jr.",
-   "position": "RB",
-   "nfl_team": "NYG",
-   "espn_id": "4691889",
+   "name": "Jack Endries",
+   "position": "TE",
+   "nfl_team": "CIN",
+   "espn_id": "5085189",
    "injury_status": "ACTIVE",
-   "proj": 0.0,
+   "proj": 3.72,
    "pct_owned": 0.1,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
    "name": "Rasheen Ali",
@@ -4385,7 +4365,17 @@
    "injury_status": "ACTIVE",
    "proj": 0.0,
    "pct_owned": 0.1,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Camden Brown",
+   "position": "WR",
+   "nfl_team": "DAL",
+   "espn_id": "4808759",
+   "injury_status": "ACTIVE",
+   "proj": 0.0,
+   "pct_owned": 0.1,
+   "status": "FREEAGENT"
   },
   {
    "name": "AJ Dillon",
@@ -4395,7 +4385,7 @@
    "injury_status": "ACTIVE",
    "proj": 0.0,
    "pct_owned": 0.1,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
    "name": "Hunter Luepke",
@@ -4405,67 +4395,17 @@
    "injury_status": "ACTIVE",
    "proj": 0.0,
    "pct_owned": 0.1,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
-   "name": "Bryce Lance",
-   "position": "WR",
-   "nfl_team": "NO",
-   "espn_id": "4879276",
-   "injury_status": "ACTIVE",
-   "proj": 0.42,
-   "pct_owned": 0.1,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "DJ Uiagalelei",
-   "position": "QB",
-   "nfl_team": "LAC",
-   "espn_id": "4429020",
-   "injury_status": "ACTIVE",
-   "proj": 0.0,
-   "pct_owned": 0.1,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Greg Dortch",
-   "position": "WR",
-   "nfl_team": "BUF",
-   "espn_id": "4037235",
-   "injury_status": "ACTIVE",
-   "proj": 0.0,
-   "pct_owned": 0.1,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Brycen Tremayne",
-   "position": "WR",
-   "nfl_team": "CAR",
-   "espn_id": "4360763",
-   "injury_status": "ACTIVE",
-   "proj": 1.66,
-   "pct_owned": 0.1,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Jalen Milroe",
-   "position": "QB",
-   "nfl_team": "SEA",
-   "espn_id": "4432734",
-   "injury_status": "ACTIVE",
-   "proj": null,
-   "pct_owned": 0.1,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Julius Chestnut",
+   "name": "Anthony Tyus III",
    "position": "RB",
-   "nfl_team": "TEN",
-   "espn_id": "4367567",
+   "nfl_team": "CAR",
+   "espn_id": "4709392",
    "injury_status": "ACTIVE",
    "proj": 0.0,
    "pct_owned": 0.1,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
    "name": "Dyami Brown",
@@ -4475,17 +4415,7 @@
    "injury_status": "ACTIVE",
    "proj": 7.03,
    "pct_owned": 0.1,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Trey Benson",
-   "position": "RB",
-   "nfl_team": "ARI",
-   "espn_id": "4429275",
-   "injury_status": "INJURY_RESERVE",
-   "proj": 0.0,
-   "pct_owned": 0.1,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
    "name": "Nick Chubb",
@@ -4495,97 +4425,57 @@
    "injury_status": "ACTIVE",
    "proj": null,
    "pct_owned": 0.1,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
-   "name": "Salvon Ahmed",
-   "position": "RB",
-   "nfl_team": "CHI",
-   "espn_id": "4243315",
+   "name": "Luke Schoonmaker",
+   "position": "TE",
+   "nfl_team": "DAL",
+   "espn_id": "4372096",
    "injury_status": "ACTIVE",
-   "proj": null,
-   "pct_owned": 0.1,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Jawhar Jordan",
-   "position": "RB",
-   "nfl_team": "HOU",
-   "espn_id": "4429939",
-   "injury_status": "OUT",
    "proj": 0.0,
    "pct_owned": 0.1,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
-   "name": "Isaiah Bond",
+   "name": "Ronnie Rivers",
+   "position": "RB",
+   "nfl_team": "LAR",
+   "espn_id": "4243003",
+   "injury_status": "ACTIVE",
+   "proj": 0.0,
+   "pct_owned": 0.1,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Van Jefferson",
    "position": "WR",
-   "nfl_team": "CLE",
-   "espn_id": "4808839",
-   "injury_status": "ACTIVE",
-   "proj": 0.0,
-   "pct_owned": 0.1,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Jeremy McNichols",
-   "position": "RB",
    "nfl_team": "WAS",
-   "espn_id": "3127586",
-   "injury_status": "INJURY_RESERVE",
-   "proj": 0.0,
-   "pct_owned": 0.1,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Jonnu Smith",
-   "position": "TE",
-   "nfl_team": "GB",
-   "espn_id": "3054212",
+   "espn_id": "3930066",
    "injury_status": "ACTIVE",
-   "proj": 0.58,
+   "proj": 5.87,
    "pct_owned": 0.1,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
-   "name": "Brock Wright",
-   "position": "TE",
-   "nfl_team": "DET",
-   "espn_id": "4242392",
-   "injury_status": "ACTIVE",
-   "proj": 1.76,
-   "pct_owned": 0.1,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Elijah Sarratt",
+   "name": "Greg Dortch",
    "position": "WR",
-   "nfl_team": "BAL",
-   "espn_id": "5088338",
+   "nfl_team": "BUF",
+   "espn_id": "4037235",
    "injury_status": "ACTIVE",
    "proj": 0.0,
    "pct_owned": 0.1,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
-   "name": "Colbie Young",
+   "name": "Brycen Tremayne",
    "position": "WR",
-   "nfl_team": "CIN",
-   "espn_id": "5092508",
+   "nfl_team": "CAR",
+   "espn_id": "4360763",
    "injury_status": "ACTIVE",
-   "proj": 0.0,
+   "proj": 1.66,
    "pct_owned": 0.1,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Jahdae Walker",
-   "position": "WR",
-   "nfl_team": "CHI",
-   "espn_id": "5160110",
-   "injury_status": "ACTIVE",
-   "proj": 0.57,
-   "pct_owned": 0.1,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
   },
   {
    "name": "Bo Melton",
@@ -4595,7 +4485,87 @@
    "injury_status": "ACTIVE",
    "proj": 3.28,
    "pct_owned": 0.1,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Isaiah Bond",
+   "position": "WR",
+   "nfl_team": "CLE",
+   "espn_id": "4808839",
+   "injury_status": "ACTIVE",
+   "proj": 0.0,
+   "pct_owned": 0.1,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Britain Covey",
+   "position": "WR",
+   "nfl_team": "PHI",
+   "espn_id": "3926231",
+   "injury_status": "ACTIVE",
+   "proj": 0.47,
+   "pct_owned": 0.1,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Jonnu Smith",
+   "position": "TE",
+   "nfl_team": "GB",
+   "espn_id": "3054212",
+   "injury_status": "ACTIVE",
+   "proj": 0.58,
+   "pct_owned": 0.1,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Brock Wright",
+   "position": "TE",
+   "nfl_team": "DET",
+   "espn_id": "4242392",
+   "injury_status": "ACTIVE",
+   "proj": 1.76,
+   "pct_owned": 0.1,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Elijah Sarratt",
+   "position": "WR",
+   "nfl_team": "BAL",
+   "espn_id": "5088338",
+   "injury_status": "ACTIVE",
+   "proj": 0.0,
+   "pct_owned": 0.1,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "DJ Uiagalelei",
+   "position": "QB",
+   "nfl_team": "LAC",
+   "espn_id": "4429020",
+   "injury_status": "ACTIVE",
+   "proj": 0.0,
+   "pct_owned": 0.1,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Jahdae Walker",
+   "position": "WR",
+   "nfl_team": "CHI",
+   "espn_id": "5160110",
+   "injury_status": "ACTIVE",
+   "proj": 0.57,
+   "pct_owned": 0.1,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Trey Benson",
+   "position": "RB",
+   "nfl_team": "ARI",
+   "espn_id": "4429275",
+   "injury_status": "INJURY_RESERVE",
+   "proj": 0.0,
+   "pct_owned": 0.1,
+   "status": "FREEAGENT"
   },
   {
    "name": "Ja'Tavion Sanders",
@@ -4605,7 +4575,27 @@
    "injury_status": "ACTIVE",
    "proj": 0.0,
    "pct_owned": 0.1,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Salvon Ahmed",
+   "position": "RB",
+   "nfl_team": "CHI",
+   "espn_id": "4243315",
+   "injury_status": "ACTIVE",
+   "proj": null,
+   "pct_owned": 0.1,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Greg Desrosiers Jr.",
+   "position": "RB",
+   "nfl_team": "NYG",
+   "espn_id": "4691889",
+   "injury_status": "ACTIVE",
+   "proj": 0.0,
+   "pct_owned": 0.1,
+   "status": "FREEAGENT"
   },
   {
    "name": "John Metchie III",
@@ -4615,7 +4605,17 @@
    "injury_status": "ACTIVE",
    "proj": 3.52,
    "pct_owned": 0.1,
-   "status": "WAIVERS"
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Erick All Jr.",
+   "position": "TE",
+   "nfl_team": "CIN",
+   "espn_id": "4427834",
+   "injury_status": "INJURY_RESERVE",
+   "proj": 0.0,
+   "pct_owned": 0.1,
+   "status": "FREEAGENT"
   }
  ],
  "last_week": {
@@ -4628,7 +4628,7 @@
     "espn_id": "4430807",
     "injury_status": "NORMAL",
     "proj": 22.15,
-    "pct_owned": 99.7,
+    "pct_owned": 99.9,
     "slot": "RB",
     "actual": 15.2
    },
@@ -4639,7 +4639,7 @@
     "espn_id": "4241389",
     "injury_status": "NORMAL",
     "proj": 21.31,
-    "pct_owned": 99.8,
+    "pct_owned": 99.9,
     "slot": "WR",
     "actual": 20.9
    },
@@ -4650,7 +4650,7 @@
     "espn_id": "4685472",
     "injury_status": "NORMAL",
     "proj": 14.24,
-    "pct_owned": 97.8,
+    "pct_owned": 97.9,
     "slot": "WR",
     "actual": 22.4
    },
@@ -4661,7 +4661,7 @@
     "espn_id": "4685278",
     "injury_status": "NORMAL",
     "proj": 12.07,
-    "pct_owned": 93.8,
+    "pct_owned": 93.2,
     "slot": "FLEX",
     "actual": 8.5
    },
@@ -4672,7 +4672,7 @@
     "espn_id": "4688813",
     "injury_status": "NORMAL",
     "proj": 7.29,
-    "pct_owned": 73.6,
+    "pct_owned": 77.4,
     "slot": "FLEX",
     "actual": 16.6
    },
@@ -4683,7 +4683,7 @@
     "espn_id": "5081397",
     "injury_status": "NORMAL",
     "proj": 9.29,
-    "pct_owned": 32.9,
+    "pct_owned": 32.8,
     "slot": "RB",
     "actual": 10.1
    },
@@ -4694,7 +4694,7 @@
     "espn_id": "4696044",
     "injury_status": "NORMAL",
     "proj": 7.76,
-    "pct_owned": 33.4,
+    "pct_owned": 31.9,
     "slot": "BN",
     "actual": 4.1
    },
@@ -4705,7 +4705,7 @@
     "espn_id": "5083754",
     "injury_status": "NORMAL",
     "proj": 7.13,
-    "pct_owned": 27.0,
+    "pct_owned": 24.0,
     "slot": "BN",
     "actual": 7.3
    },
@@ -4716,7 +4716,7 @@
     "espn_id": "4360635",
     "injury_status": "NORMAL",
     "proj": 9.12,
-    "pct_owned": 70.0,
+    "pct_owned": 65.0,
     "slot": "TE",
     "actual": 3.2
    },
@@ -4727,7 +4727,7 @@
     "espn_id": "3912547",
     "injury_status": "NORMAL",
     "proj": 23.16,
-    "pct_owned": 56.5,
+    "pct_owned": 45.3,
     "slot": "QB",
     "actual": 6.28
    },
@@ -4738,7 +4738,7 @@
     "espn_id": "4837248",
     "injury_status": "NORMAL",
     "proj": 0.0,
-    "pct_owned": 28.7,
+    "pct_owned": 38.3,
     "slot": "BN",
     "actual": null
    },
@@ -4749,7 +4749,7 @@
     "espn_id": "-16009",
     "injury_status": "NORMAL",
     "proj": 8.49,
-    "pct_owned": 52.8,
+    "pct_owned": 42.5,
     "slot": "D/ST",
     "actual": 12.0
    },
@@ -4760,7 +4760,7 @@
     "espn_id": "4361411",
     "injury_status": "NORMAL",
     "proj": 5.81,
-    "pct_owned": 36.8,
+    "pct_owned": 37.7,
     "slot": "BN",
     "actual": 12.8
    },
@@ -4771,7 +4771,7 @@
     "espn_id": "3068267",
     "injury_status": "NORMAL",
     "proj": 9.38,
-    "pct_owned": 18.6,
+    "pct_owned": 16.6,
     "slot": "BN",
     "actual": 5.2
    },
@@ -4782,7 +4782,7 @@
     "espn_id": "-16020",
     "injury_status": "NORMAL",
     "proj": 0.0,
-    "pct_owned": 14.8,
+    "pct_owned": 13.9,
     "slot": "BN",
     "actual": null
    }
@@ -4796,8 +4796,8 @@
   "opponent_abbrev": "FFT",
   "opponent_record": "5-8-0",
   "opponent_points_for": 1580.02,
-  "my_proj": 99.64,
-  "opponent_proj": 105.94,
+  "my_proj": 99.66,
+  "opponent_proj": 105.95,
   "opponent_starters": [
    {
     "slot": "QB",
@@ -4838,7 +4838,7 @@
     "slot": "D/ST",
     "name": "49ers D/ST",
     "nfl_team": "SF",
-    "proj": 7.37,
+    "proj": 7.38,
     "injury_status": "NORMAL"
    },
    {

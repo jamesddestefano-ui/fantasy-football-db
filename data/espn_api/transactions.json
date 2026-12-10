@@ -1,16 +1,16 @@
 {
  "league": "mongo",
- "observed_at": "2026-12-09T00:10:10Z",
+ "observed_at": "2026-12-10T01:26:35Z",
  "season": 2026,
  "authority": "ESPN transaction log (read-only). Completed (EXECUTED) rows are ownership evidence; ingest into data/imports is a separate reviewed step.",
  "raw_type_counts": {
   "DRAFT": 192,
-  "FREEAGENT": 154,
+  "FREEAGENT": 158,
   "FUTURE_ROSTER": 44,
-  "ROSTER": 668,
+  "ROSTER": 680,
   "TRADE_DECLINE": 1,
   "TRADE_PROPOSAL": 6,
-  "WAIVER": 256
+  "WAIVER": 264
  },
  "transactions": [
   {
@@ -5398,7 +5398,7 @@
      "espn_id": "16731",
      "name": "Brandin Cooks",
      "position": "WR",
-     "nfl_team": "FA",
+     "nfl_team": "SF",
      "from_team_id": 0,
      "to_team_id": 1
     }
@@ -6231,7 +6231,7 @@
      "espn_id": "16731",
      "name": "Brandin Cooks",
      "position": "WR",
-     "nfl_team": "FA",
+     "nfl_team": "SF",
      "from_team_id": 1,
      "to_team_id": 0
     }
@@ -11648,7 +11648,7 @@
      "espn_id": "3886598",
      "name": "Jauan Jennings",
      "position": "WR",
-     "nfl_team": "MIN",
+     "nfl_team": "FA",
      "from_team_id": 0,
      "to_team_id": 10
     }
@@ -12751,6 +12751,390 @@
      "position": "D/ST",
      "nfl_team": "WAS",
      "from_team_id": 6,
+     "to_team_id": 0
+    }
+   ]
+  },
+  {
+   "id": "615a496e-3eb7-469c-a4d8-c7345726414d",
+   "type": "WAIVER",
+   "status": "CANCELED",
+   "team_id": 4,
+   "team": "You're a JaGoff",
+   "bid": 0,
+   "scoring_period": 14,
+   "processed_at": "2026-12-09T01:04:10Z",
+   "adds": [
+    {
+     "type": "ADD",
+     "espn_id": "4432762",
+     "name": "Shedeur Sanders",
+     "position": "QB",
+     "nfl_team": "CLE",
+     "from_team_id": 0,
+     "to_team_id": 4
+    }
+   ],
+   "drops": [
+    {
+     "type": "DROP",
+     "espn_id": "4596334",
+     "name": "Keaton Mitchell",
+     "position": "RB",
+     "nfl_team": "LAC",
+     "from_team_id": 4,
+     "to_team_id": 0
+    }
+   ]
+  },
+  {
+   "id": "04977ba0-8f55-4695-99db-f8be6686a1af",
+   "type": "WAIVER",
+   "status": "EXECUTED",
+   "team_id": 3,
+   "team": "Justmyluck3",
+   "bid": 9,
+   "scoring_period": 14,
+   "processed_at": "2026-12-09T08:33:10Z",
+   "adds": [
+    {
+     "type": "ADD",
+     "espn_id": "4569682",
+     "name": "Audric Estime",
+     "position": "RB",
+     "nfl_team": "NO",
+     "from_team_id": 0,
+     "to_team_id": 3
+    }
+   ],
+   "drops": [
+    {
+     "type": "DROP",
+     "espn_id": "4685261",
+     "name": "Germie Bernard",
+     "position": "WR",
+     "nfl_team": "PIT",
+     "from_team_id": 3,
+     "to_team_id": 0
+    }
+   ]
+  },
+  {
+   "id": "1284095d-7898-442f-a5b7-93a1b35c9b29",
+   "type": "WAIVER",
+   "status": "FAILED_INVALIDPLAYERSOURCE",
+   "team_id": 3,
+   "team": "Justmyluck3",
+   "bid": 4,
+   "scoring_period": 14,
+   "processed_at": "2026-12-09T08:33:10Z",
+   "adds": [
+    {
+     "type": "ADD",
+     "espn_id": "4688380",
+     "name": "Cam Ward",
+     "position": "QB",
+     "nfl_team": "TEN",
+     "from_team_id": 0,
+     "to_team_id": 3
+    }
+   ],
+   "drops": [
+    {
+     "type": "DROP",
+     "espn_id": "12483",
+     "name": "Matthew Stafford",
+     "position": "QB",
+     "nfl_team": "LAR",
+     "from_team_id": 3,
+     "to_team_id": 0
+    }
+   ]
+  },
+  {
+   "id": "4d766a8c-574c-4760-8a93-bc2355d1b8a8",
+   "type": "WAIVER",
+   "status": "EXECUTED",
+   "team_id": 12,
+   "team": "Geno Smith",
+   "bid": 8,
+   "scoring_period": 14,
+   "processed_at": "2026-12-09T08:33:10Z",
+   "adds": [
+    {
+     "type": "ADD",
+     "espn_id": "4688380",
+     "name": "Cam Ward",
+     "position": "QB",
+     "nfl_team": "TEN",
+     "from_team_id": 0,
+     "to_team_id": 12
+    }
+   ],
+   "drops": [
+    {
+     "type": "DROP",
+     "espn_id": "4432710",
+     "name": "TreVeyon Henderson",
+     "position": "RB",
+     "nfl_team": "NE",
+     "from_team_id": 12,
+     "to_team_id": 0
+    }
+   ]
+  },
+  {
+   "id": "8a24406a-cb23-4ff7-9b00-2bad70fe7d90",
+   "type": "WAIVER",
+   "status": "EXECUTED",
+   "team_id": 10,
+   "team": "Bills Mafia",
+   "bid": 24,
+   "scoring_period": 14,
+   "processed_at": "2026-12-09T08:33:10Z",
+   "adds": [
+    {
+     "type": "ADD",
+     "espn_id": "4361529",
+     "name": "Isiah Pacheco",
+     "position": "RB",
+     "nfl_team": "DET",
+     "from_team_id": 0,
+     "to_team_id": 10
+    }
+   ],
+   "drops": [
+    {
+     "type": "DROP",
+     "espn_id": "3117256",
+     "name": "Dalton Schultz",
+     "position": "TE",
+     "nfl_team": "HOU",
+     "from_team_id": 10,
+     "to_team_id": 0
+    }
+   ]
+  },
+  {
+   "id": "947fec87-bbf6-4ad1-8d31-591582acb548",
+   "type": "WAIVER",
+   "status": "EXECUTED",
+   "team_id": 12,
+   "team": "Geno Smith",
+   "bid": 7,
+   "scoring_period": 14,
+   "processed_at": "2026-12-09T08:33:10Z",
+   "adds": [
+    {
+     "type": "ADD",
+     "espn_id": "4576297",
+     "name": "AJ Barner",
+     "position": "TE",
+     "nfl_team": "SEA",
+     "from_team_id": 0,
+     "to_team_id": 12
+    }
+   ],
+   "drops": [
+    {
+     "type": "DROP",
+     "espn_id": "4360739",
+     "name": "Simi Fehoko",
+     "position": "WR",
+     "nfl_team": "ARI",
+     "from_team_id": 12,
+     "to_team_id": 0
+    }
+   ]
+  },
+  {
+   "id": "a0c38a21-ccd6-47c3-b040-27a4c4d313c7",
+   "type": "WAIVER",
+   "status": "EXECUTED",
+   "team_id": 4,
+   "team": "You're a JaGoff",
+   "bid": 4,
+   "scoring_period": 14,
+   "processed_at": "2026-12-09T08:33:10Z",
+   "adds": [
+    {
+     "type": "ADD",
+     "espn_id": "4431353",
+     "name": "Xavier Restrepo",
+     "position": "WR",
+     "nfl_team": "TEN",
+     "from_team_id": 0,
+     "to_team_id": 4
+    }
+   ],
+   "drops": [
+    {
+     "type": "DROP",
+     "espn_id": "4596334",
+     "name": "Keaton Mitchell",
+     "position": "RB",
+     "nfl_team": "LAC",
+     "from_team_id": 4,
+     "to_team_id": 0
+    }
+   ]
+  },
+  {
+   "id": "f1bd0c17-168a-4a08-be0f-909b5f8d2fcb",
+   "type": "WAIVER",
+   "status": "FAILED_PLAYERALREADYDROPPED",
+   "team_id": 10,
+   "team": "Bills Mafia",
+   "bid": 1,
+   "scoring_period": 14,
+   "processed_at": "2026-12-09T08:33:10Z",
+   "adds": [
+    {
+     "type": "ADD",
+     "espn_id": "4241474",
+     "name": "Brian Robinson Jr.",
+     "position": "RB",
+     "nfl_team": "ATL",
+     "from_team_id": 0,
+     "to_team_id": 10
+    }
+   ],
+   "drops": [
+    {
+     "type": "DROP",
+     "espn_id": "3117256",
+     "name": "Dalton Schultz",
+     "position": "TE",
+     "nfl_team": "HOU",
+     "from_team_id": 10,
+     "to_team_id": 0
+    }
+   ]
+  },
+  {
+   "id": "1ce56d76-0126-439b-8ba9-0e34e68d8169",
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "team_id": 11,
+   "team": "$Cmoney$",
+   "bid": 0,
+   "scoring_period": 14,
+   "processed_at": "2026-12-09T10:53:23Z",
+   "adds": [
+    {
+     "type": "ADD",
+     "espn_id": "4432762",
+     "name": "Shedeur Sanders",
+     "position": "QB",
+     "nfl_team": "CLE",
+     "from_team_id": 0,
+     "to_team_id": 11
+    }
+   ],
+   "drops": [
+    {
+     "type": "DROP",
+     "espn_id": "4431431",
+     "name": "Corey Kiner",
+     "position": "RB",
+     "nfl_team": "NE",
+     "from_team_id": 11,
+     "to_team_id": 0
+    }
+   ]
+  },
+  {
+   "id": "f5e10a89-e88c-42a4-8ef6-64cfd9e70682",
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "team_id": 12,
+   "team": "Geno Smith",
+   "bid": 0,
+   "scoring_period": 14,
+   "processed_at": "2026-12-09T14:04:13Z",
+   "adds": [
+    {
+     "type": "ADD",
+     "espn_id": "-16023",
+     "name": "Steelers D/ST",
+     "position": "D/ST",
+     "nfl_team": "PIT",
+     "from_team_id": 0,
+     "to_team_id": 12
+    }
+   ],
+   "drops": [
+    {
+     "type": "DROP",
+     "espn_id": "-16024",
+     "name": "Chargers D/ST",
+     "position": "D/ST",
+     "nfl_team": "LAC",
+     "from_team_id": 12,
+     "to_team_id": 0
+    }
+   ]
+  },
+  {
+   "id": "c8f7ea03-5098-40f6-b51a-142643c07a4a",
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "team_id": 4,
+   "team": "You're a JaGoff",
+   "bid": 0,
+   "scoring_period": 14,
+   "processed_at": "2026-12-09T18:11:32Z",
+   "adds": [
+    {
+     "type": "ADD",
+     "espn_id": "4699354",
+     "name": "Harrison Wallace III",
+     "position": "WR",
+     "nfl_team": "ARI",
+     "from_team_id": 0,
+     "to_team_id": 4
+    }
+   ],
+   "drops": [
+    {
+     "type": "DROP",
+     "espn_id": "4367209",
+     "name": "Greg Dulcich",
+     "position": "TE",
+     "nfl_team": "MIA",
+     "from_team_id": 4,
+     "to_team_id": 0
+    }
+   ]
+  },
+  {
+   "id": "9a411ac2-e4a6-40f1-9c6c-2a7fddb61514",
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "team_id": 10,
+   "team": "Bills Mafia",
+   "bid": 0,
+   "scoring_period": 14,
+   "processed_at": "2026-12-09T21:21:46Z",
+   "adds": [
+    {
+     "type": "ADD",
+     "espn_id": "3052587",
+     "name": "Baker Mayfield",
+     "position": "QB",
+     "nfl_team": "TB",
+     "from_team_id": 0,
+     "to_team_id": 10
+    }
+   ],
+   "drops": [
+    {
+     "type": "DROP",
+     "espn_id": "3116406",
+     "name": "Tyreek Hill",
+     "position": "WR",
+     "nfl_team": "FA",
+     "from_team_id": 10,
      "to_team_id": 0
     }
    ]
