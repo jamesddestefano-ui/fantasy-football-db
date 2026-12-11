@@ -1,13 +1,13 @@
 {
  "league": "mongo",
- "observed_at": "2026-12-10T01:26:35Z",
+ "observed_at": "2026-12-11T04:19:51Z",
  "season": 2026,
  "authority": "ESPN transaction log (read-only). Completed (EXECUTED) rows are ownership evidence; ingest into data/imports is a separate reviewed step.",
  "raw_type_counts": {
   "DRAFT": 192,
-  "FREEAGENT": 158,
+  "FREEAGENT": 163,
   "FUTURE_ROSTER": 44,
-  "ROSTER": 680,
+  "ROSTER": 688,
   "TRADE_DECLINE": 1,
   "TRADE_PROPOSAL": 6,
   "WAIVER": 264
@@ -13135,6 +13135,156 @@
      "position": "WR",
      "nfl_team": "FA",
      "from_team_id": 10,
+     "to_team_id": 0
+    }
+   ]
+  },
+  {
+   "id": "a31aede7-080e-4c1c-ba9e-aa78d84cd0e2",
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "team_id": 13,
+   "team": "Joe's Finest Team",
+   "bid": 0,
+   "scoring_period": 14,
+   "processed_at": "2026-12-10T15:23:44Z",
+   "adds": [
+    {
+     "type": "ADD",
+     "espn_id": "3121023",
+     "name": "Dallas Goedert",
+     "position": "TE",
+     "nfl_team": "PHI",
+     "from_team_id": 0,
+     "to_team_id": 13
+    }
+   ],
+   "drops": [
+    {
+     "type": "DROP",
+     "espn_id": "4371733",
+     "name": "Kenny Gainwell",
+     "position": "RB",
+     "nfl_team": "TB",
+     "from_team_id": 13,
+     "to_team_id": 0
+    }
+   ]
+  },
+  {
+   "id": "8bca7dea-f8b7-4e10-b90f-e43012be7ddd",
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "team_id": 13,
+   "team": "Joe's Finest Team",
+   "bid": 0,
+   "scoring_period": 14,
+   "processed_at": "2026-12-10T15:24:04Z",
+   "adds": [
+    {
+     "type": "ADD",
+     "espn_id": "-16013",
+     "name": "Raiders D/ST",
+     "position": "D/ST",
+     "nfl_team": "LV",
+     "from_team_id": 0,
+     "to_team_id": 13
+    }
+   ],
+   "drops": [
+    {
+     "type": "DROP",
+     "espn_id": "-16006",
+     "name": "Cowboys D/ST",
+     "position": "D/ST",
+     "nfl_team": "DAL",
+     "from_team_id": 13,
+     "to_team_id": 0
+    }
+   ]
+  },
+  {
+   "id": "eeaf548e-aef5-455d-9a24-b2334ab42d3c",
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "team_id": 2,
+   "team": "Tom Brady of Ass",
+   "bid": 0,
+   "scoring_period": 14,
+   "processed_at": "2026-12-10T23:20:31Z",
+   "adds": [
+    {
+     "type": "ADD",
+     "espn_id": "4428718",
+     "name": "Tre Tucker",
+     "position": "WR",
+     "nfl_team": "LV",
+     "from_team_id": 0,
+     "to_team_id": 2
+    }
+   ],
+   "drops": []
+  },
+  {
+   "id": "5a331b5d-1d87-439e-85e6-cf2d9659d054",
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "team_id": 2,
+   "team": "Tom Brady of Ass",
+   "bid": 0,
+   "scoring_period": 14,
+   "processed_at": "2026-12-10T23:22:19Z",
+   "adds": [
+    {
+     "type": "ADD",
+     "espn_id": "-16029",
+     "name": "Panthers D/ST",
+     "position": "D/ST",
+     "nfl_team": "CAR",
+     "from_team_id": 0,
+     "to_team_id": 2
+    }
+   ],
+   "drops": [
+    {
+     "type": "DROP",
+     "espn_id": "-16009",
+     "name": "Packers D/ST",
+     "position": "D/ST",
+     "nfl_team": "GB",
+     "from_team_id": 2,
+     "to_team_id": 0
+    }
+   ]
+  },
+  {
+   "id": "0c8f60d2-43cd-45d2-8440-105fcb176c38",
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "team_id": 6,
+   "team": "T.N.T",
+   "bid": 0,
+   "scoring_period": 14,
+   "processed_at": "2026-12-11T01:16:16Z",
+   "adds": [
+    {
+     "type": "ADD",
+     "espn_id": "4682745",
+     "name": "Jaylen Wright",
+     "position": "RB",
+     "nfl_team": "MIA",
+     "from_team_id": 0,
+     "to_team_id": 6
+    }
+   ],
+   "drops": [
+    {
+     "type": "DROP",
+     "espn_id": "4635008",
+     "name": "Keon Coleman",
+     "position": "WR",
+     "nfl_team": "BUF",
+     "from_team_id": 6,
      "to_team_id": 0
     }
    ]

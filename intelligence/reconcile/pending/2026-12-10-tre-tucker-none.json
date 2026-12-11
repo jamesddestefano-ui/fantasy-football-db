@@ -1,0 +1,31 @@
+{
+  "status": "DRAFT_PENDING_INGEST",
+  "event_type": "FREE_AGENT_ADD",
+  "league": "mongo",
+  "fantasy_team": "Tom Brady of Ass",
+  "player": "Tre Tucker",
+  "nfl_team": "LV",
+  "position": "WR",
+  "espn_id": "4428718",
+  "faab_amount": 0,
+  "dropped_player": null,
+  "dropped_nfl_team": null,
+  "dropped_position": null,
+  "observed_at": "2026-12-10T23:20:31Z",
+  "dedupe_key": {
+    "league": "mongo",
+    "team": "Tom Brady of Ass",
+    "type": "FREE_AGENT_ADD",
+    "added": "Tre Tucker",
+    "dropped": null,
+    "calendar_day_ET": "2026-12-10",
+    "faab_amount": 0
+  },
+  "sources": [
+    {
+      "type": "ESPN_API_TRANSACTION",
+      "statement": "ESPN transaction log (read-only API), transaction eeaf548e-aef5-455d-9a24-b2334ab42d3c FREEAGENT EXECUTED processed Thu Dec 10, 6:20 PM ET: added Tre Tucker, LV WR."
+    }
+  ],
+  "notes": "Drafted automatically by scripts/espn_reconcile.py from the ESPN API transaction log. Not applied. Ingest = add to src/ffdb/seed.py + data/imports/, debit FAAB, rebuild, validate."
+}

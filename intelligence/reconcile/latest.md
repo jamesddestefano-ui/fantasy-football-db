@@ -1,6 +1,6 @@
 # Mongo reconciliation — NEEDS_INGEST
 
-ESPN 2026-12-10T01:26:35Z vs repository (newest import 2026-10-28T08:11:00Z). Transactions checked: 423.
+ESPN 2026-12-11T04:19:51Z vs repository (newest import 2026-10-28T08:11:00Z). Transactions checked: 428.
 
 ## Completed on ESPN, not in the repository
 
@@ -20,10 +20,12 @@ ESPN 2026-12-10T01:26:35Z vs repository (newest import 2026-10-28T08:11:00Z). Tr
 - 2026-11-18T08:35:14Z WAIVER +Austin Ekeler, -Roschon Johnson ($1)
 - 2026-11-22T16:56:12Z FREEAGENT +Jets D/ST
 - 2026-11-26T18:16:38Z FREEAGENT +Deshaun Watson, -Cam Ward
+- 2026-12-10T23:20:31Z FREEAGENT +Tre Tucker
+- 2026-12-10T23:22:19Z FREEAGENT +Panthers D/ST, -Packers D/ST
 
 ## Roster differences
 
-- On ESPN, not in repo: Austin Ekeler, Fernando Mendoza, Jets D/ST, Packers D/ST, Pat Freiermuth
+- On ESPN, not in repo: Austin Ekeler, Fernando Mendoza, Jets D/ST, Panthers D/ST, Pat Freiermuth, Tre Tucker
 - In repo, not on ESPN: Bam Knight, Commanders D/ST, J.J. McCarthy, Keaton Mitchell, Kendre Miller, Kyler Murray
 
 FAAB: ESPN $27 · repository $54.0

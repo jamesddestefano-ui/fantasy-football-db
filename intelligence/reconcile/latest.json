@@ -1,6 +1,6 @@
 {
  "league": "mongo",
- "espn_observed_at": "2026-12-10T01:26:35Z",
+ "espn_observed_at": "2026-12-11T04:19:51Z",
  "repo_observed_at": "2026-10-28T08:11:00Z",
  "status": "NEEDS_INGEST",
  "unlogged_moves": [
@@ -1013,6 +1013,126 @@
     ],
     "notes": "Drafted automatically by scripts/espn_reconcile.py from the ESPN API transaction log. Not applied. Ingest = add to src/ffdb/seed.py + data/imports/, debit FAAB, rebuild, validate."
    }
+  },
+  {
+   "transaction": {
+    "id": "eeaf548e-aef5-455d-9a24-b2334ab42d3c",
+    "type": "FREEAGENT",
+    "status": "EXECUTED",
+    "team_id": 2,
+    "team": "Tom Brady of Ass",
+    "bid": 0,
+    "scoring_period": 14,
+    "processed_at": "2026-12-10T23:20:31Z",
+    "adds": [
+     {
+      "type": "ADD",
+      "espn_id": "4428718",
+      "name": "Tre Tucker",
+      "position": "WR",
+      "nfl_team": "LV",
+      "from_team_id": 0,
+      "to_team_id": 2
+     }
+    ],
+    "drops": []
+   },
+   "draft": {
+    "status": "DRAFT_PENDING_INGEST",
+    "event_type": "FREE_AGENT_ADD",
+    "league": "mongo",
+    "fantasy_team": "Tom Brady of Ass",
+    "player": "Tre Tucker",
+    "nfl_team": "LV",
+    "position": "WR",
+    "espn_id": "4428718",
+    "faab_amount": 0,
+    "dropped_player": null,
+    "dropped_nfl_team": null,
+    "dropped_position": null,
+    "observed_at": "2026-12-10T23:20:31Z",
+    "dedupe_key": {
+     "league": "mongo",
+     "team": "Tom Brady of Ass",
+     "type": "FREE_AGENT_ADD",
+     "added": "Tre Tucker",
+     "dropped": null,
+     "calendar_day_ET": "2026-12-10",
+     "faab_amount": 0
+    },
+    "sources": [
+     {
+      "type": "ESPN_API_TRANSACTION",
+      "statement": "ESPN transaction log (read-only API), transaction eeaf548e-aef5-455d-9a24-b2334ab42d3c FREEAGENT EXECUTED processed Thu Dec 10, 6:20 PM ET: added Tre Tucker, LV WR."
+     }
+    ],
+    "notes": "Drafted automatically by scripts/espn_reconcile.py from the ESPN API transaction log. Not applied. Ingest = add to src/ffdb/seed.py + data/imports/, debit FAAB, rebuild, validate."
+   }
+  },
+  {
+   "transaction": {
+    "id": "5a331b5d-1d87-439e-85e6-cf2d9659d054",
+    "type": "FREEAGENT",
+    "status": "EXECUTED",
+    "team_id": 2,
+    "team": "Tom Brady of Ass",
+    "bid": 0,
+    "scoring_period": 14,
+    "processed_at": "2026-12-10T23:22:19Z",
+    "adds": [
+     {
+      "type": "ADD",
+      "espn_id": "-16029",
+      "name": "Panthers D/ST",
+      "position": "D/ST",
+      "nfl_team": "CAR",
+      "from_team_id": 0,
+      "to_team_id": 2
+     }
+    ],
+    "drops": [
+     {
+      "type": "DROP",
+      "espn_id": "-16009",
+      "name": "Packers D/ST",
+      "position": "D/ST",
+      "nfl_team": "GB",
+      "from_team_id": 2,
+      "to_team_id": 0
+     }
+    ]
+   },
+   "draft": {
+    "status": "DRAFT_PENDING_INGEST",
+    "event_type": "ADD_DROP",
+    "league": "mongo",
+    "fantasy_team": "Tom Brady of Ass",
+    "player": "Panthers D/ST",
+    "nfl_team": "CAR",
+    "position": "D/ST",
+    "espn_id": "-16029",
+    "faab_amount": 0,
+    "dropped_player": "Packers D/ST",
+    "dropped_nfl_team": "GB",
+    "dropped_position": "D/ST",
+    "observed_at": "2026-12-10T23:22:19Z",
+    "dedupe_key": {
+     "league": "mongo",
+     "team": "Tom Brady of Ass",
+     "type": "ADD_DROP",
+     "added": "Panthers D/ST",
+     "dropped": "Packers D/ST",
+     "calendar_day_ET": "2026-12-10",
+     "faab_amount": 0
+    },
+    "sources": [
+     {
+      "type": "ESPN_API_TRANSACTION",
+      "statement": "ESPN transaction log (read-only API), transaction 5a331b5d-1d87-439e-85e6-cf2d9659d054 FREEAGENT EXECUTED processed Thu Dec 10, 6:22 PM ET: added Panthers D/ST, CAR D/ST; dropped Packers D/ST, GB D/ST."
+     }
+    ],
+    "notes": "Drafted automatically by scripts/espn_reconcile.py from the ESPN API transaction log. Not applied. Ingest = add to src/ffdb/seed.py + data/imports/, debit FAAB, rebuild, validate."
+   }
   }
  ],
  "roster_diff": {
@@ -1020,8 +1140,9 @@
    "Austin Ekeler",
    "Fernando Mendoza",
    "Jets D/ST",
-   "Packers D/ST",
-   "Pat Freiermuth"
+   "Panthers D/ST",
+   "Pat Freiermuth",
+   "Tre Tucker"
   ],
   "in_repo_not_on_espn": [
    "Bam Knight",
@@ -1036,5 +1157,5 @@
   "espn": 27,
   "repository": 54.0
  },
- "transactions_checked": 423
+ "transactions_checked": 428
 }

@@ -1,0 +1,31 @@
+{
+  "status": "DRAFT_PENDING_INGEST",
+  "event_type": "ADD_DROP",
+  "league": "mongo",
+  "fantasy_team": "Tom Brady of Ass",
+  "player": "Panthers D/ST",
+  "nfl_team": "CAR",
+  "position": "D/ST",
+  "espn_id": "-16029",
+  "faab_amount": 0,
+  "dropped_player": "Packers D/ST",
+  "dropped_nfl_team": "GB",
+  "dropped_position": "D/ST",
+  "observed_at": "2026-12-10T23:22:19Z",
+  "dedupe_key": {
+    "league": "mongo",
+    "team": "Tom Brady of Ass",
+    "type": "ADD_DROP",
+    "added": "Panthers D/ST",
+    "dropped": "Packers D/ST",
+    "calendar_day_ET": "2026-12-10",
+    "faab_amount": 0
+  },
+  "sources": [
+    {
+      "type": "ESPN_API_TRANSACTION",
+      "statement": "ESPN transaction log (read-only API), transaction 5a331b5d-1d87-439e-85e6-cf2d9659d054 FREEAGENT EXECUTED processed Thu Dec 10, 6:22 PM ET: added Panthers D/ST, CAR D/ST; dropped Packers D/ST, GB D/ST."
+    }
+  ],
+  "notes": "Drafted automatically by scripts/espn_reconcile.py from the ESPN API transaction log. Not applied. Ingest = add to src/ffdb/seed.py + data/imports/, debit FAAB, rebuild, validate."
+}
