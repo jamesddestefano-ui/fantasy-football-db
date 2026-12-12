@@ -3,12 +3,12 @@
   "espn_league_id": "1470431049",
   "espn_team_id": 2,
   "team": "Tom Brady of Ass / JDD",
-  "pulse_id": "mongo-grok-pulse-2026-12-12T051500Z",
-  "generated_at": "2026-12-12T05:00:00Z",
-  "completed_at": "2026-12-12T05:15:00Z",
+  "pulse_id": "mongo-grok-pulse-2026-12-12T091800Z",
+  "generated_at": "2026-12-12T09:00:00Z",
+  "completed_at": "2026-12-12T09:18:00Z",
   "week": 14,
   "season": 2026,
-  "run_type": "overnight_12am_et",
+  "run_type": "overnight",
   "source_status": {
     "official_nfl_team": "OK",
     "beat_reporting": "OK",
@@ -26,7 +26,7 @@
     "props_touched": false
   },
   "roster_context": {
-    "source": "ESPN snapshot 2026-12-09T00:10:10Z noted in board; prior 2026-12-06T22:54:29Z still referenced. FAAB remaining $27. Record 4-8-0. Roster 16 players including Deshaun Watson on IR. Intelligence only. Overnight Saturday Dec 12 ~12AM ET. No ownership or FAAB change by this Pulse.",
+    "source": "ESPN snapshot 2026-12-09T00:10:10Z noted in board; prior 2026-12-06T22:54:29Z still referenced. FAAB remaining $27. Record 4-8-0. Roster 16 players including Deshaun Watson on IR. Intelligence only. Overnight Saturday Dec 12 ~4AM ET. No ownership or FAAB change by this Pulse.",
     "faab_remaining": 27,
     "roster_count": 16,
     "ir": ["Deshaun Watson"],
@@ -38,7 +38,7 @@
       "player": "CeeDee Lamb",
       "team": "DAL",
       "status": "ATTRIBUTED_REPORT",
-      "summary": "Ankle injury report holds from prior (Dec 8): nursing from Week 13 MNF. Coach Schottenheimer (via Archer/ESPN) not concerned; expected available after Week 14 bye for Week 15. No new material updates overnight into 12AM ET Dec 12.",
+      "summary": "Ankle injury report holds from prior (Dec 8): nursing from Week 13 MNF. Coach Schottenheimer (via Archer/ESPN) not concerned; expected available after Week 14 bye for Week 15. No new material updates overnight into 4AM ET Dec 12.",
       "mongo_impact": "OWNED WR. Minor ankle, bye rest. Low urgency. Intelligence only.",
       "urgency": "LOW",
       "availability": "OWNED",
@@ -48,7 +48,7 @@
       "player": "Sam Darnold",
       "team": "SEA",
       "status": "CONFIRMED_FACT",
-      "summary": "No new injury designation. Not on Week 14 injury report as of latest checks (TheSportsWire/official Seahawks report). Expected starter vs NYG. No overnight updates.",
+      "summary": "No new injury designation. Not on Week 14 injury report as of latest checks. Expected starter vs NYG. No overnight updates.",
       "mongo_impact": "OWNED QB. Positive. Startable. Intelligence only.",
       "urgency": "LOW",
       "availability": "OWNED"
@@ -76,7 +76,7 @@
       "player": "Dylan Sampson",
       "team": "CLE",
       "status": "ATTRIBUTED_REPORT",
-      "summary": "With Quinshon Judkins (concussion) ruled OUT for Week 14, coach Todd Monken (via Oyefusi/ESPN) said Friday that Sampson and Raheim Sanders will get the 'heavy dose' of action in the backfield vs ATL. Opportunity increase for owned RB.",
+      "summary": "With Quinshon Judkins (concussion) ruled OUT for Week 14, coach Todd Monken (via Oyefusi/ESPN) said Friday that Sampson and Raheim Sanders will get the 'heavy dose' of action in the backfield vs ATL. Opportunity increase for owned RB. Continuity from prior Pulse; no further updates overnight.",
       "mongo_impact": "OWNED RB. Increased workload potential this week. Medium urgency for lineup/flex consideration. Intelligence only.",
       "urgency": "MEDIUM",
       "availability": "OWNED",
@@ -86,7 +86,7 @@
       "player": "Austin Ekeler",
       "team": "WAS",
       "status": "CONFIRMED_FACT",
-      "summary": "Fully participated in Friday practice. Not on Week 14 injury report. Expected available.",
+      "summary": "Fully participated in Friday practice. Not on Week 14 injury report. Expected available. Continuity from prior Pulse.",
       "mongo_impact": "OWNED RB. Depth/flex available. Intelligence only.",
       "urgency": "LOW",
       "availability": "OWNED",
@@ -96,9 +96,9 @@
   "waiver_signals": [],
   "lineup_signals": [
     {
-      "type": "overnight_12am_week14",
+      "type": "overnight_4am_week14",
       "status": "ATTRIBUTED_REPORT",
-      "summary": "No material new injuries for core owned. CeeDee Lamb ankle holds with bye. Darnold, Bijan no designations. Watson IR holds. New: Dylan Sampson increased workload opportunity with Judkins OUT. Ekeler full practice. DAL on bye. Record 4-8-0. Lineup manager decision for Week 14. Intelligence only.",
+      "summary": "No material new injuries or status changes for owned players overnight since prior 05:15Z Pulse. CeeDee Lamb ankle holds with bye. Darnold, Bijan no designations. Watson IR holds. Dylan Sampson increased workload opportunity with Judkins OUT holds. Ekeler full practice holds. DAL on bye. Record 4-8-0. Lineup manager decision for Week 14. Intelligence only.",
       "urgency": "LOW overall; MEDIUM for Sampson opportunity"
     }
   ],
@@ -106,17 +106,14 @@
     {
       "topic": "Week 14 injury landscape and Sampson opportunity",
       "status": "ATTRIBUTED_REPORT",
-      "summary": "Broader: Gibbs ankle questionable (not owned). Judkins OUT creates backfield opportunity for Sampson/Sanders. Ekeler full practice. No impact on other owned core.",
+      "summary": "Broader: Gibbs ankle questionable (not owned). Judkins OUT creates backfield opportunity for Sampson/Sanders. Ekeler full practice. No impact on other owned core. Continuity.",
       "mongo_impact": "Positive for owned Sampson workload. Intelligence only."
     }
   ],
-  "material_changes": [
-    "Dylan Sampson: increased workload opportunity confirmed via coach Monken ('heavy dose' with Judkins OUT for Week 14 vs ATL) (ATTRIBUTED_REPORT)",
-    "Austin Ekeler: confirmed full Friday practice, not on Week 14 injury report (CONFIRMED_FACT)"
-  ],
-  "no_material_change": false,
-  "summary": "12:00 AM ET overnight Dec 12 refresh (Week 14). Material: Dylan Sampson (OWNED) gets heavy dose of backfield work with Judkins OUT (Monken via ESPN). Ekeler full practice/available. CeeDee Lamb ankle holds (expected post-bye). Darnold/Bijan no designations. Watson IR unchanged. Record 4-8-0 and FAAB $27 hold. No ownership/FAAB/lineup action. Intelligence only.",
-  "prior_pulse_id": "mongo-grok-pulse-2026-12-11T051500Z",
-  "prior_completed_at": "2026-12-11T05:15:00Z",
+  "material_changes": [],
+  "no_material_change": true,
+  "summary": "4:00 AM ET overnight Dec 12 refresh (Week 14). No material changes since prior Pulse (05:15Z). Dylan Sampson (OWNED) heavy dose of backfield work with Judkins OUT holds. Ekeler full practice/available holds. CeeDee Lamb ankle holds (expected post-bye). Darnold/Bijan no designations. Watson IR unchanged. Record 4-8-0 and FAAB $27 hold. No ownership/FAAB/lineup action. Intelligence only.",
+  "prior_pulse_id": "mongo-grok-pulse-2026-12-12T051500Z",
+  "prior_completed_at": "2026-12-12T05:15:00Z",
   "source_status_notes": "Official NFL/team OK (injury reports, coach comments). Beat reporting OK (ESPN/Oyefusi on Sampson). x_direct OK (no material conflicting posts on owned). Experts OK. Analytics LIMITED. ESPN ownership snapshots available; no ownership change by this Pulse."
 }
