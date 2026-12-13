@@ -1,4 +1,4 @@
-# Mongo 2026 auction review (points through 2026-12-12)
+# Mongo 2026 auction review (points through 2026-12-13)
 
 _For the 2027 redraft auction. Points are ESPN league scoring, season to date._
 

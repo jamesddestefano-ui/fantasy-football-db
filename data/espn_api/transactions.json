@@ -1,13 +1,13 @@
 {
  "league": "mongo",
- "observed_at": "2026-12-12T04:06:57Z",
+ "observed_at": "2026-12-13T02:47:17Z",
  "season": 2026,
  "authority": "ESPN transaction log (read-only). Completed (EXECUTED) rows are ownership evidence; ingest into data/imports is a separate reviewed step.",
  "raw_type_counts": {
   "DRAFT": 192,
-  "FREEAGENT": 163,
+  "FREEAGENT": 166,
   "FUTURE_ROSTER": 44,
-  "ROSTER": 690,
+  "ROSTER": 691,
   "TRADE_DECLINE": 1,
   "TRADE_PROPOSAL": 6,
   "WAIVER": 264
@@ -13285,6 +13285,92 @@
      "position": "WR",
      "nfl_team": "BUF",
      "from_team_id": 6,
+     "to_team_id": 0
+    }
+   ]
+  },
+  {
+   "id": "47f259c7-f30a-46f2-81b3-2c1775967c44",
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "team_id": 3,
+   "team": "Justmyluck3",
+   "bid": 0,
+   "scoring_period": 14,
+   "processed_at": "2026-12-12T08:06:26Z",
+   "adds": [
+    {
+     "type": "ADD",
+     "espn_id": "4685246",
+     "name": "Kaytron Allen",
+     "position": "RB",
+     "nfl_team": "MIA",
+     "from_team_id": 0,
+     "to_team_id": 3
+    }
+   ],
+   "drops": []
+  },
+  {
+   "id": "d09ddced-ca29-4d42-9cc7-cdc3a17fad25",
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "team_id": 4,
+   "team": "You're a JaGoff",
+   "bid": 0,
+   "scoring_period": 14,
+   "processed_at": "2026-12-12T13:59:40Z",
+   "adds": [
+    {
+     "type": "ADD",
+     "espn_id": "-16009",
+     "name": "Packers D/ST",
+     "position": "D/ST",
+     "nfl_team": "GB",
+     "from_team_id": 0,
+     "to_team_id": 4
+    }
+   ],
+   "drops": [
+    {
+     "type": "DROP",
+     "espn_id": "4431353",
+     "name": "Xavier Restrepo",
+     "position": "WR",
+     "nfl_team": "TEN",
+     "from_team_id": 4,
+     "to_team_id": 0
+    }
+   ]
+  },
+  {
+   "id": "fdbc7158-b4bf-4a2b-9519-fc7a26d6cb53",
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "team_id": 5,
+   "team": "Horton",
+   "bid": 0,
+   "scoring_period": 14,
+   "processed_at": "2026-12-12T15:03:07Z",
+   "adds": [
+    {
+     "type": "ADD",
+     "espn_id": "4601080",
+     "name": "Raheim Sanders",
+     "position": "RB",
+     "nfl_team": "CLE",
+     "from_team_id": 0,
+     "to_team_id": 5
+    }
+   ],
+   "drops": [
+    {
+     "type": "DROP",
+     "espn_id": "4429013",
+     "name": "Tank Bigsby",
+     "position": "RB",
+     "nfl_team": "PHI",
+     "from_team_id": 5,
      "to_team_id": 0
     }
    ]
