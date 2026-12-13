@@ -1,1 +1,117 @@
-PLACEHOLDER_LATEST
+{
+  "league": "mongo",
+  "espn_league_id": "1470431049",
+  "espn_team_id": 2,
+  "team": "Tom Brady of Ass / JDD",
+  "pulse_id": "mongo-grok-pulse-2026-12-13T091700Z",
+  "generated_at": "2026-12-13T09:00:00Z",
+  "completed_at": "2026-12-13T09:17:00Z",
+  "week": 14,
+  "season": 2026,
+  "run_type": "overnight",
+  "source_status": {
+    "official_nfl_team": "OK",
+    "beat_reporting": "OK",
+    "x_direct": "OK",
+    "experts": "OK",
+    "analytics": "LIMITED"
+  },
+  "scope": {
+    "repository": "jamesddestefano-ui/fantasy-football-db",
+    "branch": "main",
+    "internal_league_id": "mongo",
+    "intelligence_only": true,
+    "sparta_touched": false,
+    "dfs_touched": false,
+    "props_touched": false
+  },
+  "roster_context": {
+    "source": "Authenticated ESPN snapshot data/espn_api/latest.json observed_at 2026-12-13T05:16:42Z. FAAB remaining $27. Record 4-9-0. Roster 16 players (Tre Tucker and Panthers D/ST on roster; Deshaun Watson not on current 16-player roster array). Intelligence only. Overnight Sunday Dec 13 ~4AM ET. No ownership or FAAB change by this Pulse.",
+    "faab_remaining": 27,
+    "roster_count": 16,
+    "record": "4-9-0",
+    "current_roster_names": ["Bijan Robinson", "CeeDee Lamb", "Tetairoa McMillan", "Luther Burden III", "Josh Downs", "Dylan Sampson", "Kaelon Black", "Ryan Flournoy", "Chig Okonkwo", "Sam Darnold", "Fernando Mendoza", "Pat Freiermuth", "Austin Ekeler", "Jets D/ST", "Tre Tucker", "Panthers D/ST"]
+  },
+  "player_signals": [
+    {
+      "player": "Dylan Sampson",
+      "team": "CLE",
+      "status": "ATTRIBUTED_REPORT",
+      "summary": "Continuity from prior Pulse. Quinshon Judkins (concussion) OUT for Week 14. Coach Todd Monken (via Oyefusi/ESPN) said Sampson and Raheim Sanders will get the 'heavy dose' of action in the backfield vs ATL. Opportunity increase holds. No new overnight reports or inactives posted yet (as of ~4AM ET Dec 13; lists due ~90 min pre-kickoff).",
+      "mongo_impact": "OWNED RB. Increased workload potential this week. Medium urgency for lineup/flex consideration. Intelligence only.",
+      "urgency": "MEDIUM",
+      "availability": "OWNED",
+      "sources": ["https://www.cbssports.com/fantasy/football/news/browns-dylan-sampson-added-work-in-store-this-week/", "https://thesportswire.net/nfl/inactives/"]
+    },
+    {
+      "player": "CeeDee Lamb",
+      "team": "DAL",
+      "status": "ATTRIBUTED_REPORT",
+      "summary": "Ankle injury report holds from prior (Dec 8): nursing from Week 13 MNF. Coach Schottenheimer (via Archer/ESPN) not concerned; expected available after Week 14 bye for Week 15. DAL on bye this week. No new material updates overnight into 4AM ET Dec 13.",
+      "mongo_impact": "OWNED WR on bye. Minor ankle, bye rest. Low urgency. Intelligence only.",
+      "urgency": "LOW",
+      "availability": "OWNED",
+      "sources": ["https://www.cbssports.com/fantasy/football/news/cowboys-ceedee-lamb-nursing-ankle-injury-should-play-week-15/"]
+    },
+    {
+      "player": "Austin Ekeler",
+      "team": "WAS",
+      "status": "CONFIRMED_FACT",
+      "summary": "Fully participated in Friday practice. Not on Week 14 injury report. Expected available. Continuity from prior Pulse. No overnight changes.",
+      "mongo_impact": "OWNED RB. Depth/flex available. Intelligence only.",
+      "urgency": "LOW",
+      "availability": "OWNED",
+      "sources": ["https://www.usatoday.com/story/sports/fantasy/player-updates/2026/12/11/fantasy-commanders-rb-austin-ekeler-not-on-week-14-injury-report/93200041007/"]
+    },
+    {
+      "player": "Bijan Robinson",
+      "team": "ATL",
+      "status": "CONFIRMED_FACT",
+      "summary": "Not on Week 14 injury report. No designation. Expected active vs CLE. Continuity. No overnight updates.",
+      "mongo_impact": "OWNED RB. Startable. Intelligence only.",
+      "urgency": "LOW",
+      "availability": "OWNED"
+    },
+    {
+      "player": "Sam Darnold",
+      "team": "SEA",
+      "status": "CONFIRMED_FACT",
+      "summary": "No new injury designation. Not on Week 14 injury report. Expected starter vs NYG. Continuity from prior.",
+      "mongo_impact": "OWNED QB. Positive. Startable. Intelligence only.",
+      "urgency": "LOW",
+      "availability": "OWNED"
+    },
+    {
+      "player": "Fernando Mendoza",
+      "team": "IND",
+      "status": "CONFIRMED_FACT",
+      "summary": "Current ESPN starter at QB for Week 14. No injury designation noted. Continuity with board lineup.",
+      "mongo_impact": "OWNED QB in starting slot. Intelligence only.",
+      "urgency": "LOW",
+      "availability": "OWNED"
+    }
+  ],
+  "waiver_signals": [],
+  "lineup_signals": [
+    {
+      "type": "overnight_4am_week14",
+      "status": "ATTRIBUTED_REPORT",
+      "summary": "No material new injuries or status changes for owned players overnight since prior Pulse. Dylan Sampson increased workload opportunity with Judkins OUT holds. Ekeler full practice holds. Bijan/Darnold/Mendoza no designations. CeeDee Lamb ankle holds with bye. Sunday/London inactives not yet posted (~4AM ET). Record 4-9-0 from latest ESPN snapshot. Lineup manager decision for Week 14. Intelligence only.",
+      "urgency": "LOW overall; MEDIUM for Sampson opportunity"
+    }
+  ],
+  "expert_signals": [
+    {
+      "topic": "Week 14 injury landscape and Sampson opportunity",
+      "status": "ATTRIBUTED_REPORT",
+      "summary": "Broader: Judkins OUT creates backfield opportunity for Sampson/Sanders. Ekeler full practice. No impact on other owned core. Continuity. Inactives pending.",
+      "mongo_impact": "Positive for owned Sampson workload. Intelligence only."
+    }
+  ],
+  "material_changes": [],
+  "no_material_change": true,
+  "summary": "4:00 AM ET overnight Dec 13 refresh (Week 14). No material new player status changes since prior Pulse (09:18Z Dec 12). Dylan Sampson (OWNED) heavy dose of backfield work with Judkins OUT holds. Ekeler full practice/available holds. CeeDee Lamb ankle holds (expected post-bye). Bijan/Darnold/Mendoza no designations. Latest ESPN snapshot (05:16Z Dec 13): record 4-9-0, roster 16 including Tre Tucker and Panthers D/ST (Watson not on current roster array). FAAB $27 holds. No ownership/FAAB/lineup action. Intelligence only. Inactives not posted yet.",
+  "prior_pulse_id": "mongo-grok-pulse-2026-12-12T091800Z",
+  "prior_completed_at": "2026-12-12T09:18:00Z",
+  "source_status_notes": "Official NFL/team OK (injury reports, coach comments; inactives not yet posted). Beat reporting OK (ESPN/Oyefusi on Sampson). x_direct OK (no material conflicting posts on owned). Experts OK. Analytics LIMITED. ESPN ownership snapshot 2026-12-13T05:16:42Z authoritative for current roster/record/FAAB; no ownership change by this Pulse."
+}
