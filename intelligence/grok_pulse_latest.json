@@ -1,1 +1,122 @@
-PLACEHOLDER
+{
+  "league": "mongo",
+  "espn_league_id": "1470431049",
+  "espn_team_id": 2,
+  "team": "Tom Brady of Ass / JDD",
+  "pulse_id": "mongo-grok-pulse-2026-12-14T052000Z",
+  "generated_at": "2026-12-14T05:00:00Z",
+  "completed_at": "2026-12-14T05:20:00Z",
+  "week": 14,
+  "season": 2026,
+  "run_type": "overnight_12am_et",
+  "source_status": {
+    "official_nfl_team": "OK",
+    "beat_reporting": "OK",
+    "x_direct": "OK",
+    "experts": "OK",
+    "analytics": "LIMITED"
+  },
+  "scope": {
+    "repository": "jamesddestefano-ui/fantasy-football-db",
+    "branch": "main",
+    "internal_league_id": "mongo",
+    "intelligence_only": true,
+    "sparta_touched": false,
+    "dfs_touched": false,
+    "props_touched": false
+  },
+  "roster_context": {
+    "source": "Authenticated ESPN snapshot data/espn_api/latest.json observed_at 2026-12-14T02:25:51Z. FAAB remaining $27. Record 4-9-0. Roster 16 players (Tre Tucker and Panthers D/ST on roster; Deshaun Watson not on current 16-player roster array). Intelligence only. Overnight Monday Dec 14 ~12AM ET post-Sunday games. No ownership or FAAB change by this Pulse.",
+    "faab_remaining": 27,
+    "roster_count": 16,
+    "record": "4-9-0",
+    "current_roster_names": ["Bijan Robinson", "CeeDee Lamb", "Tetairoa McMillan", "Luther Burden III", "Josh Downs", "Dylan Sampson", "Kaelon Black", "Ryan Flournoy", "Chig Okonkwo", "Sam Darnold", "Fernando Mendoza", "Pat Freiermuth", "Austin Ekeler", "Jets D/ST", "Tre Tucker", "Panthers D/ST"]
+  },
+  "player_signals": [
+    {
+      "player": "Dylan Sampson",
+      "team": "CLE",
+      "status": "CONFIRMED_FACT",
+      "summary": "Played Week 14 vs ATL with Quinshon Judkins (concussion) OUT. 10 carries for 45 yards, 6 receptions for 56 yards in Browns 27-13 win. Season-high touches; continued pass-catching role. Raheim Sanders primary rusher (24 carries, 107 yards, 2 TDs). No new injury.",
+      "mongo_impact": "OWNED RB. Solid PPR outing with increased opportunity. Flex consideration going forward. Intelligence only.",
+      "urgency": "MEDIUM",
+      "availability": "OWNED",
+      "sources": ["https://www.clevelandbrowns.com/game-day/2026/reg-week14/browns-vs-falcons/box-score", "https://www.fantasypros.com/nfl/news/626294/dylan-sampson-sees-16-touches-week-14-win.php"]
+    },
+    {
+      "player": "Bijan Robinson",
+      "team": "ATL",
+      "status": "CONFIRMED_FACT",
+      "summary": "Played Week 14 @ CLE. 8 carries for 31 yards, 3 receptions for 23 yards and 1 TD in Falcons 13-27 loss. Game script limited rushing volume. No new injury designation.",
+      "mongo_impact": "OWNED RB. Played with modest rushing but receiving TD. Startable. Intelligence only.",
+      "urgency": "LOW",
+      "availability": "OWNED",
+      "sources": ["https://www.fantasypros.com/nfl/news/626288/bijan-robinson-struggles-on-ground-week-14.php"]
+    },
+    {
+      "player": "Austin Ekeler",
+      "team": "WAS",
+      "status": "CONFIRMED_FACT",
+      "summary": "Played Week 14 vs HOU. Active, not on injury report. 5 carries for 26 yards and 1 TD, 1 reception for 2 yards. Full practice prior holds. No new injury.",
+      "mongo_impact": "OWNED RB. Depth/flex with TD. Intelligence only.",
+      "urgency": "LOW",
+      "availability": "OWNED",
+      "sources": ["https://thesportswire.net/nfl/players/austin-ekeler/"]
+    },
+    {
+      "player": "Sam Darnold",
+      "team": "SEA",
+      "status": "CONFIRMED_FACT",
+      "summary": "Active and started Week 14 vs NYG. No injury designation. Continuity. No new overnight reports of issues.",
+      "mongo_impact": "OWNED QB. Positive. Startable. Intelligence only.",
+      "urgency": "LOW",
+      "availability": "OWNED"
+    },
+    {
+      "player": "CeeDee Lamb",
+      "team": "DAL",
+      "status": "ATTRIBUTED_REPORT",
+      "summary": "Ankle injury report holds from prior (Dec 8): nursing from Week 13 MNF. Coach Schottenheimer not concerned; expected available after Week 14 bye for Week 15. DAL on bye this week. No new material updates.",
+      "mongo_impact": "OWNED WR on bye. Minor ankle, bye rest. Low urgency. Intelligence only.",
+      "urgency": "LOW",
+      "availability": "OWNED",
+      "sources": ["https://www.cbssports.com/fantasy/football/news/cowboys-ceedee-lamb-nursing-ankle-injury-should-play-week-15/"]
+    },
+    {
+      "player": "Fernando Mendoza",
+      "team": "LV",
+      "status": "CONFIRMED_FACT",
+      "summary": "Current ESPN starter at QB for Week 14. No injury designation noted. Continuity.",
+      "mongo_impact": "OWNED QB in starting slot. Intelligence only.",
+      "urgency": "LOW",
+      "availability": "OWNED"
+    }
+  ],
+  "waiver_signals": [],
+  "lineup_signals": [
+    {
+      "type": "overnight_12am_post_sunday_week14",
+      "status": "CONFIRMED_FACT",
+      "summary": "Sunday games completed. Dylan Sampson (OWNED) 10-45 rush + 6-56 rec with Judkins OUT. Bijan Robinson 8-31 + 3-23-1TD. Ekeler 5-26-1TD. Darnold active. No new injuries for owned core. Record 4-9-0 holds. Lineup manager decision. Intelligence only.",
+      "urgency": "LOW overall; MEDIUM for Sampson usage"
+    }
+  ],
+  "expert_signals": [
+    {
+      "topic": "Week 14 results for owned RBs",
+      "status": "CONFIRMED_FACT",
+      "summary": "Sampson solid PPR day in increased role (Sanders primary rusher). Bijan limited by script but scored receiving TD. Ekeler scored. No major new injuries.",
+      "mongo_impact": "Positive confirmation for owned Sampson opportunity and Bijan/Ekeler availability. Intelligence only."
+    }
+  ],
+  "material_changes": [
+    "Dylan Sampson: Week 14 stats confirmed (10 carries 45 yards, 6 rec 56 yards) with Judkins OUT; solid PPR outing, Sanders primary rusher (CONFIRMED_FACT)",
+    "Bijan Robinson: played Week 14 (8 carries 31 yards, 3 rec 23 yards 1 TD); no new injury (CONFIRMED_FACT)",
+    "Austin Ekeler: played Week 14 (5 carries 26 yards 1 TD); active no injury (CONFIRMED_FACT)"
+  ],
+  "no_material_change": false,
+  "summary": "12:00 AM ET overnight Dec 14 refresh (Week 14 post-Sunday). Material: Dylan Sampson (OWNED) 16 touches (10-45, 6-56) with Judkins OUT in Browns win. Bijan Robinson played (modest rush + receiving TD). Ekeler played with TD. Darnold active. CeeDee ankle holds on bye. Latest ESPN snapshot (02:25Z Dec 14): record 4-9-0, roster 16 including Tre Tucker and Panthers D/ST (Watson not on current roster array). FAAB $27 holds. No ownership/FAAB/lineup action. Intelligence only.",
+  "prior_pulse_id": "mongo-grok-pulse-2026-12-13T091700Z",
+  "prior_completed_at": "2026-12-13T09:17:00Z",
+  "source_status_notes": "Official NFL/team OK (inactives complete, box scores/team sites). Beat reporting OK (FantasyPros, Browns.com). x_direct OK (mentions of Sampson). Experts OK. Analytics LIMITED. ESPN ownership snapshot 2026-12-14T02:25:51Z authoritative for current roster/record/FAAB; no ownership change by this Pulse."
+}
