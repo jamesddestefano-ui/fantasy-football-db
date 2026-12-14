@@ -1,7 +1,7 @@
 {
  "league": "mongo",
  "season": 2026,
- "observed_at": "2026-12-14T02:25:56Z",
+ "observed_at": "2026-12-14T06:42:33Z",
  "kind": "INTELLIGENCE_AUCTION_REVIEW_FOR_NEXT_DRAFT",
  "auction_budget": 200,
  "by_position": {
@@ -18,7 +18,7 @@
     },
     "$10-29": {
      "count": 4,
-     "median_points": 202.3
+     "median_points": 219.8
     },
     "$2-9": {
      "count": 13,
@@ -153,6 +153,26 @@
    "value_label": "paid like RB61, scored like RB21"
   },
   {
+   "pick": 139,
+   "espn_id": "4373678",
+   "name": "Khalil Shakir",
+   "position": "WR",
+   "nfl_team": "BUF",
+   "team_id": 12,
+   "team": "Geno Smith",
+   "abbrev": "GENO",
+   "price": 1,
+   "nominated_by": "SHOWSTOPPERS",
+   "keeper": false,
+   "season_points": 150.6,
+   "season_proj": 43.12,
+   "pts_per_dollar": 150.6,
+   "price_rank": 57,
+   "points_rank": 23,
+   "rank_gain": 34,
+   "value_label": "paid like WR57, scored like WR23"
+  },
+  {
    "pick": 164,
    "espn_id": "4702555",
    "name": "Jonah Coleman",
@@ -193,6 +213,26 @@
    "value_label": "paid like RB35, scored like RB2"
   },
   {
+   "pick": 110,
+   "espn_id": "4701936",
+   "name": "Matthew Golden",
+   "position": "WR",
+   "nfl_team": "GB",
+   "team_id": 13,
+   "team": "Joe's Finest Team",
+   "abbrev": "JFT",
+   "price": 5,
+   "nominated_by": "Joe's Finest Team",
+   "keeper": false,
+   "season_points": 241.8,
+   "season_proj": 72.48,
+   "pts_per_dollar": 48.36,
+   "price_rank": 38,
+   "points_rank": 6,
+   "rank_gain": 32,
+   "value_label": "paid like WR38, scored like WR6"
+  },
+  {
    "pick": 178,
    "espn_id": "4038441",
    "name": "Justice Hill",
@@ -211,26 +251,6 @@
    "points_rank": 28,
    "rank_gain": 32,
    "value_label": "paid like RB60, scored like RB28"
-  },
-  {
-   "pick": 110,
-   "espn_id": "4701936",
-   "name": "Matthew Golden",
-   "position": "WR",
-   "nfl_team": "GB",
-   "team_id": 13,
-   "team": "Joe's Finest Team",
-   "abbrev": "JFT",
-   "price": 5,
-   "nominated_by": "Joe's Finest Team",
-   "keeper": false,
-   "season_points": 219.4,
-   "season_proj": 72.48,
-   "pts_per_dollar": 43.88,
-   "price_rank": 38,
-   "points_rank": 7,
-   "rank_gain": 31,
-   "value_label": "paid like WR38, scored like WR7"
   },
   {
    "pick": 155,
@@ -268,29 +288,9 @@
    "season_proj": 29.95,
    "pts_per_dollar": 131.1,
    "price_rank": 60,
-   "points_rank": 29,
-   "rank_gain": 31,
-   "value_label": "paid like WR60, scored like WR29"
-  },
-  {
-   "pick": 139,
-   "espn_id": "4373678",
-   "name": "Khalil Shakir",
-   "position": "WR",
-   "nfl_team": "BUF",
-   "team_id": 12,
-   "team": "Geno Smith",
-   "abbrev": "GENO",
-   "price": 1,
-   "nominated_by": "SHOWSTOPPERS",
-   "keeper": false,
-   "season_points": 131.9,
-   "season_proj": 43.12,
-   "pts_per_dollar": 131.9,
-   "price_rank": 57,
-   "points_rank": 28,
-   "rank_gain": 29,
-   "value_label": "paid like WR57, scored like WR28"
+   "points_rank": 30,
+   "rank_gain": 30,
+   "value_label": "paid like WR60, scored like WR30"
   },
   {
    "pick": 91,
@@ -304,9 +304,9 @@
    "price": 9,
    "nominated_by": "SHOWSTOPPERS",
    "keeper": false,
-   "season_points": 235.7,
+   "season_points": 249.2,
    "season_proj": 62.47,
-   "pts_per_dollar": 26.19,
+   "pts_per_dollar": 27.69,
    "price_rank": 33,
    "points_rank": 5,
    "rank_gain": 28,
@@ -328,9 +328,9 @@
    "season_proj": 51.18,
    "pts_per_dollar": 74.1,
    "price_rank": 52,
-   "points_rank": 24,
-   "rank_gain": 28,
-   "value_label": "paid like WR52, scored like WR24"
+   "points_rank": 25,
+   "rank_gain": 27,
+   "value_label": "paid like WR52, scored like WR25"
   },
   {
    "pick": 147,
@@ -348,9 +348,9 @@
    "season_proj": 43.47,
    "pts_per_dollar": 123.8,
    "price_rank": 58,
-   "points_rank": 31,
-   "rank_gain": 27,
-   "value_label": "paid like WR58, scored like WR31"
+   "points_rank": 32,
+   "rank_gain": 26,
+   "value_label": "paid like WR58, scored like WR32"
   },
   {
    "pick": 94,
@@ -632,7 +632,7 @@
    "one_dollar_players": 0,
    "most_expensive": "Ashton Jeanty",
    "most_expensive_price": 44,
-   "season_points_drafted": 2472.1
+   "season_points_drafted": 2501.7
   },
   {
    "team_id": 8,
@@ -650,7 +650,7 @@
    "one_dollar_players": 2,
    "most_expensive": "James Cook III",
    "most_expensive_price": 47,
-   "season_points_drafted": 2360.5
+   "season_points_drafted": 2389.4
   },
   {
    "team_id": 3,
@@ -686,25 +686,7 @@
    "one_dollar_players": 2,
    "most_expensive": "Chase Brown",
    "most_expensive_price": 47,
-   "season_points_drafted": 2211.6
-  },
-  {
-   "team_id": 10,
-   "team": "Bills Mafia",
-   "abbrev": "BM",
-   "spent": 200,
-   "position_split": {
-    "QB": 22,
-    "RB": 57,
-    "WR": 117,
-    "TE": 2,
-    "D/ST": 2
-   },
-   "top3_share": 0.79,
-   "one_dollar_players": 8,
-   "most_expensive": "Amon-Ra St. Brown",
-   "most_expensive_price": 55,
-   "season_points_drafted": 2181.2
+   "season_points_drafted": 2231.6
   },
   {
    "team_id": 4,
@@ -722,7 +704,25 @@
    "one_dollar_players": 7,
    "most_expensive": "Jonathan Taylor",
    "most_expensive_price": 50,
-   "season_points_drafted": 2176.6
+   "season_points_drafted": 2204.8
+  },
+  {
+   "team_id": 10,
+   "team": "Bills Mafia",
+   "abbrev": "BM",
+   "spent": 200,
+   "position_split": {
+    "QB": 22,
+    "RB": 57,
+    "WR": 117,
+    "TE": 2,
+    "D/ST": 2
+   },
+   "top3_share": 0.79,
+   "one_dollar_players": 8,
+   "most_expensive": "Amon-Ra St. Brown",
+   "most_expensive_price": 55,
+   "season_points_drafted": 2187.4
   },
   {
    "team_id": 5,
@@ -758,7 +758,7 @@
    "one_dollar_players": 3,
    "most_expensive": "Jahmyr Gibbs",
    "most_expensive_price": 67,
-   "season_points_drafted": 1949.6
+   "season_points_drafted": 1968.3
   },
   {
    "team_id": 6,
@@ -776,7 +776,7 @@
    "one_dollar_players": 10,
    "most_expensive": "Puka Nacua",
    "most_expensive_price": 62,
-   "season_points_drafted": 1851.7
+   "season_points_drafted": 1886.6
   },
   {
    "team_id": 11,
@@ -812,7 +812,7 @@
    "one_dollar_players": 8,
    "most_expensive": "Bijan Robinson",
    "most_expensive_price": 61,
-   "season_points_drafted": 1703.6
+   "season_points_drafted": 1704.2
   },
   {
    "team_id": 7,
@@ -850,7 +850,7 @@
    "one_dollar_players": 8,
    "most_expensive": "Bijan Robinson",
    "most_expensive_price": 61,
-   "season_points_drafted": 1703.6
+   "season_points_drafted": 1704.2
   },
   "picks": [
    {
@@ -869,9 +869,9 @@
     "season_proj": 86.36,
     "pts_per_dollar": 4.29,
     "price_rank": 2,
-    "points_rank": 4,
-    "rank_gain": -2,
-    "value_label": "paid like RB2, scored like RB4"
+    "points_rank": 5,
+    "rank_gain": -3,
+    "value_label": "paid like RB2, scored like RB5"
    },
    {
     "pick": 23,
@@ -989,9 +989,9 @@
     "season_proj": 40.56,
     "pts_per_dollar": 61.45,
     "price_rank": 51,
-    "points_rank": 33,
-    "rank_gain": 18,
-    "value_label": "paid like WR51, scored like WR33"
+    "points_rank": 34,
+    "rank_gain": 17,
+    "value_label": "paid like WR51, scored like WR34"
    },
    {
     "pick": 148,
@@ -1005,9 +1005,9 @@
     "price": 2,
     "nominated_by": "You're a JaGoff",
     "keeper": false,
-    "season_points": 14.7,
+    "season_points": 15.3,
     "season_proj": 7.71,
-    "pts_per_dollar": 7.35,
+    "pts_per_dollar": 7.65,
     "price_rank": 47,
     "points_rank": 60,
     "rank_gain": -13,
@@ -1109,9 +1109,9 @@
     "season_proj": 35.23,
     "pts_per_dollar": 71.4,
     "price_rank": 55,
-    "points_rank": 43,
-    "rank_gain": 12,
-    "value_label": "paid like RB55, scored like RB43"
+    "points_rank": 44,
+    "rank_gain": 11,
+    "value_label": "paid like RB55, scored like RB44"
    },
    {
     "pick": 169,
