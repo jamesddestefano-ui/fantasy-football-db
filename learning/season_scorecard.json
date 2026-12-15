@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-15T10:44:18-05:00",
+  "generated_at": "2026-12-15T11:24:28-05:00",
   "schema_version": 1,
   "system": "PRIME_MONGO_FANTASY_WATCH",
   "season": 2026,
-  "total_decisions": 45,
+  "total_decisions": 47,
   "reviewed_decisions": 45,
-  "pending_decisions": 0,
+  "pending_decisions": 2,
   "wins": 18,
   "losses": 8,
   "neutral": 19,
@@ -30,14 +30,14 @@
       "reviewed_count": 0
     },
     "2": {
-      "count": 15,
+      "count": 16,
       "success_rate": 0.467,
       "average_outcome_grade": 2.533,
       "average_process_grade": 2.733,
       "reviewed_count": 15
     },
     "3": {
-      "count": 25,
+      "count": 26,
       "success_rate": 0.32,
       "average_outcome_grade": 2.12,
       "average_process_grade": 2.92,
@@ -74,7 +74,7 @@
       "reviewed_count": 6
     },
     "LINEUP": {
-      "count": 2,
+      "count": 3,
       "success_rate": 0.0,
       "average_outcome_grade": 1.0,
       "average_process_grade": 3.0,
@@ -95,7 +95,7 @@
       "reviewed_count": 5
     },
     "WAIVER_CLAIM": {
-      "count": 4,
+      "count": 5,
       "success_rate": 0.25,
       "average_outcome_grade": 2.0,
       "average_process_grade": 2.5,
@@ -160,6 +160,16 @@
       "average_process_grade": 3.0,
       "reviewed_count": 1,
       "false_positive_rate": 0.0,
+      "false_negative_rate": null,
+      "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
+    },
+    "Arizona: 27 pass TD allowed, 27th in QB fantasy points allowed": {
+      "count": 1,
+      "success_rate": null,
+      "average_outcome_grade": null,
+      "average_process_grade": null,
+      "reviewed_count": 0,
+      "false_positive_rate": null,
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
@@ -433,6 +443,16 @@
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
+    "Drop cost is nil: Jets D/ST starts and Panthers D/ST (6.47/5.54) is surplus": {
+      "count": 1,
+      "success_rate": null,
+      "average_outcome_grade": null,
+      "average_process_grade": null,
+      "reviewed_count": 0,
+      "false_positive_rate": null,
+      "false_negative_rate": null,
+      "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
+    },
     "Dulcich has lost the TE job to Okonkwo on results": {
       "count": 1,
       "success_rate": 1.0,
@@ -510,6 +530,16 @@
       "average_process_grade": 3.0,
       "reviewed_count": 1,
       "false_positive_rate": 0.0,
+      "false_negative_rate": null,
+      "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
+    },
+    "FLEX-eligible rank: Lamb > Bijan > McMillan > Burden > Downs > Sampson > Freiermuth > Tucker > Flournoy > Ekeler > Black (ESPN/FP averaged)": {
+      "count": 1,
+      "success_rate": null,
+      "average_outcome_grade": null,
+      "average_process_grade": null,
+      "reviewed_count": 0,
+      "false_positive_rate": null,
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
@@ -613,6 +643,16 @@
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
+    "Geno leads Darnold on both ESPN (+2.2) and FP (+1.5)": {
+      "count": 1,
+      "success_rate": null,
+      "average_outcome_grade": null,
+      "average_process_grade": null,
+      "reviewed_count": 0,
+      "false_positive_rate": null,
+      "false_negative_rate": null,
+      "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
+    },
     "Giants backup is NFL.com's top stream": {
       "count": 1,
       "success_rate": 0.0,
@@ -673,6 +713,16 @@
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
+    "Jets D/ST: 2nd in sack rate per Draft Sharks; ARI has started four QBs since Week 9": {
+      "count": 1,
+      "success_rate": null,
+      "average_outcome_grade": null,
+      "average_process_grade": null,
+      "reviewed_count": 0,
+      "false_positive_rate": null,
+      "false_negative_rate": null,
+      "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
+    },
     "Kamara cleared caps Miller's role": {
       "count": 1,
       "success_rate": 1.0,
@@ -710,6 +760,26 @@
       "average_process_grade": 3.0,
       "reviewed_count": 1,
       "false_positive_rate": 0.0,
+      "false_negative_rate": null,
+      "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
+    },
+    "Lamb back from bye adds 21.3 projected": {
+      "count": 1,
+      "success_rate": null,
+      "average_outcome_grade": null,
+      "average_process_grade": null,
+      "reviewed_count": 0,
+      "false_positive_rate": null,
+      "false_negative_rate": null,
+      "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
+    },
+    "Later kickoffs (Lamb, Downs) in FLEX keep replacement options open": {
+      "count": 1,
+      "success_rate": null,
+      "average_outcome_grade": null,
+      "average_process_grade": null,
+      "reviewed_count": 0,
+      "false_positive_rate": null,
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
@@ -1613,7 +1683,7 @@
   },
   "system_performance": {
     "CLAUDE_MONGO_BRAIN": {
-      "count": 39,
+      "count": 41,
       "success_rate": 0.385,
       "average_outcome_grade": 2.282,
       "average_process_grade": 2.846,
