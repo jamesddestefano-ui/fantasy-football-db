@@ -1,0 +1,156 @@
+{
+ "system": "CLAUDE_MONGO_BRAIN",
+ "season": 2026,
+ "week": 14,
+ "reviewed_at": "2026-12-15T10:44:18-05:00",
+ "best_decisions": [
+  "mongo-2026-w14-claim-tucker-001: Tucker 19.7 at FLEX vs planned fallback Freiermuth 9.2 (+10.5); James got him for $0 instead of the recommended $10"
+ ],
+ "worst_decisions": [
+  "mongo-2026-w14-lineup-001 QB: Mendoza 10.34 started, Darnold 39.36 on bench (-29.02) in a 17.20-point loss; ESPN had Darnold in the slot before the Brain's call",
+  "mongo-2026-w14-claim-raiders-dst-001: $6 recommended for Raiders D/ST, which allowed 41 points. Not placed"
+ ],
+ "good_process_bad_result": [
+  "mongo-2026-w14-lineup-001 QB: ESPN (+5.8) and FantasyPros (+2.0) both favored Mendoza"
+ ],
+ "bad_process_good_result": [],
+ "missed_opportunities": [
+  "Darnold 39.36 on bench (QB)",
+  "Kaelon Black 13.0 on bench vs Downs 3.7 (FLEX)",
+  "Freiermuth 9.2 on bench vs Okonkwo 4.2 (TE)"
+ ],
+ "signals_that_worked": [
+  "Bye-week FLEX need plus Tucker's upside: 19.7 on an 8.44 projection",
+  "Sampson's workload with Judkins out: 16.1"
+ ],
+ "signals_that_failed": [
+  "Mendoza ESPN 22.18 -> 10.34",
+  "Darnold ESPN 16.33 -> 39.36 (14-18, 234 yds, 5 TD)",
+  "Chargers-in-turmoil thesis: they scored 41 on the Raiders"
+ ],
+ "data_quality_issues": [
+  "Tuesday 2026-12-15 weekly board had not run by the report card, so no FantasyPros Week 14 results.json exists; rostered players graded on ESPN league scoring",
+  "Raiders and Packers D/ST exact Week 14 league points unknown (not on James's roster); graded from public box score/recap",
+  "Reconcile still NEEDS_INGEST: 18 ESPN moves since 2026-10-28 not in repository history; repo FAAB $54 vs ESPN $27"
+ ],
+ "timing_issues": [
+  "Scheduled ESPN daily arrived in time (2026-12-15T08:32Z, after MNF); no manual dispatch needed"
+ ],
+ "rule_changes_proposed": [
+  "Near-tie QB calls (FantasyPros ranks within ~3 spots): compare both opponents' pass defenses in writing before deciding. One occurrence - proposed only"
+ ],
+ "rule_changes_adopted": [],
+ "rules_rejected_due_to_insufficient_sample": [
+  "Top D/ST stream floor $5 (proposed W12): counterexample this week - Raiders cleared waivers unclaimed, went for $0 and allowed 41 points. Not adopted",
+  "Handcuff bid scaling (proposed W13): no case - still proposed",
+  "Concussion-return discount (W11) and QB stream $2-3 bids (W12): no case - still proposed"
+ ],
+ "mongo_metrics": {
+  "recommended_acquisition_vs_actual": [
+   "Tucker $10 claim: not placed; added as free agent for $0 on Dec 10",
+   "Raiders D/ST $6 (drop Jets): not placed; Joe's Finest Team added them for $0",
+   "Panthers D/ST $0 (drop Jets): added, but dropped Packers instead"
+  ],
+  "recommended_faab_vs_actual_and_winning": [
+   "Recommended $16; spent $0 ($27 -> $27); neither target drew a winning bid"
+  ],
+  "points_added_above_replacement": [
+   "Tucker 19.7 vs Freiermuth 9.2 = +10.5",
+   "Panthers 6.0 vs Jets 6.0 = 0"
+  ],
+  "starter_bench_differential": [
+   "Week 14: 106.64 started vs 149.96 optimal = 43.32 left on bench"
+  ],
+  "weeks_retained": [
+   "Tucker 1",
+   "Panthers D/ST 1",
+   "Jets D/ST 4+",
+   "Ekeler 4+",
+   "Mendoza 5+",
+   "Freiermuth 5+ (bench)"
+  ],
+  "drop_timing_and_regret": [
+   "Packers D/ST dropped Dec 10; allowed 40 to Buffalo - no apparent regret (exact points unknown)"
+  ],
+  "missed_waiver_opportunities": [],
+  "roster_value_improvement": [
+   "Tucker added at no cost"
+  ]
+ },
+ "result": {
+  "james_points": 106.64,
+  "opponent": "T.N.T (FFT)",
+  "opponent_points": 123.84,
+  "outcome": "LOSS",
+  "record_after": "4-10-0",
+  "margin": -17.2,
+  "source": "data/espn_api/latest.json last_week (observed 2026-12-15T08:32:49Z) + T.N.T points_for delta vs data/espn_api/2026-12-12T0406Z.json (1580.02 to 1703.86)"
+ },
+ "week_grade": "D",
+ "lineup_efficiency": {
+  "starter_points": 106.64,
+  "optimal_points": 149.96,
+  "points_left_on_bench": 43.32,
+  "efficiency_pct": 71.1,
+  "optimal_lineup": "QB Darnold 39.36; RB Sampson 16.1 / Bijan 14.4; WR Tucker 19.7 / McMillan 18.1; TE Freiermuth 9.2; FLEX Burden 14.1 / Black 13.0; D/ST Panthers or Jets 6.0",
+  "biggest_misses": [
+   "Darnold 39.36 vs Mendoza 10.34 (29.02)",
+   "Black 13.0 vs Downs 3.7 (9.3)",
+   "Freiermuth 9.2 vs Okonkwo 4.2 (5.0)"
+  ],
+  "note": "The QB swap alone gives 135.66 and beats 123.84. Without it, the other two fixes give 120.94 and still lose."
+ },
+ "waiver_faab_results": {
+  "faab_start": 27,
+  "faab_end": 27,
+  "paid_claims": 0,
+  "moves": [
+   "Dec 10: +Tre Tucker ($0, open spot)",
+   "Dec 10: +Panthers D/ST, -Packers D/ST ($0)"
+  ],
+  "failed_claims": "None in ESPN log"
+ },
+ "advice_followed": {
+  "followed": 1,
+  "overrode_partially": 2,
+  "ignored": 1,
+  "detail": "Lineup followed. Tucker added for $0 rather than claimed at $10. Panthers added but Packers dropped instead of Jets. Raiders claim skipped. James's deviations saved $16 and cost no known points; the costly call was the Brain's."
+ },
+ "nfl_pulse_performance": {
+  "pulses_considered": 0,
+  "pulses_used": 0,
+  "pulses_rejected": 0,
+  "actions_changed_by_pulse": 0,
+  "successful_changed_actions": 0,
+  "unsuccessful_changed_actions": 0,
+  "average_information_lead_time_minutes": null,
+  "highly_useful": 0,
+  "useful": 0,
+  "misleading": 0,
+  "late": 0,
+  "category_source_performance": {},
+  "note": "No Week 14 decision recorded Pulse as used."
+ },
+ "season_trend": {
+  "reviewed_decisions": 45,
+  "claude": {
+   "count": 39,
+   "avg_outcome": 2.282,
+   "avg_process": 2.846,
+   "success_rate": 0.385
+  },
+  "prime": {
+   "count": 6,
+   "avg_outcome": 2.5,
+   "avg_process": 3.0,
+   "success_rate": 0.5
+  },
+  "team": "4-10-0, 1672.06 PF (9th of 12 in PF)",
+  "note": "Claude's grades slipped (outcome 2.34 -> 2.28, process 2.86 -> 2.85, success 0.40 -> 0.385). Bench waste W7 15.2, W8 1.3, W9 12.6, W10 8.1, W11 14.16, W12 5.9, W13 9.6, W14 43.32 (worst of these weeks)."
+ },
+ "external_sources": [
+  "https://www.cbssports.com/nfl/gametracker/boxscore/NFL_20261213_LAC@LV/",
+  "https://statchasers.com/nfl/game-recap/bills-vs-packers-week-14-recap-2026/",
+  "https://www.cbssports.com/fantasy/football/news/seahawks-sam-darnold-tosses-five-tds-in-week-14/"
+ ]
+}
