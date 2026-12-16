@@ -3,14 +3,14 @@
   "espn_league_id": "1470431049",
   "espn_team_id": 2,
   "team": "Tom Brady of Ass / JDD",
-  "pulse_id": "mongo-grok-pulse-2026-12-16T052000Z",
-  "generated_at": "2026-12-16T05:13:00Z",
-  "completed_at": "2026-12-16T05:20:00Z",
+  "pulse_id": "mongo-grok-pulse-2026-12-16T092500Z",
+  "generated_at": "2026-12-16T09:15:00Z",
+  "completed_at": "2026-12-16T09:25:00Z",
   "week": 15,
   "season": 2026,
-  "run_type": "overnight_12am_et",
+  "run_type": "overnight_4am_et",
   "source_status": {
-    "official_nfl_team": "OK",
+    "official_nfl_team": "LIMITED",
     "beat_reporting": "OK",
     "x_direct": "LIMITED",
     "experts": "OK",
@@ -26,7 +26,7 @@
     "props_touched": false
   },
   "roster_context": {
-    "source": "Authenticated ESPN snapshot data/espn_api/latest.json observed_at 2026-12-16T05:00:07Z. FAAB remaining $27. Record 4-10-0. Roster 16 players (Tre Tucker and Panthers D/ST on roster). Intelligence only. Overnight Wednesday Dec 16 ~12:13 AM ET. Week 15 practices begin today. No ownership or FAAB change by this Pulse.",
+    "source": "Authenticated ESPN snapshot data/espn_api/latest.json observed_at 2026-12-16T06:39:11Z. FAAB remaining $27. Record 4-10-0. Roster 16 players (Tre Tucker and Panthers D/ST on roster). Intelligence only. Overnight Wednesday Dec 16 ~4:15 AM ET. Week 15 practices begin today. No ownership or FAAB change by this Pulse.",
     "faab_remaining": 27,
     "roster_count": 16,
     "record": "4-10-0",
@@ -37,7 +37,7 @@
       "player": "Dylan Sampson",
       "team": "CLE",
       "status": "CONFIRMED_FACT",
-      "summary": "Week 14: 10 carries 45 yards, 6 receptions 56 yards with Judkins (concussion) OUT. No new injury for Sampson. Judkins remains in concussion protocol. Week 15 @ NYG practice reports due starting today (Wed). Healthy, flex consideration in PPR.",
+      "summary": "Week 14: 10 carries 45 yards, 6 receptions 56 yards with Judkins (concussion) OUT. No new injury for Sampson. Judkins remains in concussion protocol as of Monday update; no newer clearance. Week 15 @ NYG practice reports due starting today (Wed). Healthy, flex consideration in PPR.",
       "mongo_impact": "OWNED RB. Role dependent on Judkins return. No material change. Intelligence only.",
       "urgency": "LOW",
       "availability": "OWNED"
@@ -46,7 +46,7 @@
       "player": "CeeDee Lamb",
       "team": "DAL",
       "status": "ATTRIBUTED_REPORT",
-      "summary": "Ankle injury from Week 13 holds: expected available after Week 14 bye for Week 15 @ LAR. No new material updates. Practice reports start today. Minor, low concern.",
+      "summary": "Ankle injury from Week 13 holds: expected available after Week 14 bye for Week 15 @ LAR. No new material updates or practice reports overnight. Practice reports start today. Minor, low concern.",
       "mongo_impact": "OWNED WR. Expected to play. Startable. Intelligence only.",
       "urgency": "LOW",
       "availability": "OWNED",
@@ -56,7 +56,7 @@
       "player": "Bijan Robinson",
       "team": "ATL",
       "status": "CONFIRMED_FACT",
-      "summary": "Played Week 14 @ CLE: 8 carries 31 yards, 3 receptions 23 yards 1 TD. No injury designation. Week 15 @ WAS report pending. Startable RB1.",
+      "summary": "Played Week 14 @ CLE: 8 carries 31 yards, 3 receptions 23 yards 1 TD. No injury designation. Week 15 @ WAS report pending (practices start today). Startable RB1.",
       "mongo_impact": "OWNED RB. No material change. Intelligence only.",
       "urgency": "LOW",
       "availability": "OWNED"
@@ -83,9 +83,9 @@
   "waiver_signals": [],
   "lineup_signals": [
     {
-      "type": "overnight_12am_pre_week15_practice",
+      "type": "overnight_4am_pre_week15_practice",
       "status": "CONFIRMED_FACT",
-      "summary": "No material overnight injury or status changes for owned players. ESPN snapshot 05:00Z Dec 16 shows record 4-10-0 (updated from 4-9-0), FAAB $27, same 16-player roster. Week 15 practice reports begin today. Lineup manager decision. Intelligence only.",
+      "summary": "No material overnight injury or status changes for owned players. ESPN snapshot 06:39Z Dec 16 shows record 4-10-0, FAAB $27, same 16-player roster. Week 15 practice reports begin today. Lineup manager decision. Intelligence only.",
       "urgency": "LOW"
     }
   ],
@@ -93,14 +93,14 @@
     {
       "topic": "Week 15 pre-practice owned status",
       "status": "ATTRIBUTED_REPORT",
-      "summary": "CeeDee Lamb ankle expected to play vs Rams. Sampson role tied to Judkins concussion protocol (still out). No other material expert updates on owned core. Practice reports start Wednesday.",
+      "summary": "CeeDee Lamb ankle expected to play vs Rams. Sampson role tied to Judkins concussion protocol (still out as of Monday). No other material expert updates on owned core. Practice reports start Wednesday.",
       "mongo_impact": "No change to evaluation. Intelligence only."
     }
   ],
-  "material_changes": ["ESPN record updated to 4-10-0 in snapshot 2026-12-16T05:00:07Z (prior 4-9-0)."],
-  "no_material_change": false,
-  "summary": "12:00 AM ET overnight Dec 16 refresh (entering Week 15). No material player injury/status changes. CeeDee ankle report holds (expected available). Sampson healthy, Judkins concussion ongoing. Latest ESPN snapshot (05:00Z Dec 16): record 4-10-0, roster 16 including Tre Tucker and Panthers D/ST, FAAB $27 holds. Week 15 practices begin today. No ownership/FAAB/lineup action. Intelligence only.",
-  "prior_pulse_id": "mongo-grok-pulse-2026-12-14T092100Z",
-  "prior_completed_at": "2026-12-14T09:21:00Z",
-  "source_status_notes": "Official NFL/team OK (Week 15 reports not yet filed; practices start today). Beat reporting OK (no new material). x_direct LIMITED (no relevant posts). Experts OK. Analytics LIMITED. ESPN ownership snapshot 2026-12-16T05:00:07Z authoritative for current roster/record/FAAB; no ownership change by this Pulse."
+  "material_changes": [],
+  "no_material_change": true,
+  "summary": "4:00 AM ET overnight Dec 16 refresh (entering Week 15). No material player injury/status changes since prior Pulse (05:20Z). CeeDee ankle report holds (expected available). Sampson healthy, Judkins concussion ongoing. Latest ESPN snapshot (06:39Z Dec 16): record 4-10-0, roster 16 including Tre Tucker and Panthers D/ST, FAAB $27 holds. Week 15 practices begin today. No ownership/FAAB/lineup action. Intelligence only.",
+  "prior_pulse_id": "mongo-grok-pulse-2026-12-16T052000Z",
+  "prior_completed_at": "2026-12-16T05:20:00Z",
+  "source_status_notes": "Official NFL/team LIMITED (Week 15 reports for most teams not yet filed; practices start today). Beat reporting OK (no new material). x_direct LIMITED (no relevant posts). Experts OK. Analytics LIMITED. ESPN ownership snapshot 2026-12-16T06:39:11Z authoritative for current roster/record/FAAB; no ownership change by this Pulse."
 }
