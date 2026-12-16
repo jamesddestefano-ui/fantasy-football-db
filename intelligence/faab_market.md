@@ -1,4 +1,4 @@
-# Mongo FAAB market (as of 2026-12-16T06:39:11Z)
+# Mongo FAAB market (as of 2026-12-16T20:14:27Z)
 
 _What Mongo managers actually pay. Use for bid sizing; never availability._
 
@@ -10,7 +10,7 @@ _What Mongo managers actually pay. Use for bid sizing; never availability._
 | Geno Smith (GENO) | $79 | $21 |
 | Horton (CCT) | $71 | $29 |
 | DeVonta Be Kidding Me (ME) | $71 | $29 |
-| $Cmoney$ (C$) | $61 | $39 |
+| $Cmoney$ (C$) | $52 | $48 |
 | Bills Mafia (BM) | $45 | $55 |
 | I Loveland Rice Krispies (AAGD) | $30 | $70 |
 | Tom Brady of Ass (JDD) | $27 | $73 |
@@ -26,7 +26,7 @@ _What Mongo managers actually pay. Use for bid sizing; never availability._
 | D/ST | 26 | 26 | $3 | $3 | $7 |
 | QB | 19 | 19 | $3 | $8 | $13 |
 | RB | 27 | 27 | $9 | $13.5 | $24 |
-| TE | 16 | 16 | $4.5 | $7 | $9 |
+| TE | 17 | 17 | $6 | $7 | $9 |
 | WR | 32 | 32 | $4.5 | $8 | $19 |
 
 Winners typically beat the runner-up bid by **$2.0** (median).

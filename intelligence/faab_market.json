@@ -1,6 +1,6 @@
 {
  "league": "mongo",
- "observed_at": "2026-12-16T06:39:11Z",
+ "observed_at": "2026-12-16T20:14:27Z",
  "kind": "INTELLIGENCE_FAAB_MARKET",
  "budgets": [
   {
@@ -30,8 +30,8 @@
   {
    "team": "$Cmoney$",
    "abbrev": "C$",
-   "remaining": 61,
-   "spent": 39
+   "remaining": 52,
+   "spent": 48
   },
   {
    "team": "Bills Mafia",
@@ -99,9 +99,9 @@
    "max": 24
   },
   "TE": {
-   "claims": 16,
-   "paid_claims": 16,
-   "median": 4.5,
+   "claims": 17,
+   "paid_claims": 17,
+   "median": 6.0,
    "p75": 7.0,
    "max": 9
   },
@@ -183,6 +183,11 @@
    "claims": 5,
    "spent": 52,
    "max": 24
+  },
+  "15": {
+   "claims": 1,
+   "spent": 9,
+   "max": 9
   }
  },
  "top_claims": [
@@ -2170,6 +2175,21 @@
    "losing_bids": [],
    "runner_up_bid": null,
    "overpay_vs_runner_up": null
+  },
+  {
+   "processed_at": "2026-12-16T08:27:31Z",
+   "week": 15,
+   "player": "Tommy Tremble",
+   "position": "TE",
+   "nfl_team": "CAR",
+   "team": "$Cmoney$",
+   "team_id": 11,
+   "winning_bid": 9,
+   "losing_bids": [
+    6
+   ],
+   "runner_up_bid": 6,
+   "overpay_vs_runner_up": 3
   }
  ]
 }

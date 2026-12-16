@@ -1,16 +1,16 @@
 {
  "league": "mongo",
- "observed_at": "2026-12-16T06:39:11Z",
+ "observed_at": "2026-12-16T20:14:27Z",
  "season": 2026,
  "authority": "ESPN transaction log (read-only). Completed (EXECUTED) rows are ownership evidence; ingest into data/imports is a separate reviewed step.",
  "raw_type_counts": {
   "DRAFT": 192,
-  "FREEAGENT": 167,
+  "FREEAGENT": 169,
   "FUTURE_ROSTER": 45,
   "ROSTER": 700,
   "TRADE_DECLINE": 1,
   "TRADE_PROPOSAL": 6,
-  "WAIVER": 264
+  "WAIVER": 266
  },
  "transactions": [
   {
@@ -13403,6 +13403,114 @@
      "position": "TE",
      "nfl_team": "PHI",
      "from_team_id": 13,
+     "to_team_id": 0
+    }
+   ]
+  },
+  {
+   "id": "cfc70437-d238-4d9e-b484-f47b9713a083",
+   "type": "WAIVER",
+   "status": "EXECUTED",
+   "team_id": 11,
+   "team": "$Cmoney$",
+   "bid": 9,
+   "scoring_period": 15,
+   "processed_at": "2026-12-16T08:27:31Z",
+   "adds": [
+    {
+     "type": "ADD",
+     "espn_id": "4372780",
+     "name": "Tommy Tremble",
+     "position": "TE",
+     "nfl_team": "CAR",
+     "from_team_id": 0,
+     "to_team_id": 11
+    }
+   ],
+   "drops": [
+    {
+     "type": "DROP",
+     "espn_id": "4572680",
+     "name": "Tucker Kraft",
+     "position": "TE",
+     "nfl_team": "GB",
+     "from_team_id": 11,
+     "to_team_id": 0
+    }
+   ]
+  },
+  {
+   "id": "f173695f-f77c-4809-8547-fc75e7c1d8a5",
+   "type": "WAIVER",
+   "status": "FAILED_INVALIDPLAYERSOURCE",
+   "team_id": 3,
+   "team": "Justmyluck3",
+   "bid": 6,
+   "scoring_period": 15,
+   "processed_at": "2026-12-16T08:27:31Z",
+   "adds": [
+    {
+     "type": "ADD",
+     "espn_id": "4372780",
+     "name": "Tommy Tremble",
+     "position": "TE",
+     "nfl_team": "CAR",
+     "from_team_id": 0,
+     "to_team_id": 3
+    }
+   ],
+   "drops": []
+  },
+  {
+   "id": "5604ae9d-14d1-478b-8bca-e5af5a4048da",
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "team_id": 3,
+   "team": "Justmyluck3",
+   "bid": 0,
+   "scoring_period": 15,
+   "processed_at": "2026-12-16T09:24:50Z",
+   "adds": [
+    {
+     "type": "ADD",
+     "espn_id": "4429025",
+     "name": "Quentin Johnston",
+     "position": "WR",
+     "nfl_team": "LAC",
+     "from_team_id": 0,
+     "to_team_id": 3
+    }
+   ],
+   "drops": []
+  },
+  {
+   "id": "9ad0ff7d-573e-46c6-99d6-911f6e0aafa1",
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "team_id": 11,
+   "team": "$Cmoney$",
+   "bid": 0,
+   "scoring_period": 15,
+   "processed_at": "2026-12-16T15:39:24Z",
+   "adds": [
+    {
+     "type": "ADD",
+     "espn_id": "4568024",
+     "name": "Josh Williams",
+     "position": "RB",
+     "nfl_team": "TB",
+     "from_team_id": 0,
+     "to_team_id": 11
+    }
+   ],
+   "drops": [
+    {
+     "type": "DROP",
+     "espn_id": "3116164",
+     "name": "Mike Gesicki",
+     "position": "TE",
+     "nfl_team": "CIN",
+     "from_team_id": 11,
      "to_team_id": 0
     }
    ]
