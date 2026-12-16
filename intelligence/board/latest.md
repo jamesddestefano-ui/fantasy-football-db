@@ -2,7 +2,7 @@
 
 _Intelligence for the Mongo Brain, not a recorded recommendation. Availability: ESPN_FREE_AGENT/ESPN_WAIVERS = in ESPN's pool at snapshot time; UNKNOWN = not verified._
 
-FAAB: **$27** · roster from ESPN_API (2026-12-15T16:15:18Z) · ESPN snapshot 2026-12-15T16:15:18Z · FantasyPros 2026-12-15T16:16:06+00:00
+FAAB: **$27** · roster from ESPN_API (2026-12-16T06:39:11Z) · ESPN snapshot 2026-12-16T06:39:11Z · FantasyPros 2026-12-16T06:39:44+00:00
 
 ## Lineup
 
@@ -25,8 +25,8 @@ Changes: start CeeDee Lamb, Jets D/ST, Sam Darnold; bench Fernando Mendoza, Pant
 
 | Pri | Player | Pos | Proj | FP waiver # | ROS | ESPN % | Replaces | Availability |
 |---|---|---|---|---|---|---|---|---|
-| MEDIUM | Michael Mayer (LV) | TE | 6.04 | 12 | 114 | 22% | Pat Freiermuth | ESPN_WAIVERS |
-| LOW | Quentin Johnston (LAC) | WR | 8.3 | 14 | 135 | 20% | Ryan Flournoy | ESPN_WAIVERS |
+| MEDIUM | Quentin Johnston (LAC) | WR | 8.3 | 12 | 135 | 20% | Ryan Flournoy | ESPN_WAIVERS |
+| LOW | Michael Mayer (LV) | TE | 6.04 | 13 | 114 | 22% | Pat Freiermuth | ESPN_WAIVERS |
 | LOW | Romeo Doubs (NE) | WR | 9.61 | — | 98 | 37% | Ryan Flournoy | ESPN_WAIVERS |
 | LOW | Geno Smith (NYJ) | QB | 21.55 | — | — | 14% | Fernando Mendoza | ESPN_WAIVERS |
 
