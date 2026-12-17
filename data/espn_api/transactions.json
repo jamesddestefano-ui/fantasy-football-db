@@ -1,13 +1,13 @@
 {
  "league": "mongo",
- "observed_at": "2026-12-16T20:14:27Z",
+ "observed_at": "2026-12-17T17:11:11Z",
  "season": 2026,
  "authority": "ESPN transaction log (read-only). Completed (EXECUTED) rows are ownership evidence; ingest into data/imports is a separate reviewed step.",
  "raw_type_counts": {
   "DRAFT": 192,
-  "FREEAGENT": 169,
+  "FREEAGENT": 170,
   "FUTURE_ROSTER": 45,
-  "ROSTER": 700,
+  "ROSTER": 703,
   "TRADE_DECLINE": 1,
   "TRADE_PROPOSAL": 6,
   "WAIVER": 266
@@ -13511,6 +13511,38 @@
      "position": "TE",
      "nfl_team": "CIN",
      "from_team_id": 11,
+     "to_team_id": 0
+    }
+   ]
+  },
+  {
+   "id": "48019aa6-5f17-4fff-a8a0-c10160b55256",
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "team_id": 4,
+   "team": "You're a JaGoff",
+   "bid": 0,
+   "scoring_period": 15,
+   "processed_at": "2026-12-17T16:52:16Z",
+   "adds": [
+    {
+     "type": "ADD",
+     "espn_id": "15864",
+     "name": "Geno Smith",
+     "position": "QB",
+     "nfl_team": "NYJ",
+     "from_team_id": 0,
+     "to_team_id": 4
+    }
+   ],
+   "drops": [
+    {
+     "type": "DROP",
+     "espn_id": "4883647",
+     "name": "Elic Ayomanor",
+     "position": "WR",
+     "nfl_team": "TEN",
+     "from_team_id": 4,
      "to_team_id": 0
     }
    ]
