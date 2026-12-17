@@ -1,1 +1,110 @@
-PLACEHOLDER_TO_BE_REPLACED
+{
+  "league": "mongo",
+  "espn_league_id": "1470431049",
+  "espn_team_id": 2,
+  "team": "Tom Brady of Ass / JDD",
+  "pulse_id": "mongo-grok-pulse-2026-12-17T071500Z",
+  "generated_at": "2026-12-17T07:05:00Z",
+  "completed_at": "2026-12-17T07:15:00Z",
+  "week": 15,
+  "season": 2026,
+  "run_type": "overnight_2am_et",
+  "source_status": {
+    "official_nfl_team": "OK",
+    "beat_reporting": "OK",
+    "x_direct": "LIMITED",
+    "experts": "OK",
+    "analytics": "LIMITED"
+  },
+  "scope": {
+    "repository": "jamesddestefano-ui/fantasy-football-db",
+    "branch": "main",
+    "internal_league_id": "mongo",
+    "intelligence_only": true,
+    "sparta_touched": false,
+    "dfs_touched": false,
+    "props_touched": false
+  },
+  "roster_context": {
+    "source": "Authenticated ESPN snapshot data/espn_api/latest.json observed_at 2026-12-16T20:14:27Z. FAAB remaining $27. Record 4-10-0. Roster 16 players (Tre Tucker and Panthers D/ST on roster). Intelligence only. Overnight Thursday Dec 17 ~2:05 AM ET. Week 15 practices underway (Wed reports out). No ownership or FAAB change by this Pulse.",
+    "faab_remaining": 27,
+    "roster_count": 16,
+    "record": "4-10-0",
+    "current_roster_names": ["Bijan Robinson", "CeeDee Lamb", "Tetairoa McMillan", "Luther Burden III", "Josh Downs", "Dylan Sampson", "Kaelon Black", "Ryan Flournoy", "Chig Okonkwo", "Sam Darnold", "Fernando Mendoza", "Pat Freiermuth", "Austin Ekeler", "Jets D/ST", "Tre Tucker", "Panthers D/ST"]
+  },
+  "player_signals": [
+    {
+      "player": "CeeDee Lamb",
+      "team": "DAL",
+      "status": "CONFIRMED_FACT",
+      "summary": "Not listed on Cowboys Wednesday Week 15 injury report. Ankle from Week 13 resolved after bye; no designation. Healthy and expected available for Week 15 @ LAR Sunday 4:25pm ET. Practice reports confirm clearance.",
+      "mongo_impact": "OWNED WR. Upgrade from prior ankle concern. Startable WR1. Intelligence only.",
+      "urgency": "LOW",
+      "availability": "OWNED",
+      "sources": ["https://www.cbssports.com/fantasy/football/news/cowboys-ceedee-lamb-not-listed-on-injury-report/", "https://www.si.com/nfl/cowboys/onsi/dallas-cowboys-drop-first-week-15-injury-report-great-news-after-bye-week"]
+    },
+    {
+      "player": "Dylan Sampson",
+      "team": "CLE",
+      "status": "CONFIRMED_FACT",
+      "summary": "Healthy. Quinshon Judkins (concussion) DNP Wednesday and remains in protocol. Sampson and Sanders split work; increased role likely if Judkins out or limited for Week 15 @ NYG Sunday 1pm ET. No injury for Sampson.",
+      "mongo_impact": "OWNED RB. Positive for role/usage. Flex/RB2 consideration in PPR. Intelligence only.",
+      "urgency": "MEDIUM",
+      "availability": "OWNED",
+      "sources": ["https://www.rotowire.com/football/headlines/quinshon-judkins-injury-no-practice-wednesday-653555", "https://www.nbcsports.com/nfl/quinshon-judkins/153441/news"]
+    },
+    {
+      "player": "Bijan Robinson",
+      "team": "ATL",
+      "status": "CONFIRMED_FACT",
+      "summary": "No injury designation. Played Week 14. Brian Robinson Jr. designated to return from IR (limited practice Wednesday). Potential future workload share but Bijan remains lead. Week 15 @ WAS Sunday 1pm ET. Startable RB1.",
+      "mongo_impact": "OWNED RB. No material change this week. Intelligence only.",
+      "urgency": "LOW",
+      "availability": "OWNED"
+    },
+    {
+      "player": "Austin Ekeler",
+      "team": "WAS",
+      "status": "CONFIRMED_FACT",
+      "summary": "No new injury reports. Healthy depth/flex for Week 15 vs ATL. Practices underway.",
+      "mongo_impact": "OWNED RB. Depth/flex. Intelligence only.",
+      "urgency": "LOW",
+      "availability": "OWNED"
+    },
+    {
+      "player": "Sam Darnold",
+      "team": "SEA",
+      "status": "CONFIRMED_FACT",
+      "summary": "Healthy. No injury designation. Prior rib issue reportedly healed. Week 15 @ PHI Saturday 5pm ET. Startable QB.",
+      "mongo_impact": "OWNED QB. Startable. Intelligence only.",
+      "urgency": "LOW",
+      "availability": "OWNED"
+    }
+  ],
+  "waiver_signals": [],
+  "lineup_signals": [
+    {
+      "type": "overnight_2am_week15_practice_reports",
+      "status": "CONFIRMED_FACT",
+      "summary": "Wednesday practice reports out. CeeDee Lamb clear (not on report). Judkins DNP (Sampson boost). No material injuries for other owned core (Bijan, Ekeler, Darnold). ESPN snapshot 20:14Z Dec 16: record 4-10-0, FAAB $27, same 16-player roster. Lineup manager decision. Intelligence only.",
+      "urgency": "LOW"
+    }
+  ],
+  "expert_signals": [
+    {
+      "topic": "Week 15 Wednesday practice owned status",
+      "status": "ATTRIBUTED_REPORT",
+      "summary": "CeeDee Lamb not listed on injury report (ankle resolved). Judkins DNP concussion protocol (Sampson role up). Brian Robinson Jr. practice window open (limited impact this week on Bijan). No other material expert updates on owned players.",
+      "mongo_impact": "Positive for Lamb and Sampson. Intelligence only."
+    }
+  ],
+  "material_changes": [
+    "CeeDee Lamb not listed on Wednesday Week 15 injury report (upgrade from prior ankle concern); expected available for Week 15 @ LAR.",
+    "Quinshon Judkins DNP Wednesday and remains in concussion protocol (positive for Dylan Sampson role/usage)."
+  ],
+  "no_material_change": false,
+  "summary": "2:00 AM ET overnight Dec 17 refresh (Week 15 practices). Material: CeeDee Lamb clear of injury report (ankle resolved). Judkins DNP (Sampson role boost). ESPN snapshot (20:14Z Dec 16): record 4-10-0, roster 16 including Tre Tucker and Panthers D/ST, FAAB $27 holds. No ownership/FAAB/lineup action. Intelligence only.",
+  "prior_pulse_id": "mongo-grok-pulse-2026-12-16T092500Z",
+  "prior_completed_at": "2026-12-16T09:25:00Z",
+  "source_status_notes": "Official NFL/team OK (Wednesday reports filed for most, including DAL/CLE). Beat reporting OK. x_direct LIMITED (injury roundups confirm). Experts OK. Analytics LIMITED. ESPN ownership snapshot 2026-12-16T20:14:27Z authoritative for current roster/record/FAAB; no ownership change by this Pulse."
+}
