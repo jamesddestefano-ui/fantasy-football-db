@@ -1,13 +1,13 @@
 {
  "league": "mongo",
- "observed_at": "2026-12-17T17:11:11Z",
+ "observed_at": "2026-12-18T11:12:43Z",
  "season": 2026,
  "authority": "ESPN transaction log (read-only). Completed (EXECUTED) rows are ownership evidence; ingest into data/imports is a separate reviewed step.",
  "raw_type_counts": {
   "DRAFT": 192,
   "FREEAGENT": 170,
   "FUTURE_ROSTER": 45,
-  "ROSTER": 703,
+  "ROSTER": 707,
   "TRADE_DECLINE": 1,
   "TRADE_PROPOSAL": 6,
   "WAIVER": 266
@@ -5078,7 +5078,7 @@
      "espn_id": "4722893",
      "name": "Jaleel McLaughlin",
      "position": "RB",
-     "nfl_team": "LAC",
+     "nfl_team": "FA",
      "from_team_id": 0,
      "to_team_id": 7
     }
@@ -5836,7 +5836,7 @@
      "espn_id": "4722893",
      "name": "Jaleel McLaughlin",
      "position": "RB",
-     "nfl_team": "LAC",
+     "nfl_team": "FA",
      "from_team_id": 0,
      "to_team_id": 2
     }
@@ -7407,7 +7407,7 @@
      "espn_id": "4722893",
      "name": "Jaleel McLaughlin",
      "position": "RB",
-     "nfl_team": "LAC",
+     "nfl_team": "FA",
      "from_team_id": 2,
      "to_team_id": 0
     }
