@@ -1,1 +1,121 @@
-PLACEHOLDER_LATEST
+{
+  "league": "mongo",
+  "espn_league_id": "1470431049",
+  "espn_team_id": 2,
+  "team": "Tom Brady of Ass / JDD",
+  "pulse_id": "mongo-grok-pulse-2026-12-20T052000Z",
+  "generated_at": "2026-12-20T05:15:00Z",
+  "completed_at": "2026-12-20T05:20:00Z",
+  "week": 15,
+  "season": 2026,
+  "run_type": "overnight_12am_et",
+  "source_status": {
+    "official_nfl_team": "OK",
+    "beat_reporting": "OK",
+    "x_direct": "LIMITED",
+    "experts": "OK",
+    "analytics": "LIMITED"
+  },
+  "scope": {
+    "repository": "jamesddestefano-ui/fantasy-football-db",
+    "branch": "main",
+    "internal_league_id": "mongo",
+    "intelligence_only": true,
+    "sparta_touched": false,
+    "dfs_touched": false,
+    "props_touched": false
+  },
+  "roster_context": {
+    "source": "Authenticated ESPN snapshot data/espn_api/latest.json observed_at 2026-12-19T17:41:55Z. FAAB remaining $27. Record 4-10-0. Roster 16 players (Tre Tucker and Panthers D/ST on roster). Intelligence only. Overnight Sunday Dec 20 ~12:15 AM ET. Week 15 Saturday games completed (SEA 25-17 PHI); Sunday games pending. No ownership or FAAB change by this Pulse.",
+    "faab_remaining": 27,
+    "roster_count": 16,
+    "record": "4-10-0",
+    "current_roster_names": ["Bijan Robinson", "CeeDee Lamb", "Tetairoa McMillan", "Luther Burden III", "Josh Downs", "Dylan Sampson", "Kaelon Black", "Ryan Flournoy", "Chig Okonkwo", "Sam Darnold", "Fernando Mendoza", "Pat Freiermuth", "Austin Ekeler", "Jets D/ST", "Tre Tucker", "Panthers D/ST"]
+  },
+  "player_signals": [
+    {
+      "player": "Dylan Sampson",
+      "team": "CLE",
+      "status": "CONFIRMED_FACT",
+      "summary": "Quinshon Judkins (concussion) officially ruled OUT for Week 15 @ NYG Sunday 1pm ET. Sampson and Raheim Sanders will share the backfield. Week 14 without Judkins: Sampson 10 carries + 6 receptions; Sanders 24 carries. Elevated role confirmed. Healthy.",
+      "mongo_impact": "OWNED RB. Material positive for usage/role. Strong flex/RB2 consideration in PPR. Intelligence only.",
+      "urgency": "HIGH",
+      "availability": "OWNED",
+      "sources": ["https://www.espn.co.uk/nfl/story/_/id/50819938/browns-rb-quinshon-judkins-again-ruled-concussion", "https://www.footballguys.com/article/2026-saturday-night-injury-watch-week-15-skill-players"]
+    },
+    {
+      "player": "CeeDee Lamb",
+      "team": "DAL",
+      "status": "CONFIRMED_FACT",
+      "summary": "No injury designation on final Week 15 reports. Ankle from Week 13 resolved after bye. Healthy and active for Week 15 @ LAR Sunday 4:25pm ET. No practice limitations noted.",
+      "mongo_impact": "OWNED WR. Startable WR1. Intelligence only.",
+      "urgency": "LOW",
+      "availability": "OWNED",
+      "sources": ["https://statchasers.com/nfl/players/ceedee-lamb/injury/", "https://www.si.com/nfl/cowboys/onsi/dallas-cowboys-drop-first-week-15-injury-report-great-news-after-bye-week"]
+    },
+    {
+      "player": "Sam Darnold",
+      "team": "SEA",
+      "status": "CONFIRMED_FACT",
+      "summary": "Played Week 15 @ PHI Saturday: 21/28, 221 yards, 2 TD, 0 INT in SEA 25-17 win. Healthy, no injury designation. Efficient performance.",
+      "mongo_impact": "OWNED QB. Positive result. Intelligence only.",
+      "urgency": "LOW",
+      "availability": "OWNED",
+      "sources": ["https://www.nfl.com/news/saturday-week-15-doubleheader-what-we-learned-from-seahawks-eagles-bears-bills"]
+    },
+    {
+      "player": "Bijan Robinson",
+      "team": "ATL",
+      "status": "CONFIRMED_FACT",
+      "summary": "No injury designation. Brian Robinson Jr. activated from IR and listed Questionable (hamstring, limited practice). Bijan remains clear lead back for Week 15 @ WAS Sunday 1pm ET.",
+      "mongo_impact": "OWNED RB. No material change. Startable RB1. Intelligence only.",
+      "urgency": "LOW",
+      "availability": "OWNED"
+    },
+    {
+      "player": "Austin Ekeler",
+      "team": "WAS",
+      "status": "CONFIRMED_FACT",
+      "summary": "No injury designation. Healthy depth/flex for Week 15 vs ATL.",
+      "mongo_impact": "OWNED RB. Depth/flex. Intelligence only.",
+      "urgency": "LOW",
+      "availability": "OWNED"
+    }
+  ],
+  "waiver_signals": [],
+  "lineup_signals": [
+    {
+      "type": "overnight_week15_judkins_out_sunday_prep",
+      "status": "CONFIRMED_FACT",
+      "summary": "Judkins ruled OUT elevates owned Dylan Sampson (split with Sanders) for CLE @ NYG. Lamb healthy no designation. Darnold completed solid Saturday performance. ESPN snapshot 17:41Z Dec 19: record 4-10-0, FAAB $27, same 16-player roster. Lineup manager decision for Sunday. Intelligence only.",
+      "urgency": "MEDIUM"
+    }
+  ],
+  "expert_signals": [
+    {
+      "topic": "Week 15 final injury designations owned players",
+      "status": "ATTRIBUTED_REPORT",
+      "summary": "Judkins OUT confirmed (Sampson/Sanders split). Lamb clear of report. Brian Robinson Jr. Q after IR activation (limited Bijan impact). Darnold solid in Saturday win. No other material designations on core owned.",
+      "mongo_impact": "Strong positive for Sampson. Intelligence only."
+    }
+  ],
+  "material_changes": [
+    {
+      "type": "injury_status",
+      "player": "Quinshon Judkins",
+      "detail": "Ruled OUT for Week 15 (concussion). Confirmed after prior DNP/protocol reports.",
+      "impact": "Elevates owned Dylan Sampson role/usage."
+    },
+    {
+      "type": "game_result",
+      "player": "Sam Darnold",
+      "detail": "Completed Week 15 game: 21/28 221 yds 2 TD 0 INT in SEA win.",
+      "impact": "Positive performance update."
+    }
+  ],
+  "no_material_change": false,
+  "summary": "12:00 AM ET overnight Dec 20 refresh (Week 15 Sunday prep). Material change: Quinshon Judkins officially ruled OUT, confirming elevated role for owned Dylan Sampson (split with Raheim Sanders). CeeDee Lamb remains healthy no designation. Sam Darnold posted solid Saturday line in SEA win. ESPN snapshot (17:41Z Dec 19): record 4-10-0, roster 16 including Tre Tucker and Panthers D/ST, FAAB $27 holds. No ownership/FAAB/lineup action. Intelligence only.",
+  "prior_pulse_id": "mongo-grok-pulse-2026-12-17T111500Z",
+  "prior_completed_at": "2026-12-17T11:15:00Z",
+  "source_status_notes": "Official NFL/team OK (final Week 15 injury reports available). Beat reporting OK. x_direct LIMITED. Experts OK. Analytics LIMITED. ESPN ownership snapshot 2026-12-19T17:41:55Z authoritative for current roster/record/FAAB; no ownership change by this Pulse."
+}
