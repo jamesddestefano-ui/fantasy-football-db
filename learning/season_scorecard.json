@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-15T11:24:28-05:00",
+  "generated_at": "2026-12-22T10:44:00-05:00",
   "schema_version": 1,
   "system": "PRIME_MONGO_FANTASY_WATCH",
   "season": 2026,
   "total_decisions": 47,
-  "reviewed_decisions": 45,
-  "pending_decisions": 2,
+  "reviewed_decisions": 47,
+  "pending_decisions": 0,
   "wins": 18,
-  "losses": 8,
-  "neutral": 19,
+  "losses": 9,
+  "neutral": 20,
   "outcome_grade_distribution": {
     "A": 5,
     "B": 13,
-    "C": 19,
-    "D": 7,
+    "C": 20,
+    "D": 8,
     "F": 1
   },
   "process_grade_distribution": {
     "A": 3,
-    "B": 33,
-    "C": 9
+    "B": 34,
+    "C": 10
   },
   "confidence_calibration": {
     "1": {
@@ -31,17 +31,17 @@
     },
     "2": {
       "count": 16,
-      "success_rate": 0.467,
-      "average_outcome_grade": 2.533,
-      "average_process_grade": 2.733,
-      "reviewed_count": 15
+      "success_rate": 0.438,
+      "average_outcome_grade": 2.5,
+      "average_process_grade": 2.75,
+      "reviewed_count": 16
     },
     "3": {
       "count": 26,
-      "success_rate": 0.32,
-      "average_outcome_grade": 2.12,
-      "average_process_grade": 2.92,
-      "reviewed_count": 25
+      "success_rate": 0.308,
+      "average_outcome_grade": 2.077,
+      "average_process_grade": 2.885,
+      "reviewed_count": 26
     },
     "4": {
       "count": 5,
@@ -77,8 +77,8 @@
       "count": 3,
       "success_rate": 0.0,
       "average_outcome_grade": 1.0,
-      "average_process_grade": 3.0,
-      "reviewed_count": 2
+      "average_process_grade": 2.667,
+      "reviewed_count": 3
     },
     "START_SIT": {
       "count": 12,
@@ -96,10 +96,10 @@
     },
     "WAIVER_CLAIM": {
       "count": 5,
-      "success_rate": 0.25,
+      "success_rate": 0.2,
       "average_outcome_grade": 2.0,
-      "average_process_grade": 2.5,
-      "reviewed_count": 4
+      "average_process_grade": 2.6,
+      "reviewed_count": 5
     }
   },
   "signal_performance": {
@@ -165,11 +165,11 @@
     },
     "Arizona: 27 pass TD allowed, 27th in QB fantasy points allowed": {
       "count": 1,
-      "success_rate": null,
-      "average_outcome_grade": null,
-      "average_process_grade": null,
-      "reviewed_count": 0,
-      "false_positive_rate": null,
+      "success_rate": 0.0,
+      "average_outcome_grade": 2.0,
+      "average_process_grade": 3.0,
+      "reviewed_count": 1,
+      "false_positive_rate": 0.0,
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
@@ -445,11 +445,11 @@
     },
     "Drop cost is nil: Jets D/ST starts and Panthers D/ST (6.47/5.54) is surplus": {
       "count": 1,
-      "success_rate": null,
-      "average_outcome_grade": null,
-      "average_process_grade": null,
-      "reviewed_count": 0,
-      "false_positive_rate": null,
+      "success_rate": 0.0,
+      "average_outcome_grade": 2.0,
+      "average_process_grade": 3.0,
+      "reviewed_count": 1,
+      "false_positive_rate": 0.0,
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
@@ -535,11 +535,11 @@
     },
     "FLEX-eligible rank: Lamb > Bijan > McMillan > Burden > Downs > Sampson > Freiermuth > Tucker > Flournoy > Ekeler > Black (ESPN/FP averaged)": {
       "count": 1,
-      "success_rate": null,
-      "average_outcome_grade": null,
-      "average_process_grade": null,
-      "reviewed_count": 0,
-      "false_positive_rate": null,
+      "success_rate": 0.0,
+      "average_outcome_grade": 1.0,
+      "average_process_grade": 2.0,
+      "reviewed_count": 1,
+      "false_positive_rate": 1.0,
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
@@ -645,11 +645,11 @@
     },
     "Geno leads Darnold on both ESPN (+2.2) and FP (+1.5)": {
       "count": 1,
-      "success_rate": null,
-      "average_outcome_grade": null,
-      "average_process_grade": null,
-      "reviewed_count": 0,
-      "false_positive_rate": null,
+      "success_rate": 0.0,
+      "average_outcome_grade": 2.0,
+      "average_process_grade": 3.0,
+      "reviewed_count": 1,
+      "false_positive_rate": 0.0,
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
@@ -715,11 +715,11 @@
     },
     "Jets D/ST: 2nd in sack rate per Draft Sharks; ARI has started four QBs since Week 9": {
       "count": 1,
-      "success_rate": null,
-      "average_outcome_grade": null,
-      "average_process_grade": null,
-      "reviewed_count": 0,
-      "false_positive_rate": null,
+      "success_rate": 0.0,
+      "average_outcome_grade": 1.0,
+      "average_process_grade": 2.0,
+      "reviewed_count": 1,
+      "false_positive_rate": 1.0,
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
@@ -765,21 +765,21 @@
     },
     "Lamb back from bye adds 21.3 projected": {
       "count": 1,
-      "success_rate": null,
-      "average_outcome_grade": null,
-      "average_process_grade": null,
-      "reviewed_count": 0,
-      "false_positive_rate": null,
+      "success_rate": 0.0,
+      "average_outcome_grade": 1.0,
+      "average_process_grade": 2.0,
+      "reviewed_count": 1,
+      "false_positive_rate": 1.0,
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
     "Later kickoffs (Lamb, Downs) in FLEX keep replacement options open": {
       "count": 1,
-      "success_rate": null,
-      "average_outcome_grade": null,
-      "average_process_grade": null,
-      "reviewed_count": 0,
-      "false_positive_rate": null,
+      "success_rate": 0.0,
+      "average_outcome_grade": 1.0,
+      "average_process_grade": 2.0,
+      "reviewed_count": 1,
+      "false_positive_rate": 1.0,
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
@@ -1546,12 +1546,13 @@
   },
   "major_error_counts": {
     "PROCESS_GOOD_VARIANCE_BAD": 10,
+    "MATCHUP_OVERWEIGHTED": 8,
     "FAAB_OVERPAY": 7,
-    "MATCHUP_OVERWEIGHTED": 6,
-    "START_SIT_ERROR": 5,
+    "START_SIT_ERROR": 6,
     "INJURY_MISREAD": 3,
     "NEWS_REACTION_TOO_SLOW": 1,
-    "FAAB_UNDERBID": 1
+    "FAAB_UNDERBID": 1,
+    "PLAYER_EVALUATION_ERROR": 1
   },
   "timing_failures": 1,
   "data_quality_failures": 0,
@@ -1564,26 +1565,26 @@
       "reviewed_count": 26
     },
     "ignored": {
-      "count": 9,
-      "success_rate": 0.222,
-      "average_outcome_grade": 1.889,
-      "average_process_grade": 2.444,
-      "reviewed_count": 9
+      "count": 10,
+      "success_rate": 0.2,
+      "average_outcome_grade": 1.9,
+      "average_process_grade": 2.5,
+      "reviewed_count": 10
     },
     "overrode": {
-      "count": 10,
-      "success_rate": 0.3,
-      "average_outcome_grade": 2.3,
-      "average_process_grade": 3.0,
-      "reviewed_count": 10
+      "count": 11,
+      "success_rate": 0.273,
+      "average_outcome_grade": 2.182,
+      "average_process_grade": 2.909,
+      "reviewed_count": 11
     }
   },
   "mongo_outcome_metrics": {
-    "reviewed_decisions": 45,
+    "reviewed_decisions": 47,
     "actual_acquisitions": 20,
     "tracked_value_count": {
-      "recommended_faab": 25,
-      "actual_faab_cost": 24,
+      "recommended_faab": 26,
+      "actual_faab_cost": 25,
       "winning_faab": 7,
       "next_highest_bid": 5,
       "faab_saved_or_overspent": 2,
@@ -1593,8 +1594,8 @@
       "roster_value_improvement": 0
     },
     "averages": {
-      "recommended_faab": 3.0,
-      "actual_faab_cost": 1.458,
+      "recommended_faab": 3.038,
+      "actual_faab_cost": 1.4,
       "winning_faab": 4.286,
       "next_highest_bid": 4.6,
       "faab_saved_or_overspent": 0.5,
@@ -1684,10 +1685,10 @@
   "system_performance": {
     "CLAUDE_MONGO_BRAIN": {
       "count": 41,
-      "success_rate": 0.385,
-      "average_outcome_grade": 2.282,
-      "average_process_grade": 2.846,
-      "reviewed_count": 39
+      "success_rate": 0.366,
+      "average_outcome_grade": 2.244,
+      "average_process_grade": 2.829,
+      "reviewed_count": 41
     },
     "PRIME_MONGO_FANTASY_WATCH": {
       "count": 6,
