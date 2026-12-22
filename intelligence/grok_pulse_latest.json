@@ -1,1 +1,97 @@
-$(cat /tmp/grok_pulse_latest.json)
+{
+  "league": "mongo",
+  "espn_league_id": "1470431049",
+  "espn_team_id": 2,
+  "team": "Tom Brady of Ass / JDD",
+  "pulse_id": "mongo-grok-pulse-2026-12-22T111000Z",
+  "generated_at": "2026-12-22T11:05:00Z",
+  "completed_at": "2026-12-22T11:10:00Z",
+  "week": 16,
+  "season": 2026,
+  "run_type": "overnight_6am_et",
+  "source_status": {
+    "official_nfl_team": "OK",
+    "beat_reporting": "OK",
+    "x_direct": "LIMITED",
+    "experts": "OK",
+    "analytics": "LIMITED"
+  },
+  "scope": {
+    "repository": "jamesddestefano-ui/fantasy-football-db",
+    "branch": "main",
+    "internal_league_id": "mongo",
+    "intelligence_only": true,
+    "sparta_touched": false,
+    "dfs_touched": false,
+    "props_touched": false
+  },
+  "roster_context": {
+    "source": "Authenticated ESPN snapshot data/espn_api/latest.json observed_at 2026-12-21T11:13:37Z. FAAB remaining $27. Record 4-10-0. Roster 16 players (Tre Tucker and Panthers D/ST on roster). Intelligence only. Overnight Tuesday Dec 22 ~6:05 AM ET. Week 16 prep continues; Wednesday practice reports pending. No ownership or FAAB change by this Pulse.",
+    "faab_remaining": 27,
+    "roster_count": 16,
+    "record": "4-10-0",
+    "current_roster_names": ["Bijan Robinson", "CeeDee Lamb", "Tetairoa McMillan", "Luther Burden III", "Josh Downs", "Dylan Sampson", "Kaelon Black", "Ryan Flournoy", "Chig Okonkwo", "Sam Darnold", "Fernando Mendoza", "Pat Freiermuth", "Austin Ekeler", "Jets D/ST", "Tre Tucker", "Panthers D/ST"]
+  },
+  "player_signals": [
+    {
+      "player": "Bijan Robinson",
+      "team": "ATL",
+      "status": "ATTRIBUTED_REPORT",
+      "summary": "Remains day-to-day with knee (no structural damage on Monday imaging; stiffness/swelling). Coach Stefanski not overly concerned. No Tuesday practice report yet (Wednesday reports pending). Monitor for Week 16 vs TB.",
+      "mongo_impact": "OWNED RB. Status unchanged from prior pulse. Intelligence only.",
+      "urgency": "HIGH",
+      "availability": "OWNED",
+      "sources": ["https://www.espn.com/nfl/story/_/id/50850083/falcons-rb-bijan-robinson-no-structural-damage-knee"]
+    },
+    {
+      "player": "Dylan Sampson",
+      "team": "CLE",
+      "status": "ATTRIBUTED_REPORT",
+      "summary": "Week 15 usage confirmed (split). Judkins expected to return to practice this week per Monken (Monday). No Tuesday confirmation of practice participation yet. Role may normalize if Judkins full for Week 16 @ BAL.",
+      "mongo_impact": "OWNED RB. Status holds pending Wednesday practice. Intelligence only.",
+      "urgency": "MEDIUM",
+      "availability": "OWNED"
+    },
+    {
+      "player": "CeeDee Lamb",
+      "team": "DAL",
+      "status": "CONFIRMED_FACT",
+      "summary": "Healthy entering Week 16. No new designation or reports. Quiet Week 15 (2 rec 21 yds) holds as prior fact.",
+      "mongo_impact": "OWNED WR. Startable WR1. Intelligence only.",
+      "urgency": "LOW",
+      "availability": "OWNED"
+    },
+    {
+      "player": "Sam Darnold",
+      "team": "SEA",
+      "status": "CONFIRMED_FACT",
+      "summary": "Healthy. No new reports since prior solid Week 15 performance.",
+      "mongo_impact": "OWNED QB. Positive prior result holds. Intelligence only.",
+      "urgency": "LOW",
+      "availability": "OWNED"
+    }
+  ],
+  "waiver_signals": [],
+  "lineup_signals": [
+    {
+      "type": "overnight_6am_week16_practice_pending",
+      "status": "ATTRIBUTED_REPORT",
+      "summary": "No material new updates since 2AM ET pulse. Bijan remains day-to-day knee (no structural). Judkins practice return expected but unconfirmed for Tuesday. Wednesday injury reports pending for most teams. ESPN snapshot unchanged (11:13Z Dec 21). Lineup manager decision. Intelligence only.",
+      "urgency": "MEDIUM"
+    }
+  ],
+  "expert_signals": [
+    {
+      "topic": "Week 16 early practice context owned players",
+      "status": "ATTRIBUTED_REPORT",
+      "summary": "Monday updates hold: Bijan day-to-day no structural damage; Judkins expected back to practice. No Tuesday practice reports available as of ~6 AM ET. No other material designations on core owned.",
+      "mongo_impact": "Continue monitoring Bijan and Sampson role. Intelligence only."
+    }
+  ],
+  "material_changes": [],
+  "no_material_change": true,
+  "summary": "6:00 AM ET overnight Dec 22 refresh (Week 16 prep). No material changes since prior 2:00 AM ET pulse. Bijan Robinson remains day-to-day knee (no structural damage). Judkins practice return expected but no new confirmation. Wednesday practice reports pending. ESPN snapshot (11:13Z Dec 21): record 4-10-0, roster 16 including Tre Tucker and Panthers D/ST, FAAB $27 holds. No ownership/FAAB/lineup action. Intelligence only.",
+  "prior_pulse_id": "mongo-grok-pulse-2026-12-22T071000Z",
+  "prior_completed_at": "2026-12-22T07:10:00Z",
+  "source_status_notes": "Official NFL/team OK (Monday updates current; Wednesday reports pending as of 6AM ET). Beat reporting OK. x_direct LIMITED. Experts OK. Analytics LIMITED. ESPN ownership snapshot 2026-12-21T11:13:37Z authoritative for current roster/record/FAAB; no ownership change by this Pulse."
+}
