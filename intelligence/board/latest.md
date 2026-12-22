@@ -1,37 +1,45 @@
-# Mongo Week 15 board — Tom Brady of Ass (JDD)
+# Mongo Week 16 board — Tom Brady of Ass (JDD)
 
 _Intelligence for the Mongo Brain, not a recorded recommendation. Availability: ESPN_FREE_AGENT/ESPN_WAIVERS = in ESPN's pool at snapshot time; UNKNOWN = not verified._
 
-FAAB: **$27** · roster from ESPN_API (2026-12-19T17:41:55Z) · ESPN snapshot 2026-12-19T17:41:55Z · FantasyPros 2026-12-19T17:42:30+00:00
+FAAB: **$27** · roster from ESPN_API (2026-12-22T16:15:45Z) · ESPN snapshot 2026-12-22T16:15:45Z · FantasyPros 2026-12-22T16:16:32+00:00
 
 ## Lineup
 
 | Slot | Player | Proj | Basis |
 |---|---|---|---|
-| QB | Sam Darnold | 19.34 | espn |
-| RB | Bijan Robinson | 20.43 | espn |
-| RB | Dylan Sampson | 11.88 | espn |
-| WR | CeeDee Lamb | 21.31 | espn |
-| WR | Tetairoa McMillan | 15.33 | espn |
-| TE | Chig Okonkwo | 9.44 | espn |
-| FLEX | Luther Burden III | 12.74 | espn |
-| FLEX | Josh Downs | 9.84 | espn |
-| D/ST | Jets D/ST | 9.49 | espn |
+| QB | Fernando Mendoza | 26.32 | espn |
+| RB | Bijan Robinson | 20.12 | espn |
+| RB | Dylan Sampson | 8.72 | espn |
+| WR | CeeDee Lamb | 20.38 | espn |
+| WR | Tetairoa McMillan | 14.16 | espn |
+| TE | Pat Freiermuth | 7.45 | espn |
+| FLEX | Luther Burden III | 13.67 | espn |
+| FLEX | Tre Tucker | 9.16 | espn |
+| D/ST | Jets D/ST | 8.78 | espn |
 
-Projected: current **111.08** → suggested **129.8**
-Changes: start CeeDee Lamb, Jets D/ST, Sam Darnold; bench Fernando Mendoza, Panthers D/ST, Tre Tucker
+Projected: current **115.8** → suggested **128.76**
+Changes: start CeeDee Lamb, Jets D/ST, Pat Freiermuth; bench Chig Okonkwo, Josh Downs, Panthers D/ST
 
 ## Waiver targets
 
 | Pri | Player | Pos | Proj | FP waiver # | ROS | ESPN % | Replaces | Availability |
 |---|---|---|---|---|---|---|---|---|
-| LOW | Michael Mayer (LV) | TE | 6.05 | 14 | 114 | 20% | Pat Freiermuth | ESPN_FREE_AGENT |
-| LOW | Romeo Doubs (NE) | WR | 9.61 | — | 98 | 37% | Ryan Flournoy | ESPN_FREE_AGENT |
+| MEDIUM | Juwan Johnson (NO) | TE | 9.66 | 6 | 93 | 24% | Pat Freiermuth | ESPN_WAIVERS |
+| MEDIUM | Elic Ayomanor (TEN) | WR | 12.23 | 7 | 72 | 10% | Ryan Flournoy | ESPN_WAIVERS |
+| MEDIUM | Brian Robinson Jr. (ATL) | RB | 5.62 | 10 | 179 | 12% | Austin Ekeler | ESPN_WAIVERS |
+| MEDIUM | Xavier Restrepo (TEN) | WR | 11.39 | 12 | 162 | 1% | Ryan Flournoy | ESPN_WAIVERS |
+| LOW | Tank Bigsby (PHI) | RB | 2.08 | 15 | 153 | 4% | Austin Ekeler | ESPN_WAIVERS |
+| LOW | Gunnar Helm (TEN) | TE | 10.1 | 22 | 127 | 2% | Pat Freiermuth | ESPN_WAIVERS |
+| LOW | Romeo Doubs (NE) | WR | 8.7 | — | 116 | 37% | Ryan Flournoy | ESPN_WAIVERS |
+| LOW | Ja'Kobi Lane (BAL) | WR | 7.04 | — | 117 | 4% | Ryan Flournoy | ESPN_WAIVERS |
+| LOW | Michael Mayer (LV) | TE | 8.23 | — | 119 | 20% | Pat Freiermuth | ESPN_WAIVERS |
+| LOW | Chris Bell (MIA) | WR | 8.2 | — | 120 | 1% | Ryan Flournoy | ESPN_WAIVERS |
 
-## Matchup — Week 15 vs SHOWSTOPPERS (4-10-0)
+## Matchup — Week 16 vs I Loveland Rice Krispies (5-9-0)
 
-ESPN projections (current slots): you **111.08** vs **135.86** (-24.8). Underdog: prefer upside where it's close.
-Their starters: Malik Nabers 14.2, Jameson Williams 12.59, Kyren Williams 14.73, Blake Corum 20.46, Tony Pollard 21.17, Jakobi Meyers 9.44, Kyle Pitts Sr. 7.96, Jordan Love 26.33, Browns D/ST 8.98
+ESPN projections (current slots): you **115.8** vs **116.01** (-0.2). Close: start the best projection.
+Their starters: Chase Brown 15.56, Travis Kelce 12.38, Rashee Rice 9.03, DJ Moore 13.13, Jaylen Warren 14.68, Jalen Coker 11.56, Kirk Cousins 18.54, Pat Bryant 13.03, Buccaneers D/ST 8.1
 
 ## FAAB market (league winning bids)
 
@@ -40,7 +48,7 @@ Most FAAB left: JFT $100, GENO $79, CCT $71, ME $71
 
 **Repository behind ESPN:** 18 unlogged move(s); roster diff {'on_espn_not_in_repo': ['Austin Ekeler', 'Fernando Mendoza', 'Jets D/ST', 'Panthers D/ST', 'Pat Freiermuth', 'Tre Tucker'], 'in_repo_not_on_espn': ['Bam Knight', 'Commanders D/ST', 'J.J. McCarthy', 'Keaton Mitchell', 'Kendre Miller', 'Kyler Murray']}. Use ESPN state for advice; Codex should ingest intelligence/reconcile/pending/.
 
-## Week 14 (ESPN league scoring)
+## Week 15 (ESPN league scoring)
 
-Starters scored **106.64**.
-Top bench: Sam Darnold 39.36, Kaelon Black 13.0, Austin Ekeler 9.8
+Starters scored **128.96**.
+Top bench: Sam Darnold 20.74, Jets D/ST 11.0, Pat Freiermuth 9.4
