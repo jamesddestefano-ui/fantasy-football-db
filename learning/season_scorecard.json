@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-22T10:44:00-05:00",
+  "generated_at": "2026-12-22T11:18:06-05:00",
   "schema_version": 1,
   "system": "PRIME_MONGO_FANTASY_WATCH",
   "season": 2026,
-  "total_decisions": 47,
+  "total_decisions": 51,
   "reviewed_decisions": 47,
-  "pending_decisions": 0,
+  "pending_decisions": 4,
   "wins": 18,
   "losses": 9,
   "neutral": 20,
@@ -30,14 +30,14 @@
       "reviewed_count": 0
     },
     "2": {
-      "count": 16,
+      "count": 17,
       "success_rate": 0.438,
       "average_outcome_grade": 2.5,
       "average_process_grade": 2.75,
       "reviewed_count": 16
     },
     "3": {
-      "count": 26,
+      "count": 29,
       "success_rate": 0.308,
       "average_outcome_grade": 2.077,
       "average_process_grade": 2.885,
@@ -74,7 +74,7 @@
       "reviewed_count": 6
     },
     "LINEUP": {
-      "count": 3,
+      "count": 4,
       "success_rate": 0.0,
       "average_outcome_grade": 1.0,
       "average_process_grade": 2.667,
@@ -95,7 +95,7 @@
       "reviewed_count": 5
     },
     "WAIVER_CLAIM": {
-      "count": 5,
+      "count": 8,
       "success_rate": 0.2,
       "average_outcome_grade": 2.0,
       "average_process_grade": 2.6,
@@ -150,6 +150,16 @@
       "average_process_grade": 3.0,
       "reviewed_count": 1,
       "false_positive_rate": 0.0,
+      "false_negative_rate": null,
+      "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
+    },
+    "ARI allows the 3rd-most points to TE": {
+      "count": 1,
+      "success_rate": null,
+      "average_outcome_grade": null,
+      "average_process_grade": null,
+      "reviewed_count": 0,
+      "false_positive_rate": null,
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
@@ -373,6 +383,16 @@
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
+    "Direct handcuff to James's RB1 whose Week 16 status is uncertain": {
+      "count": 1,
+      "success_rate": null,
+      "average_outcome_grade": null,
+      "average_process_grade": null,
+      "reviewed_count": 0,
+      "false_positive_rate": null,
+      "false_negative_rate": null,
+      "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
+    },
     "Downs and Flournoy lead the FLEX pool on both sources": {
       "count": 1,
       "success_rate": 0.0,
@@ -520,6 +540,16 @@
       "average_process_grade": 2.0,
       "reviewed_count": 1,
       "false_positive_rate": 1.0,
+      "false_negative_rate": null,
+      "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
+    },
+    "FAAB loses its value after Week 17, so spending now costs little": {
+      "count": 1,
+      "success_rate": null,
+      "average_outcome_grade": null,
+      "average_process_grade": null,
+      "reviewed_count": 0,
+      "false_positive_rate": null,
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
@@ -703,6 +733,16 @@
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
+    "James's RB depth is thin: Sampson 8.7, Ekeler 6.3, Black 5.3": {
+      "count": 1,
+      "success_rate": null,
+      "average_outcome_grade": null,
+      "average_process_grade": null,
+      "reviewed_count": 0,
+      "false_positive_rate": null,
+      "false_negative_rate": null,
+      "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
+    },
     "Jets D/ST is on bye and dead weight this week": {
       "count": 1,
       "success_rate": 0.0,
@@ -720,6 +760,26 @@
       "average_process_grade": 2.0,
       "reviewed_count": 1,
       "false_positive_rate": 1.0,
+      "false_negative_rate": null,
+      "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
+    },
+    "Jets rank higher on all three D/ST sources": {
+      "count": 1,
+      "success_rate": null,
+      "average_outcome_grade": null,
+      "average_process_grade": null,
+      "reviewed_count": 0,
+      "false_positive_rate": null,
+      "false_negative_rate": null,
+      "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
+    },
+    "Johnson has the best recent target share of the TEs available": {
+      "count": 1,
+      "success_rate": null,
+      "average_outcome_grade": null,
+      "average_process_grade": null,
+      "reviewed_count": 0,
+      "false_positive_rate": null,
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
@@ -750,6 +810,16 @@
       "average_process_grade": 4.0,
       "reviewed_count": 1,
       "false_positive_rate": 0.0,
+      "false_negative_rate": null,
+      "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
+    },
+    "Lamb (ECR WR4) must not sit on the bench again": {
+      "count": 1,
+      "success_rate": null,
+      "average_outcome_grade": null,
+      "average_process_grade": null,
+      "reviewed_count": 0,
+      "false_positive_rate": null,
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
@@ -833,6 +903,16 @@
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
+    "Matchup vs LV (7th-most WR points allowed)": {
+      "count": 1,
+      "success_rate": null,
+      "average_outcome_grade": null,
+      "average_process_grade": null,
+      "reviewed_count": 0,
+      "false_positive_rate": null,
+      "false_negative_rate": null,
+      "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
+    },
     "Matchup-driven QB/TE calls from points-allowed data": {
       "count": 1,
       "success_rate": 0.0,
@@ -880,6 +960,16 @@
       "average_process_grade": 3.0,
       "reviewed_count": 1,
       "false_positive_rate": 0.0,
+      "false_negative_rate": null,
+      "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
+    },
+    "Mendoza leads Darnold on both ESPN (+10.1) and FP (+5.1) and scored 31.96 in Week 15": {
+      "count": 1,
+      "success_rate": null,
+      "average_outcome_grade": null,
+      "average_process_grade": null,
+      "reviewed_count": 0,
+      "false_positive_rate": null,
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
@@ -963,6 +1053,16 @@
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
+    "Okonkwo scored 4.2 and 1.9 in his last two starts": {
+      "count": 1,
+      "success_rate": null,
+      "average_outcome_grade": null,
+      "average_process_grade": null,
+      "reviewed_count": 0,
+      "false_positive_rate": null,
+      "false_negative_rate": null,
+      "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
+    },
     "Open roster spot: no drop cost; FAAB has little future value at 4-9": {
       "count": 1,
       "success_rate": 1.0,
@@ -1013,6 +1113,16 @@
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
+    "Panthers D/ST is surplus: Jets rank higher on ESPN, FP ECR and NBC (4th vs 13th)": {
+      "count": 1,
+      "success_rate": null,
+      "average_outcome_grade": null,
+      "average_process_grade": null,
+      "reviewed_count": 0,
+      "false_positive_rate": null,
+      "false_negative_rate": null,
+      "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
+    },
     "Pickens active removes Flournoy's WR2 path": {
       "count": 1,
       "success_rate": 0.0,
@@ -1030,6 +1140,16 @@
       "average_process_grade": 3.0,
       "reviewed_count": 1,
       "false_positive_rate": 0.0,
+      "false_negative_rate": null,
+      "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
+    },
+    "Projects ~3 pts over the current FLEX2 (Tucker)": {
+      "count": 1,
+      "success_rate": null,
+      "average_outcome_grade": null,
+      "average_process_grade": null,
+      "reviewed_count": 0,
+      "false_positive_rate": null,
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
@@ -1130,6 +1250,16 @@
       "average_process_grade": 3.0,
       "reviewed_count": 1,
       "false_positive_rate": 0.0,
+      "false_negative_rate": null,
+      "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
+    },
+    "Tate week-to-week opens volume in a Cam Ward offense that's been strong": {
+      "count": 1,
+      "success_rate": null,
+      "average_outcome_grade": null,
+      "average_process_grade": null,
+      "reviewed_count": 0,
+      "false_positive_rate": null,
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
@@ -1684,7 +1814,7 @@
   },
   "system_performance": {
     "CLAUDE_MONGO_BRAIN": {
-      "count": 41,
+      "count": 45,
       "success_rate": 0.366,
       "average_outcome_grade": 2.244,
       "average_process_grade": 2.829,
