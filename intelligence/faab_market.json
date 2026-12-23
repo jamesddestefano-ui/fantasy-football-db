@@ -1,6 +1,6 @@
 {
  "league": "mongo",
- "observed_at": "2026-12-22T19:57:10Z",
+ "observed_at": "2026-12-23T11:13:15Z",
  "kind": "INTELLIGENCE_FAAB_MARKET",
  "budgets": [
   {
@@ -22,22 +22,22 @@
    "spent": 29
   },
   {
-   "team": "DeVonta Be Kidding Me",
-   "abbrev": "ME",
-   "remaining": 71,
-   "spent": 29
-  },
-  {
    "team": "$Cmoney$",
    "abbrev": "C$",
    "remaining": 52,
    "spent": 48
   },
   {
+   "team": "DeVonta Be Kidding Me",
+   "abbrev": "ME",
+   "remaining": 46,
+   "spent": 54
+  },
+  {
    "team": "Bills Mafia",
    "abbrev": "BM",
-   "remaining": 45,
-   "spent": 55
+   "remaining": 40,
+   "spent": 60
   },
   {
    "team": "I Loveland Rice Krispies",
@@ -72,31 +72,31 @@
   {
    "team": "You're a JaGoff",
    "abbrev": "PbP",
-   "remaining": 15,
-   "spent": 85
+   "remaining": 5,
+   "spent": 95
   }
  ],
  "by_position": {
   "D/ST": {
-   "claims": 26,
-   "paid_claims": 26,
+   "claims": 28,
+   "paid_claims": 28,
    "median": 3.0,
    "p75": 3.0,
    "max": 7
   },
   "QB": {
-   "claims": 19,
-   "paid_claims": 19,
+   "claims": 20,
+   "paid_claims": 20,
    "median": 3.0,
    "p75": 8.0,
    "max": 13
   },
   "RB": {
-   "claims": 27,
-   "paid_claims": 27,
+   "claims": 28,
+   "paid_claims": 28,
    "median": 9.0,
-   "p75": 13.5,
-   "max": 24
+   "p75": 14.0,
+   "max": 25
   },
   "TE": {
    "claims": 17,
@@ -106,9 +106,9 @@
    "max": 9
   },
   "WR": {
-   "claims": 32,
-   "paid_claims": 32,
-   "median": 4.5,
+   "claims": 33,
+   "paid_claims": 33,
+   "median": 5.0,
    "p75": 8.0,
    "max": 19
   }
@@ -188,9 +188,27 @@
    "claims": 1,
    "spent": 9,
    "max": 9
+  },
+  "16": {
+   "claims": 5,
+   "spent": 40,
+   "max": 25
   }
  },
  "top_claims": [
+  {
+   "processed_at": "2026-12-23T08:51:30Z",
+   "week": 16,
+   "player": "Brian Robinson Jr.",
+   "position": "RB",
+   "nfl_team": "ATL",
+   "team": "DeVonta Be Kidding Me",
+   "team_id": 8,
+   "winning_bid": 25,
+   "losing_bids": [],
+   "runner_up_bid": null,
+   "overpay_vs_runner_up": null
+  },
   {
    "processed_at": "2026-12-09T08:33:10Z",
    "week": 14,
@@ -406,19 +424,6 @@
    "nfl_team": "CIN",
    "team": "Justmyluck3",
    "team_id": 3,
-   "winning_bid": 11,
-   "losing_bids": [],
-   "runner_up_bid": null,
-   "overpay_vs_runner_up": null
-  },
-  {
-   "processed_at": "2026-12-02T09:11:09Z",
-   "week": 13,
-   "player": "Tyrone Tracy Jr.",
-   "position": "RB",
-   "nfl_team": "NYG",
-   "team": "DeVonta Be Kidding Me",
-   "team_id": 8,
    "winning_bid": 11,
    "losing_bids": [],
    "runner_up_bid": null,
@@ -2190,6 +2195,73 @@
    ],
    "runner_up_bid": 6,
    "overpay_vs_runner_up": 3
+  },
+  {
+   "processed_at": "2026-12-23T08:51:30Z",
+   "week": 16,
+   "player": "Elic Ayomanor",
+   "position": "WR",
+   "nfl_team": "TEN",
+   "team": "You're a JaGoff",
+   "team_id": 4,
+   "winning_bid": 7,
+   "losing_bids": [
+    6
+   ],
+   "runner_up_bid": 6,
+   "overpay_vs_runner_up": 1
+  },
+  {
+   "processed_at": "2026-12-23T08:51:30Z",
+   "week": 16,
+   "player": "Lions D/ST",
+   "position": "D/ST",
+   "nfl_team": "DET",
+   "team": "You're a JaGoff",
+   "team_id": 4,
+   "winning_bid": 3,
+   "losing_bids": [],
+   "runner_up_bid": null,
+   "overpay_vs_runner_up": null
+  },
+  {
+   "processed_at": "2026-12-23T08:51:30Z",
+   "week": 16,
+   "player": "Justin Herbert",
+   "position": "QB",
+   "nfl_team": "LAC",
+   "team": "Bills Mafia",
+   "team_id": 10,
+   "winning_bid": 4,
+   "losing_bids": [],
+   "runner_up_bid": null,
+   "overpay_vs_runner_up": null
+  },
+  {
+   "processed_at": "2026-12-23T08:51:30Z",
+   "week": 16,
+   "player": "Saints D/ST",
+   "position": "D/ST",
+   "nfl_team": "NO",
+   "team": "Bills Mafia",
+   "team_id": 10,
+   "winning_bid": 1,
+   "losing_bids": [],
+   "runner_up_bid": null,
+   "overpay_vs_runner_up": null
+  },
+  {
+   "processed_at": "2026-12-23T08:51:30Z",
+   "week": 16,
+   "player": "Brian Robinson Jr.",
+   "position": "RB",
+   "nfl_team": "ATL",
+   "team": "DeVonta Be Kidding Me",
+   "team_id": 8,
+   "winning_bid": 25,
+   "losing_bids": [],
+   "runner_up_bid": null,
+   "overpay_vs_runner_up": null
   }
  ]
 }
