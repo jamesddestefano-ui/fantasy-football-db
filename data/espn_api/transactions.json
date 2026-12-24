@@ -1,13 +1,13 @@
 {
  "league": "mongo",
- "observed_at": "2026-12-23T11:13:15Z",
+ "observed_at": "2026-12-24T11:12:56Z",
  "season": 2026,
  "authority": "ESPN transaction log (read-only). Completed (EXECUTED) rows are ownership evidence; ingest into data/imports is a separate reviewed step.",
  "raw_type_counts": {
   "DRAFT": 192,
-  "FREEAGENT": 171,
+  "FREEAGENT": 173,
   "FUTURE_ROSTER": 45,
-  "ROSTER": 712,
+  "ROSTER": 715,
   "TRADE_DECLINE": 1,
   "TRADE_PROPOSAL": 6,
   "WAIVER": 272
@@ -13767,6 +13767,70 @@
      "position": "RB",
      "nfl_team": "NO",
      "from_team_id": 8,
+     "to_team_id": 0
+    }
+   ]
+  },
+  {
+   "id": "c7a7c8f4-f975-4c41-9012-5121e03cabd9",
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "team_id": 13,
+   "team": "Joe's Finest Team",
+   "bid": 0,
+   "scoring_period": 16,
+   "processed_at": "2026-12-23T15:05:39Z",
+   "adds": [
+    {
+     "type": "ADD",
+     "espn_id": "-16024",
+     "name": "Chargers D/ST",
+     "position": "D/ST",
+     "nfl_team": "LAC",
+     "from_team_id": 0,
+     "to_team_id": 13
+    }
+   ],
+   "drops": [
+    {
+     "type": "DROP",
+     "espn_id": "-16028",
+     "name": "Commanders D/ST",
+     "position": "D/ST",
+     "nfl_team": "WAS",
+     "from_team_id": 13,
+     "to_team_id": 0
+    }
+   ]
+  },
+  {
+   "id": "6f877e2d-83a1-4d19-8aaf-fed91d803770",
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "team_id": 4,
+   "team": "You're a JaGoff",
+   "bid": 0,
+   "scoring_period": 16,
+   "processed_at": "2026-12-24T01:07:57Z",
+   "adds": [
+    {
+     "type": "ADD",
+     "espn_id": "4431353",
+     "name": "Xavier Restrepo",
+     "position": "WR",
+     "nfl_team": "TEN",
+     "from_team_id": 0,
+     "to_team_id": 4
+    }
+   ],
+   "drops": [
+    {
+     "type": "DROP",
+     "espn_id": "4869645",
+     "name": "Caleb Douglas",
+     "position": "WR",
+     "nfl_team": "MIA",
+     "from_team_id": 4,
      "to_team_id": 0
     }
    ]
