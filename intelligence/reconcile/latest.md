@@ -1,6 +1,6 @@
 # Mongo reconciliation — NEEDS_INGEST
 
-ESPN 2026-12-24T11:12:56Z vs repository (newest import 2026-10-28T08:11:00Z). Transactions checked: 446.
+ESPN 2026-12-25T11:12:52Z vs repository (newest import 2026-10-28T08:11:00Z). Transactions checked: 447.
 
 ## Completed on ESPN, not in the repository
 
