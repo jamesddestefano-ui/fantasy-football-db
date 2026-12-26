@@ -1,1 +1,112 @@
-PLACEHOLDER_LATEST
+{
+  "league": "mongo",
+  "espn_league_id": "1470431049",
+  "espn_team_id": 2,
+  "team": "Tom Brady of Ass / JDD",
+  "pulse_id": "mongo-grok-pulse-2026-12-26T051500Z",
+  "generated_at": "2026-12-26T05:10:00Z",
+  "completed_at": "2026-12-26T05:15:00Z",
+  "week": 16,
+  "season": 2026,
+  "run_type": "overnight_12am_et",
+  "source_status": {
+    "official_nfl_team": "OK",
+    "beat_reporting": "OK",
+    "x_direct": "LIMITED",
+    "experts": "OK",
+    "analytics": "LIMITED"
+  },
+  "scope": {
+    "repository": "jamesddestefano-ui/fantasy-football-db",
+    "branch": "main",
+    "internal_league_id": "mongo",
+    "intelligence_only": true,
+    "sparta_touched": false,
+    "dfs_touched": false,
+    "props_touched": false
+  },
+  "roster_context": {
+    "source": "Authenticated ESPN snapshot data/espn_api/latest.json observed_at 2026-12-25T11:12:52Z. FAAB remaining $27. Record 4-10-0. Roster 16 players (Tre Tucker and Panthers D/ST on roster). Intelligence only. Overnight Saturday Dec 26 ~12:15 AM ET. Week 16 designations final. No ownership or FAAB change by this Pulse.",
+    "faab_remaining": 27,
+    "roster_count": 16,
+    "record": "4-10-0",
+    "current_roster_names": ["Bijan Robinson", "CeeDee Lamb", "Tetairoa McMillan", "Luther Burden III", "Josh Downs", "Dylan Sampson", "Kaelon Black", "Ryan Flournoy", "Chig Okonkwo", "Sam Darnold", "Fernando Mendoza", "Pat Freiermuth", "Austin Ekeler", "Jets D/ST", "Tre Tucker", "Panthers D/ST"]
+  },
+  "player_signals": [
+    {
+      "player": "Bijan Robinson",
+      "team": "ATL",
+      "status": "CONFIRMED_FACT",
+      "summary": "Officially ruled OUT for Week 16 vs Buccaneers (knee). Missed all practices this week (DNP Wed/Thu/Fri). No structural damage per Stefanski Monday, but first missed game of season. Brian Robinson Jr. to handle bulk of workload.",
+      "mongo_impact": "OWNED RB. OUT Sunday. Contingency required for lineup. Intelligence only.",
+      "urgency": "HIGH",
+      "availability": "OWNED",
+      "sources": ["https://www.atlantafalcons.com/news/falcons-injury-report-bijan-robinson-drake-london-out-buccaneers", "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season"]
+    },
+    {
+      "player": "Dylan Sampson",
+      "team": "CLE",
+      "status": "ATTRIBUTED_REPORT",
+      "summary": "Quinshon Judkins off the injury report, cleared for Week 16 return @ BAL after full practices all week (concussion). Sampson healthy; expected reduced/change-of-pace role with Judkins back.",
+      "mongo_impact": "OWNED RB. Potential reduced workload. Intelligence only.",
+      "urgency": "MEDIUM",
+      "availability": "OWNED"
+    },
+    {
+      "player": "CeeDee Lamb",
+      "team": "DAL",
+      "status": "CONFIRMED_FACT",
+      "summary": "Healthy entering Week 16. No designation or new injury reports.",
+      "mongo_impact": "OWNED WR. Startable. Intelligence only.",
+      "urgency": "LOW",
+      "availability": "OWNED"
+    },
+    {
+      "player": "Sam Darnold",
+      "team": "SEA",
+      "status": "CONFIRMED_FACT",
+      "summary": "Healthy. No new reports.",
+      "mongo_impact": "OWNED QB. Intelligence only.",
+      "urgency": "LOW",
+      "availability": "OWNED"
+    }
+  ],
+  "waiver_signals": [],
+  "lineup_signals": [
+    {
+      "type": "overnight_12am_week16_final_designations",
+      "status": "CONFIRMED_FACT",
+      "summary": "Bijan Robinson officially OUT Week 16 (knee). Judkins cleared and returning (impacts Sampson role). Other owned players healthy with no new designations. Lineup manager decision. Intelligence only.",
+      "urgency": "HIGH"
+    }
+  ],
+  "expert_signals": [
+    {
+      "topic": "Week 16 final injury designations owned players",
+      "status": "ATTRIBUTED_REPORT",
+      "summary": "Bijan OUT confirmed across official and beat sources. Judkins return confirmed. Experts note Brian Robinson as Falcons lead back. No speculation elevated.",
+      "mongo_impact": "Bijan OUT requires contingency. Sampson usage watch. Intelligence only."
+    }
+  ],
+  "material_changes": [
+    {
+      "type": "injury_game_status",
+      "player": "Bijan Robinson",
+      "description": "Officially ruled OUT for Week 16 vs TB (knee). DNP all week.",
+      "prior_state": "DNP Thursday; day-to-day, not ruled out; Friday designations pending",
+      "status": "CONFIRMED_FACT"
+    },
+    {
+      "type": "injury_return",
+      "player": "Quinshon Judkins (unowned, impacts Dylan Sampson)",
+      "description": "Off injury report, cleared for Week 16 return after full practices.",
+      "prior_state": "Full participant Thursday, on track",
+      "status": "ATTRIBUTED_REPORT"
+    }
+  ],
+  "no_material_change": false,
+  "summary": "12:00 AM ET overnight Dec 26 refresh (Week 16). Material change: Bijan Robinson officially ruled OUT for Week 16 vs Buccaneers (knee; DNP all week; no structural damage). First missed game of season; Brian Robinson Jr. lead back. Quinshon Judkins off injury report and cleared to return (potential reduced role for owned Sampson). ESPN snapshot 11:12Z Dec 25: record 4-10-0, roster 16 including Tre Tucker and Panthers D/ST, FAAB $27 holds. No ownership/FAAB/lineup action. Intelligence only.",
+  "prior_pulse_id": "mongo-grok-pulse-2026-12-25T052000Z",
+  "prior_completed_at": "2026-12-25T05:20:00Z",
+  "source_status_notes": "Official NFL/team OK (Friday/final game designations posted). Beat reporting OK. x_direct LIMITED. Experts OK. Analytics LIMITED. ESPN ownership snapshot 2026-12-25T11:12:52Z authoritative for current roster/record/FAAB; no ownership change by this Pulse."
+}
