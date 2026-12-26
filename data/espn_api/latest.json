@@ -2,7 +2,7 @@
  "league": "mongo",
  "espn_league_id": "1470431049",
  "season": 2026,
- "observed_at": "2026-12-26T11:11:24Z",
+ "observed_at": "2026-12-26T13:25:06Z",
  "scoring_period": 16,
  "authority": "ESPN current ownership evidence as of observed_at (read-only API). Does not by itself write transactions; availability must be re-checked before a claim.",
  "faab_budget": 100,
@@ -2769,16 +2769,6 @@
    "status": "WAIVERS"
   },
   {
-   "name": "Darius Cooper",
-   "position": "WR",
-   "nfl_team": "PHI",
-   "espn_id": "4715355",
-   "injury_status": "OUT",
-   "proj": 0.0,
-   "pct_owned": 5.4,
-   "status": "WAIVERS"
-  },
-  {
    "name": "Tyrone Tracy Jr.",
    "position": "RB",
    "nfl_team": "NYG",
@@ -2787,6 +2777,16 @@
    "proj": 7.62,
    "pct_owned": 5.4,
    "status": "FREEAGENT"
+  },
+  {
+   "name": "Darius Cooper",
+   "position": "WR",
+   "nfl_team": "PHI",
+   "espn_id": "4715355",
+   "injury_status": "OUT",
+   "proj": 0.0,
+   "pct_owned": 5.4,
+   "status": "WAIVERS"
   },
   {
    "name": "Malik Willis",
@@ -3225,7 +3225,7 @@
    "espn_id": "4431466",
    "injury_status": "ACTIVE",
    "proj": 10.56,
-   "pct_owned": 1.6,
+   "pct_owned": 1.7,
    "status": "FREEAGENT"
   },
   {
