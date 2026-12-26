@@ -1,13 +1,13 @@
 {
  "league": "mongo",
- "observed_at": "2026-12-25T11:12:52Z",
+ "observed_at": "2026-12-26T11:11:24Z",
  "season": 2026,
  "authority": "ESPN transaction log (read-only). Completed (EXECUTED) rows are ownership evidence; ingest into data/imports is a separate reviewed step.",
  "raw_type_counts": {
   "DRAFT": 192,
-  "FREEAGENT": 174,
+  "FREEAGENT": 175,
   "FUTURE_ROSTER": 45,
-  "ROSTER": 723,
+  "ROSTER": 730,
   "TRADE_DECLINE": 1,
   "TRADE_PROPOSAL": 6,
   "WAIVER": 272
@@ -13863,6 +13863,38 @@
      "position": "QB",
      "nfl_team": "NYJ",
      "from_team_id": 4,
+     "to_team_id": 0
+    }
+   ]
+  },
+  {
+   "id": "d74a936f-ab53-440c-899d-bcfb3d440b82",
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "team_id": 10,
+   "team": "Bills Mafia",
+   "bid": 0,
+   "scoring_period": 16,
+   "processed_at": "2026-12-26T02:44:18Z",
+   "adds": [
+    {
+     "type": "ADD",
+     "espn_id": "5123663",
+     "name": "Isaac TeSlaa",
+     "position": "WR",
+     "nfl_team": "DET",
+     "from_team_id": 0,
+     "to_team_id": 10
+    }
+   ],
+   "drops": [
+    {
+     "type": "DROP",
+     "espn_id": "4683062",
+     "name": "Xavier Worthy",
+     "position": "WR",
+     "nfl_team": "KC",
+     "from_team_id": 10,
      "to_team_id": 0
     }
    ]
