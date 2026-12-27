@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-26T10:28:18-05:00",
+  "generated_at": "2026-12-27T11:15:14-05:00",
   "schema_version": 1,
   "system": "PRIME_MONGO_FANTASY_WATCH",
   "season": 2026,
-  "total_decisions": 54,
+  "total_decisions": 55,
   "reviewed_decisions": 47,
-  "pending_decisions": 7,
+  "pending_decisions": 8,
   "wins": 18,
   "losses": 9,
   "neutral": 20,
@@ -44,7 +44,7 @@
       "reviewed_count": 26
     },
     "4": {
-      "count": 5,
+      "count": 6,
       "success_rate": 0.6,
       "average_outcome_grade": 2.6,
       "average_process_grade": 3.0,
@@ -74,7 +74,7 @@
       "reviewed_count": 6
     },
     "LINEUP": {
-      "count": 5,
+      "count": 6,
       "success_rate": 0.0,
       "average_outcome_grade": 1.0,
       "average_process_grade": 2.667,
@@ -280,6 +280,16 @@
       "average_process_grade": 3.0,
       "reviewed_count": 1,
       "false_positive_rate": 0.0,
+      "false_negative_rate": null,
+      "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
+    },
+    "Bijan proj 0.0 and officially OUT": {
+      "count": 1,
+      "success_rate": null,
+      "average_outcome_grade": null,
+      "average_process_grade": null,
+      "reviewed_count": 0,
+      "false_positive_rate": null,
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
@@ -703,6 +713,16 @@
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
+    "Freiermuth OUT \u2014 free roster spot for $0 add": {
+      "count": 1,
+      "success_rate": null,
+      "average_outcome_grade": null,
+      "average_process_grade": null,
+      "reviewed_count": 0,
+      "false_positive_rate": null,
+      "false_negative_rate": null,
+      "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
+    },
     "Freiermuth is the top FantasyPros TE in the pool and ROS 122 vs Dulcich 134": {
       "count": 1,
       "success_rate": 1.0,
@@ -803,6 +823,16 @@
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
+    "Jets face NE without Maye": {
+      "count": 1,
+      "success_rate": null,
+      "average_outcome_grade": null,
+      "average_process_grade": null,
+      "reviewed_count": 0,
+      "false_positive_rate": null,
+      "false_negative_rate": null,
+      "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
+    },
     "Jets rank higher on all three D/ST sources": {
       "count": 1,
       "success_rate": null,
@@ -870,6 +900,16 @@
       "average_process_grade": 4.0,
       "reviewed_count": 1,
       "false_positive_rate": 0.0,
+      "false_negative_rate": null,
+      "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
+    },
+    "Lamb (20.48) benched on ESPN while Downs (8.52) starts": {
+      "count": 1,
+      "success_rate": null,
+      "average_outcome_grade": null,
+      "average_process_grade": null,
+      "reviewed_count": 0,
+      "false_positive_rate": null,
       "false_negative_rate": null,
       "false_negative_note": "Derived from explicit missed-opportunity entries in weekly reviews after outcomes are known."
     },
@@ -1836,15 +1876,15 @@
     }
   },
   "nfl_pulse_performance": {
-    "pulses_considered": 12,
-    "pulses_used": 11,
+    "pulses_considered": 13,
+    "pulses_used": 12,
     "pulses_rejected": 1,
-    "decision_lineages_considered": 14,
-    "decision_lineages_used": 13,
-    "actions_changed_by_pulse": 5,
+    "decision_lineages_considered": 15,
+    "decision_lineages_used": 14,
+    "actions_changed_by_pulse": 6,
     "successful_actions_changed_by_pulse": 2,
     "unsuccessful_actions_changed_by_pulse": 0,
-    "average_information_lead_time_minutes": 615.308,
+    "average_information_lead_time_minutes": 625.643,
     "highly_useful_pulses": 0,
     "misleading_pulses": 0,
     "too_late_pulses": 0,
@@ -1855,13 +1895,13 @@
     },
     "pulse_category_performance": {
       "INJURY_DESIGNATION": {
-        "count": 6,
+        "count": 7,
         "success_rate": 0.5,
         "average_outcome_grade": 2.25,
         "average_process_grade": 3.0,
         "reviewed_count": 4,
-        "used_count": 6,
-        "changed_decision_count": 0,
+        "used_count": 7,
+        "changed_decision_count": 1,
         "usefulness_grade_distribution": {
           "ACCURATE_NOT_ACTIONABLE": 3,
           "USEFUL": 1
@@ -1884,13 +1924,13 @@
     },
     "pulse_source_performance": {
       "Grok Pulse overnight": {
-        "count": 6,
+        "count": 7,
         "success_rate": 0.5,
         "average_outcome_grade": 2.25,
         "average_process_grade": 3.0,
         "reviewed_count": 4,
-        "used_count": 6,
-        "changed_decision_count": 0,
+        "used_count": 7,
+        "changed_decision_count": 1,
         "usefulness_grade_distribution": {
           "ACCURATE_NOT_ACTIONABLE": 3,
           "USEFUL": 1
@@ -1914,7 +1954,7 @@
   },
   "system_performance": {
     "CLAUDE_MONGO_BRAIN": {
-      "count": 48,
+      "count": 49,
       "success_rate": 0.366,
       "average_outcome_grade": 2.244,
       "average_process_grade": 2.829,
