@@ -3,10 +3,10 @@
   "espn_league_id": "1470431049",
   "espn_team_id": 2,
   "team": "Tom Brady of Ass / JDD",
-  "pulse_id": "mongo-grok-pulse-2026-12-27T052000Z",
-  "generated_at": "2026-12-27T05:10:00Z",
-  "completed_at": "2026-12-27T05:20:00Z",
-  "week": 16,
+  "pulse_id": "mongo-grok-pulse-2026-12-28T052000Z",
+  "generated_at": "2026-12-28T05:10:00Z",
+  "completed_at": "2026-12-28T05:20:00Z",
+  "week": 17,
   "season": 2026,
   "run_type": "overnight_12am_et",
   "source_status": {
@@ -26,7 +26,7 @@
     "props_touched": false
   },
   "roster_context": {
-    "source": "Authenticated ESPN snapshot data/espn_api/latest.json observed_at 2026-12-26T13:25:06Z. FAAB remaining $27. Record 4-10-0. Roster 16 players (Tre Tucker and Panthers D/ST on roster). Intelligence only. Overnight Sunday Dec 27 ~12:16 AM ET. Week 16 designations final. No ownership or FAAB change by this Pulse.",
+    "source": "Authenticated ESPN snapshot data/espn_api/latest.json observed_at 2026-12-27T16:39:19Z. FAAB remaining $27. Record 4-10-0. Roster 16 players (Tre Tucker and Panthers D/ST on roster). Intelligence only. Overnight Monday Dec 28 ~12:17 AM ET. Post-Week 16 Sunday games. No ownership or FAAB change by this Pulse.",
     "faab_remaining": 27,
     "roster_count": 16,
     "record": "4-10-0",
@@ -34,82 +34,72 @@
   },
   "player_signals": [
     {
+      "player": "CeeDee Lamb",
+      "team": "DAL",
+      "status": "ATTRIBUTED_REPORT",
+      "summary": "Suffered apparent shoulder/collarbone injury late in Week 16 loss to Jaguars; left game. HC Brian Schottenheimer postgame: in concussion protocol; shoulder seems okay. Additional testing expected. Week 17 vs Giants status TBD pending protocol progression and Wednesday practice.",
+      "mongo_impact": "OWNED WR (bench). Potential reduced availability Week 17. Increases role for owned Ryan Flournoy if limited. Intelligence only.",
+      "urgency": "HIGH",
+      "availability": "OWNED",
+      "sources": ["https://www.rotowire.com/football/player/ceedee-lamb-14411", "https://x.com/JoeJHoyt/status/2137411391539515705", "HC Schottenheimer postgame statements via beat reports"]
+    },
+    {
       "player": "Bijan Robinson",
       "team": "ATL",
       "status": "CONFIRMED_FACT",
-      "summary": "Remains officially OUT for Week 16 vs Buccaneers (knee). Missed all practices this week (DNP Wed/Thu/Fri). No structural damage per Stefanski. First missed game of season. Brian Robinson Jr. to handle bulk of workload.",
-      "mongo_impact": "OWNED RB. OUT Sunday. Contingency required for lineup. Intelligence only.",
-      "urgency": "HIGH",
-      "availability": "OWNED",
-      "sources": ["https://www.atlantafalcons.com/news/falcons-injury-report-bijan-robinson-drake-london-out-buccaneers", "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season"]
+      "summary": "Inactive/OUT for Week 16 vs Buccaneers (knee; no structural damage). First missed game of season. Brian Robinson Jr. handled lead role (modest 8/29). Week 17 vs Saints practice participation and designation pending (starts Wednesday).",
+      "mongo_impact": "OWNED RB. Missed Week 16. Monitor for Week 17 return. Intelligence only.",
+      "urgency": "MEDIUM",
+      "availability": "OWNED"
     },
     {
       "player": "Pat Freiermuth",
       "team": "PIT",
       "status": "CONFIRMED_FACT",
-      "summary": "Officially ruled OUT for Week 16 vs Panthers (knee/hamstring). Downgraded from questionable Saturday. DNP all week. Darnell Washington and Robert Tonyan to see increased roles.",
-      "mongo_impact": "OWNED TE. OUT Sunday. Contingency required if in lineup. Intelligence only.",
-      "urgency": "HIGH",
-      "availability": "OWNED",
-      "sources": ["https://www.rotowire.com/football/headlines/pat-freiermuth-injury-ruled-out-for-week-16-655300", "https://www.cbssports.com/fantasy/football/news/steelers-pat-freiermuth-ruled-out-for-week-16/"]
-    },
-    {
-      "player": "Dylan Sampson",
-      "team": "CLE",
-      "status": "ATTRIBUTED_REPORT",
-      "summary": "Quinshon Judkins off the injury report, cleared for Week 16 return @ BAL after full practices all week (concussion). Sampson healthy; expected reduced/change-of-pace role with Judkins back as lead back.",
-      "mongo_impact": "OWNED RB. Potential reduced workload. Intelligence only.",
+      "summary": "Inactive/OUT for Week 16 vs Panthers (knee/hamstring; DNP all week). Week 17 @ Titans status TBD; practices start Wednesday.",
+      "mongo_impact": "OWNED TE. Missed Week 16. Contingency if needed. Intelligence only.",
       "urgency": "MEDIUM",
       "availability": "OWNED"
     },
     {
-      "player": "CeeDee Lamb",
+      "player": "Ryan Flournoy",
       "team": "DAL",
-      "status": "CONFIRMED_FACT",
-      "summary": "Healthy entering Week 16. No designation or new injury reports.",
-      "mongo_impact": "OWNED WR. Startable. Intelligence only.",
-      "urgency": "LOW",
-      "availability": "OWNED"
-    },
-    {
-      "player": "Sam Darnold",
-      "team": "SEA",
-      "status": "CONFIRMED_FACT",
-      "summary": "Healthy. No new reports.",
-      "mongo_impact": "OWNED QB. Intelligence only.",
-      "urgency": "LOW",
+      "status": "EXPERT_OPINION",
+      "summary": "Potential increased target share if CeeDee Lamb limited by concussion protocol or shoulder. No new injury reports.",
+      "mongo_impact": "OWNED WR. Watch for elevated role Week 17. Intelligence only.",
+      "urgency": "MEDIUM",
       "availability": "OWNED"
     }
   ],
   "waiver_signals": [],
   "lineup_signals": [
     {
-      "type": "overnight_12am_week16_final_designations",
-      "status": "CONFIRMED_FACT",
-      "summary": "Bijan Robinson remains OUT Week 16 (knee). Pat Freiermuth newly ruled OUT Week 16 (knee/hamstring). Judkins cleared and returning (impacts Sampson role). Other owned players healthy with no new designations. Lineup manager decision. Intelligence only.",
+      "type": "overnight_12am_post_week16_lamb_concussion",
+      "status": "ATTRIBUTED_REPORT",
+      "summary": "CeeDee Lamb in concussion protocol after Week 16 exit (shoulder also noted but appears okay per HC). Bijan and Freiermuth confirmed inactive Week 16 as previously designated. Week 17 designations pending practices starting Wednesday. Lineup decisions for Championship week pending further clarity. Intelligence only.",
       "urgency": "HIGH"
     }
   ],
   "expert_signals": [
     {
-      "topic": "Week 16 final injury designations owned players",
+      "topic": "CeeDee Lamb post-Week 16 concussion protocol",
       "status": "ATTRIBUTED_REPORT",
-      "summary": "Bijan OUT confirmed across official and beat sources. Freiermuth OUT confirmed (downgraded Saturday from Q). Judkins return confirmed. Experts note Brian Robinson as Falcons lead back and increased TE roles for Washington/Tonyan. No speculation elevated.",
-      "mongo_impact": "Bijan and Freiermuth OUT require contingency. Sampson usage watch. Intelligence only."
+      "summary": "Multiple beat sources and HC Schottenheimer confirm concussion protocol entry after hard landing. Shoulder/collarbone impact noted but HC indicated it seems okay. Experts flag monitoring protocol steps and Wednesday practice for Week 17 availability. Potential boost for other Cowboys receivers including owned Flournoy.",
+      "mongo_impact": "Owned Lamb availability risk for Week 17. Intelligence only."
     }
   ],
   "material_changes": [
     {
-      "type": "injury_game_status",
-      "player": "Pat Freiermuth",
-      "description": "Officially ruled OUT for Week 16 vs CAR (knee/hamstring). Downgraded from questionable.",
-      "prior_state": "Questionable earlier in week; DNP practices",
-      "status": "CONFIRMED_FACT"
+      "type": "injury_post_game",
+      "player": "CeeDee Lamb",
+      "description": "Entered concussion protocol after Week 16 game exit (apparent shoulder/collarbone on play; HC says shoulder seems okay).",
+      "prior_state": "Healthy entering Week 16; no designation",
+      "status": "ATTRIBUTED_REPORT"
     }
   ],
   "no_material_change": false,
-  "summary": "12:00 AM ET overnight Dec 27 refresh (Week 16). Material change: Pat Freiermuth officially ruled OUT for Week 16 vs Panthers (knee/hamstring; downgraded from Q Saturday). Bijan Robinson remains OUT for Week 16 vs Buccaneers (knee; DNP all week; no structural damage). Quinshon Judkins off injury report and cleared to return (potential reduced role for owned Sampson). ESPN snapshot 13:25Z Dec 26: record 4-10-0, roster 16 including Tre Tucker and Panthers D/ST, FAAB $27 holds. No ownership/FAAB/lineup action. Intelligence only.",
-  "prior_pulse_id": "mongo-grok-pulse-2026-12-26T051500Z",
-  "prior_completed_at": "2026-12-26T05:15:00Z",
-  "source_status_notes": "Official NFL/team OK (final game designations posted). Beat reporting OK. x_direct LIMITED. Experts OK. Analytics LIMITED. ESPN ownership snapshot 2026-12-26T13:25:06Z authoritative for current roster/record/FAAB; no ownership change by this Pulse."
+  "summary": "12:00 AM ET overnight Dec 28 refresh (post-Week 16, Week 17 prep). Material change: CeeDee Lamb entered concussion protocol after late exit in Week 16 loss to Jaguars (hard landing; shoulder/collarbone also impacted but HC Schottenheimer says shoulder seems okay). Bijan Robinson and Pat Freiermuth confirmed inactive for Week 16 as previously reported. ESPN snapshot 16:39Z Dec 27: record 4-10-0, roster 16 including Tre Tucker and Panthers D/ST, FAAB $27 holds. No ownership/FAAB/lineup action. Intelligence only. Week 17 practices begin Wednesday.",
+  "prior_pulse_id": "mongo-grok-pulse-2026-12-27T052000Z",
+  "prior_completed_at": "2026-12-27T05:20:00Z",
+  "source_status_notes": "Official NFL/team and beat reporting OK (HC postgame confirmation on Lamb). x_direct LIMITED. Experts OK. Analytics LIMITED. ESPN ownership snapshot 2026-12-27T16:39:19Z authoritative for current roster/record/FAAB; no ownership change by this Pulse."
 }
