@@ -1,0 +1,163 @@
+{
+ "system": "CLAUDE_MONGO_BRAIN",
+ "season": 2026,
+ "week": 16,
+ "reviewed_at": "2026-12-29T10:46:09-05:00",
+ "best_decisions": [
+  "mongo-2026-w16-add-juwan-001 / claim-juwan-001: Juwan Johnson 11.2 vs Okonkwo 4.6 (+6.6), $0 free agent all week. Not made",
+  "mongo-2026-w16-add-tracy-001: Tracy 6.8 vs Bijan 0.0 (OUT) left in the RB slot (+6.8). Not made",
+  "mongo-2026-w16-lineup-002: Saturday plan would have scored 90.74 vs actual 77.34 (+13.4)"
+ ],
+ "worst_decisions": [
+  "mongo-2026-w16-lineup-001/-002/-003 D/ST: Jets 11.0 recommended over Panthers 16.0 (-5.0) on a 0.44-pt projection edge. James kept Panthers",
+  "mongo-2026-w16-claim-brob-001: $15 for Brian Robinson Jr. would have lost to $25; he scored 5.2"
+ ],
+ "good_process_bad_result": [
+  "Jets D/ST vs NE without Maye (proj 8.78, ECR/NBC higher): 11.0, beaten by Panthers 16.0"
+ ],
+ "bad_process_good_result": [],
+ "missed_opportunities": [
+  "Bijan Robinson started while OUT: 0.0 (any healthy RB: Ekeler 3.5, $0 Tracy 6.8)",
+  "Lamb 11.2 on bench vs Downs 6.2 (FLEX) - third time the Brain flagged Lamb benched",
+  "Juwan Johnson 11.2 ($0 FA) vs Okonkwo 4.6 (TE)",
+  "Restrepo $3 backup claim would have won (cleared waivers) - 7.0 vs Tucker 1.8",
+  "Darnold 13.22 on bench vs Mendoza 11.24 (QB, 1.98)"
+ ],
+ "signals_that_worked": [
+  "Grok Pulse injury designations: Bijan OUT (615-min lead) and Freiermuth OUT (760-min lead), both accurate",
+  "Target-share TE stream: Juwan 20 targets/3 games vs ARI (3rd-most TE points) -> 11.2",
+  "Lamb as must-start: 11.2, 2nd-best non-QB score on the roster"
+ ],
+ "signals_that_failed": [
+  "Tre Tucker ESPN 10.42 -> 1.8",
+  "Mendoza ESPN 26.33 vs TEN -> 11.24",
+  "Burden ESPN 13.58 -> 5.2",
+  "Jets D/ST over Panthers on ECR/NBC ranking (11.0 vs 16.0)"
+ ],
+ "data_quality_issues": [
+  "Week 16 result vs I Loveland Rice Krispies UNKNOWN: ESPN snapshot has no opponent final score; records and points_for for all teams unchanged since W14 (4-10-0, 1672.06), consistent with a post-regular-season/consolation week",
+  "Free-agent target points (Tracy, Juwan, Restrepo, Ayomanor, Robinson Jr.) are FantasyPros PPR from results.json; ESPN league scoring for skill players should match but is not confirmed",
+  "Reconcile still NEEDS_INGEST: 18 ESPN moves since 2026-10-28 not in repository history (repo newest import 2026-10-28T08:11Z); grading used ESPN state"
+ ],
+ "timing_issues": [
+  "Saturday plan (10:28 AM ET) left less than 10 hours to swap Okonkwo (WAS at MIN Sat 8 PM) for Juwan",
+  "No change made by James between Tuesday and kickoff; Sunday 6:13 AM ESPN snapshot showed Saturday's slots unchanged"
+ ],
+ "rule_changes_proposed": [
+  "Near-tie incumbency: a projection gap under ~2 points should not unseat the player already in the slot without role/injury news. Third case (W14 QB, W15 QB/TE, W16 D/ST Jets 8.78 vs Panthers 8.34 -> 11.0 vs 16.0). Meets the 3-case bar; ready for James's approval as learning_rules_v4 - not adopted without it",
+  "OUT-first messaging: when a starter is OUT, the first line of every lineup message is the swap, with one fallback. One case - proposed only"
+ ],
+ "rule_changes_adopted": [],
+ "rules_rejected_due_to_insufficient_sample": [
+  "Handcuff bid scaling (W13): W16 handcuff cleared at $25, above the season RB max $24 - second data point, still proposed",
+  "Top D/ST stream floor $5 (W12), concussion-return discount (W11), QB stream $2-3 (W12), near-tie QB pass-defense write-up (W14): no new case"
+ ],
+ "mongo_metrics": {
+  "recommended_acquisition_vs_actual": [
+   "Brian Robinson Jr. $15 claim: not placed; won by DeVonta Be Kidding Me for $25",
+   "Ayomanor $5 claim: not placed; won by You're a JaGoff for $7 (Bills Mafia $6 runner-up)",
+   "Restrepo $3 backup: not placed; cleared waivers, You're a JaGoff added him for $0 on Dec 24",
+   "Juwan Johnson $6 claim, then $0 add: not made; no rival claimed him",
+   "Tyrone Tracy Jr. $0 add: not made"
+  ],
+  "recommended_faab_vs_actual_and_winning": [
+   "Recommended $15+$5+$6 (+$3 backup); spent $0 ($27 -> $27). Winning bids: Robinson Jr. $25, Ayomanor $7, Juwan none"
+  ],
+  "points_added_above_replacement": [
+   "Brain Saturday plan vs James's lineup: +13.40 (Tracy +6.8, Juwan +6.6, Lamb +5.0, Jets -5.0)",
+   "Brain Sunday plan vs James's lineup: +6.80"
+  ],
+  "starter_bench_differential": [
+   "Week 16: 77.34 started vs 92.22 optimal from the roster = 14.88 left on bench (83.9%); best Brain plan (Saturday, with two $0 adds) 90.74"
+  ],
+  "weeks_retained": [
+   "Tucker 3",
+   "Panthers D/ST 3",
+   "Jets D/ST 6+",
+   "Ekeler 6+",
+   "Mendoza 7+",
+   "Freiermuth 7+ (bench, OUT W16)"
+  ],
+  "drop_timing_and_regret": [
+   "No Tom Brady of Ass drops in Week 16"
+  ],
+  "missed_waiver_opportunities": [
+   "Juwan Johnson ($0, 11.2)",
+   "Xavier Restrepo ($3 claim, 7.0)",
+   "Tyrone Tracy Jr. ($0, 6.8)"
+  ],
+  "roster_value_improvement": []
+ },
+ "result": {
+  "james_points": 77.34,
+  "opponent": "I Loveland Rice Krispies",
+  "opponent_points": null,
+  "outcome": "UNKNOWN",
+  "record_after": "4-10-0 (unchanged in ESPN snapshot)",
+  "margin": null,
+  "source": "data/espn_api/latest.json last_week (observed 2026-12-29T13:25:48Z). Opponent points UNKNOWN: not in the snapshot; points_for unchanged for every team"
+ },
+ "week_grade": "D",
+ "lineup_efficiency": {
+  "starter_points": 77.34,
+  "optimal_points": 92.22,
+  "points_left_on_bench": 14.88,
+  "efficiency_pct": 83.9,
+  "optimal_lineup": "QB Darnold 13.22; RB Sampson 8.6 / Ekeler 3.5; WR McMillan 23.7 / Lamb 11.2; TE Okonkwo 4.6; FLEX Downs 6.2 / Burden 5.2; D/ST Panthers 16.0",
+  "biggest_misses": [
+   "Bijan 0.0 (OUT) started vs Ekeler 3.5 / $0 Tracy 6.8",
+   "Lamb 11.2 benched vs Tucker 1.8 (9.4)",
+   "Darnold 13.22 benched vs Mendoza 11.24 (1.98)"
+  ],
+  "brain_recommended_lineup_points": 84.14,
+  "note": "Brain's final (Sunday) lineup 84.14 incl. $0 Tracy; Saturday plan with Tracy + Juwan 90.74. James made no moves; starting an OUT player cost the most."
+ },
+ "waiver_faab_results": {
+  "faab_start": 27,
+  "faab_end": 27,
+  "paid_claims": 0,
+  "moves": [],
+  "failed_claims": "None in ESPN log for Tom Brady of Ass (other teams' failed bids are logged, so no claims were placed)"
+ },
+ "advice_followed": {
+  "followed": 0,
+  "overrode_partially": 0,
+  "ignored": 7,
+  "detail": "8 decisions: 7 not acted on, Tuesday lineup superseded. James made no lineup or roster changes in Week 16. Only gain from not following: Panthers 16.0 over Jets 11.0 (+5.0)."
+ },
+ "nfl_pulse_performance": {
+  "pulses_considered": 2,
+  "pulses_used": 3,
+  "pulses_rejected": 0,
+  "actions_changed_by_pulse": 1,
+  "successful_changed_actions": 0,
+  "unsuccessful_changed_actions": 0,
+  "average_information_lead_time_minutes": 663,
+  "highly_useful": 0,
+  "useful": 3,
+  "misleading": 0,
+  "late": 0,
+  "category_source_performance": {
+   "INJURY_DESIGNATION / Grok Pulse overnight": "2 facts, both accurate and early (Bijan OUT, Freiermuth OUT); 3 decisions graded USEFUL"
+  },
+  "note": "Two distinct Pulse facts informed three decisions. The one changed action (Freiermuth as the drop) was never executed, so it counts as neither success nor failure."
+ },
+ "season_trend": {
+  "reviewed_decisions": 55,
+  "claude": {
+   "count": 49,
+   "avg_outcome": 2.367,
+   "avg_process": 2.837,
+   "success_rate": 0.429
+  },
+  "prime": {
+   "count": 6,
+   "avg_outcome": 2.5,
+   "avg_process": 3.0,
+   "success_rate": 0.5
+  },
+  "team": "4-10-0 regular season, 1672.06 PF",
+  "note": "Claude improved (outcome 2.24 -> 2.37, process 2.83 -> 2.84, success 0.366 -> 0.429). Bench waste W7 15.2, W8 1.3, W9 12.6, W10 8.1, W11 14.16, W12 5.9, W13 9.6, W14 43.32, W15 21.0, W16 14.88. LINEUP decisions now 2-for-6."
+ },
+ "external_sources": []
+}
