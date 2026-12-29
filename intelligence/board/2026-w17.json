@@ -1,0 +1,873 @@
+{
+ "league": "mongo",
+ "season": 2026,
+ "week": 17,
+ "team": "Tom Brady of Ass (JDD)",
+ "kind": "INTELLIGENCE_BOARD_NOT_A_RECORDED_RECOMMENDATION",
+ "generated_from": {
+  "fantasypros_pulled_at": "2026-12-29T13:26:34+00:00",
+  "roster_source": "ESPN_API",
+  "roster_observed_at": "2026-12-29T13:25:48Z",
+  "espn_observed_at": "2026-12-29T13:25:48Z"
+ },
+ "faab": {
+  "balance": 27
+ },
+ "open_roster_spots": 0,
+ "lineup": {
+  "suggested": [
+   {
+    "slot": "QB",
+    "player": "Fernando Mendoza",
+    "proj": 23.67,
+    "basis": "espn"
+   },
+   {
+    "slot": "RB",
+    "player": "Bijan Robinson",
+    "proj": 19.14,
+    "basis": "espn"
+   },
+   {
+    "slot": "RB",
+    "player": "Dylan Sampson",
+    "proj": 11.28,
+    "basis": "espn"
+   },
+   {
+    "slot": "WR",
+    "player": "CeeDee Lamb",
+    "proj": 20.48,
+    "basis": "espn"
+   },
+   {
+    "slot": "WR",
+    "player": "Tetairoa McMillan",
+    "proj": 15.56,
+    "basis": "espn"
+   },
+   {
+    "slot": "TE",
+    "player": "Pat Freiermuth",
+    "proj": 7.73,
+    "basis": "espn"
+   },
+   {
+    "slot": "FLEX",
+    "player": "Luther Burden III",
+    "proj": 13.26,
+    "basis": "espn"
+   },
+   {
+    "slot": "FLEX",
+    "player": "Tre Tucker",
+    "proj": 8.03,
+    "basis": "espn"
+   },
+   {
+    "slot": "D/ST",
+    "player": "Jets D/ST",
+    "proj": 8.58,
+    "basis": "espn"
+   }
+  ],
+  "changes": {
+   "start": [
+    "CeeDee Lamb",
+    "Jets D/ST",
+    "Pat Freiermuth"
+   ],
+   "bench": [
+    "Chig Okonkwo",
+    "Josh Downs",
+    "Panthers D/ST"
+   ]
+  },
+  "proj_current_starters": 111.32,
+  "proj_suggested": 127.73
+ },
+ "roster": [
+  {
+   "name": "Fernando Mendoza",
+   "position": "QB",
+   "nfl_team": "LV",
+   "current_slot": "QB",
+   "status": "NORMAL",
+   "proj_espn": 23.67,
+   "proj_ppr": 19.98,
+   "ecr_rank": 10.0,
+   "ros_rank": null,
+   "opponent": "at ARI",
+   "matched_fantasypros": true,
+   "unavailable": false,
+   "on_bye": false
+  },
+  {
+   "name": "Sam Darnold",
+   "position": "QB",
+   "nfl_team": "SEA",
+   "current_slot": "BN",
+   "status": "NORMAL",
+   "proj_espn": 18.36,
+   "proj_ppr": 15.62,
+   "ecr_rank": 18.0,
+   "ros_rank": null,
+   "opponent": "at CAR",
+   "matched_fantasypros": true,
+   "unavailable": false,
+   "on_bye": false
+  },
+  {
+   "name": "Bijan Robinson",
+   "position": "RB",
+   "nfl_team": "ATL",
+   "current_slot": "RB",
+   "status": "NORMAL",
+   "proj_espn": 19.14,
+   "proj_ppr": 19.8,
+   "ecr_rank": 158.0,
+   "ros_rank": 10.0,
+   "opponent": "vs. NO",
+   "matched_fantasypros": true,
+   "unavailable": false,
+   "on_bye": false
+  },
+  {
+   "name": "Dylan Sampson",
+   "position": "RB",
+   "nfl_team": "CLE",
+   "current_slot": "RB",
+   "status": "NORMAL",
+   "proj_espn": 11.28,
+   "proj_ppr": 9.43,
+   "ecr_rank": 91.0,
+   "ros_rank": 112.0,
+   "opponent": "vs. IND",
+   "matched_fantasypros": true,
+   "unavailable": false,
+   "on_bye": false
+  },
+  {
+   "name": "Kaelon Black",
+   "position": "RB",
+   "nfl_team": "SF",
+   "current_slot": "BN",
+   "status": "NORMAL",
+   "proj_espn": 6.14,
+   "proj_ppr": 5.27,
+   "ecr_rank": 138.0,
+   "ros_rank": 137.0,
+   "opponent": "vs. PHI",
+   "matched_fantasypros": true,
+   "unavailable": false,
+   "on_bye": false
+  },
+  {
+   "name": "Austin Ekeler",
+   "position": "RB",
+   "nfl_team": "WAS",
+   "current_slot": "BN",
+   "status": "NORMAL",
+   "proj_espn": 5.67,
+   "proj_ppr": 4.61,
+   "ecr_rank": 163.0,
+   "ros_rank": 178.0,
+   "opponent": "at JAC",
+   "matched_fantasypros": true,
+   "unavailable": false,
+   "on_bye": false
+  },
+  {
+   "name": "CeeDee Lamb",
+   "position": "WR",
+   "nfl_team": "DAL",
+   "current_slot": "BN",
+   "status": "NORMAL",
+   "proj_espn": 20.48,
+   "proj_ppr": 20.83,
+   "ecr_rank": 103.0,
+   "ros_rank": 17.0,
+   "opponent": "vs. NYG",
+   "matched_fantasypros": true,
+   "unavailable": false,
+   "on_bye": false
+  },
+  {
+   "name": "Tetairoa McMillan",
+   "position": "WR",
+   "nfl_team": "CAR",
+   "current_slot": "WR",
+   "status": "NORMAL",
+   "proj_espn": 15.56,
+   "proj_ppr": 14.74,
+   "ecr_rank": 24.0,
+   "ros_rank": 22.0,
+   "opponent": "vs. SEA",
+   "matched_fantasypros": true,
+   "unavailable": false,
+   "on_bye": false
+  },
+  {
+   "name": "Luther Burden III",
+   "position": "WR",
+   "nfl_team": "CHI",
+   "current_slot": "WR",
+   "status": "NORMAL",
+   "proj_espn": 13.26,
+   "proj_ppr": 13.75,
+   "ecr_rank": 42.0,
+   "ros_rank": 39.0,
+   "opponent": "vs. DET",
+   "matched_fantasypros": true,
+   "unavailable": false,
+   "on_bye": false
+  },
+  {
+   "name": "Tre Tucker",
+   "position": "WR",
+   "nfl_team": "LV",
+   "current_slot": "FLEX",
+   "status": "NORMAL",
+   "proj_espn": 8.03,
+   "proj_ppr": 10.08,
+   "ecr_rank": 83.0,
+   "ros_rank": 101.0,
+   "opponent": "at ARI",
+   "matched_fantasypros": true,
+   "unavailable": false,
+   "on_bye": false
+  },
+  {
+   "name": "Josh Downs",
+   "position": "WR",
+   "nfl_team": "KC",
+   "current_slot": "FLEX",
+   "status": "NORMAL",
+   "proj_espn": 7.66,
+   "proj_ppr": 9.09,
+   "ecr_rank": 99.0,
+   "ros_rank": 65.0,
+   "opponent": "at LAC",
+   "matched_fantasypros": true,
+   "unavailable": false,
+   "on_bye": false
+  },
+  {
+   "name": "Ryan Flournoy",
+   "position": "WR",
+   "nfl_team": "DAL",
+   "current_slot": "BN",
+   "status": "NORMAL",
+   "proj_espn": 7.38,
+   "proj_ppr": 8.4,
+   "ecr_rank": 106.0,
+   "ros_rank": 87.0,
+   "opponent": "vs. NYG",
+   "matched_fantasypros": true,
+   "unavailable": false,
+   "on_bye": false
+  },
+  {
+   "name": "Pat Freiermuth",
+   "position": "TE",
+   "nfl_team": "PIT",
+   "current_slot": "BN",
+   "status": "NORMAL",
+   "proj_espn": 7.73,
+   "proj_ppr": 8.12,
+   "ecr_rank": 172.0,
+   "ros_rank": 124.0,
+   "opponent": "at TEN",
+   "matched_fantasypros": true,
+   "unavailable": false,
+   "on_bye": false
+  },
+  {
+   "name": "Chig Okonkwo",
+   "position": "TE",
+   "nfl_team": "WAS",
+   "current_slot": "TE",
+   "status": "NORMAL",
+   "proj_espn": 5.21,
+   "proj_ppr": 8.0,
+   "ecr_rank": 131.0,
+   "ros_rank": 119.0,
+   "opponent": "at JAC",
+   "matched_fantasypros": true,
+   "unavailable": false,
+   "on_bye": false
+  },
+  {
+   "name": "Jets D/ST",
+   "position": "D/ST",
+   "nfl_team": "NYJ",
+   "current_slot": "BN",
+   "status": "NORMAL",
+   "proj_espn": 8.58,
+   "proj_ppr": 6.28,
+   "ecr_rank": 12.0,
+   "ros_rank": null,
+   "opponent": "vs. MIN",
+   "matched_fantasypros": true,
+   "unavailable": false,
+   "on_bye": false
+  },
+  {
+   "name": "Panthers D/ST",
+   "position": "D/ST",
+   "nfl_team": "CAR",
+   "current_slot": "D/ST",
+   "status": "NORMAL",
+   "proj_espn": 7.51,
+   "proj_ppr": 5.68,
+   "ecr_rank": 21.0,
+   "ros_rank": null,
+   "opponent": "vs. SEA",
+   "matched_fantasypros": true,
+   "unavailable": false,
+   "on_bye": false
+  }
+ ],
+ "waiver_targets": [
+  {
+   "name": "Caleb Douglas",
+   "position": "WR",
+   "nfl_team": "MIA",
+   "proj": 12.75,
+   "ros_rank": 59.0,
+   "fp_waiver_rank": 3.0,
+   "injury": "ACTIVE",
+   "replaces": "Tre Tucker",
+   "ros_rank_gain": 42.0,
+   "week_proj_gain": 4.72,
+   "priority": "HIGH",
+   "availability": "ESPN_WAIVERS",
+   "espn_pct_owned": 38.2,
+   "fp_waiver_note": "Impressive rookie Caleb Douglas has been the Dolphins' No. 1 receiver all season, but that title hasn't often equated to meaningful fantasy value. In Week 16, it most certainly did. Douglas had 8-180-0 on 13 targets in the Dolphins' 22-20 loss to the Chargers, setting a franchise record for most receiving yards in a game by a Dolphins rookie. Douglas had a 43.3% target share in that contest. The Dolphins have the fewest pass completions in the league, and Miami QBs Malik Willis and Kyle McCord have a combined completion percentage of 56.9%. Still, Douglas has 43-756-3 for the season and has produced 70 or more receiving yards in six of his 12 games, including four of the five games he's played with Willis. The third-round rookie is averaging 17.6 yards per catch and 9.7 yards per target. Douglas and the Dolphins faces the Bills this week. The game is in Miami, so weather conditions should be agreeable. The Bills have allowed the fifth-most fantasy points to wide receivers."
+  },
+  {
+   "name": "Juwan Johnson",
+   "position": "TE",
+   "nfl_team": "NO",
+   "proj": 8.38,
+   "ros_rank": 100.0,
+   "fp_waiver_rank": 6.0,
+   "injury": "ACTIVE",
+   "replaces": "Pat Freiermuth",
+   "ros_rank_gain": 24.0,
+   "week_proj_gain": 0.65,
+   "priority": "MEDIUM",
+   "availability": "ESPN_WAIVERS",
+   "espn_pct_owned": 34.5,
+   "fp_waiver_note": "Saints QB Spencer Rattler has brought Juwan Johnson back to life. In the seven games Johnson played from Week 5 to Week 13, he had 10-88-1 on 18 targets. Over his last three games, Johnson has had 13-167-1 on 19 targets. But Johnson's Week 16 usage was not particularly assuring. His snap share was only 33.9%. Johnson played 13 fewer snaps than rookie TE Oscar Delp and 11 fewer than veteran TE Noah Fant. Johnson drew only one target, but he caught it for a 42-yard touchdown. Johnson might not be a foolproof TE play this week, but veteran fantasy GMs know that foolproof tight ends are rare indeed. Johnson will be ranked as either a low-end TE1 or high-end TE2 this week in a neutral matchup against the Falcons."
+  },
+  {
+   "name": "Reggie Virgil",
+   "position": "WR",
+   "nfl_team": "ARI",
+   "proj": 11.36,
+   "ros_rank": 199.0,
+   "fp_waiver_rank": null,
+   "injury": "ACTIVE",
+   "replaces": "Tre Tucker",
+   "ros_rank_gain": -98.0,
+   "week_proj_gain": 3.33,
+   "priority": "MEDIUM",
+   "availability": "ESPN_WAIVERS",
+   "espn_pct_owned": 4.2,
+   "fp_waiver_note": null
+  },
+  {
+   "name": "Savion Williams",
+   "position": "WR",
+   "nfl_team": "GB",
+   "proj": 10.51,
+   "ros_rank": 177.0,
+   "fp_waiver_rank": 13.0,
+   "injury": "ACTIVE",
+   "replaces": "Tre Tucker",
+   "ros_rank_gain": -76.0,
+   "week_proj_gain": 2.48,
+   "priority": "LOW",
+   "availability": "ESPN_WAIVERS",
+   "espn_pct_owned": 1.0,
+   "fp_waiver_note": "Savion Williams' role has expanded since the Packers lost TE Tucker Kraft to a season-ending knee injury in Week 14. Williams had 6-105-1 on eight targets against the Bears on Christmas Day, and he's had 11-167-1 on 14 targets in his last two games. Big and athletic, Williams could have a bright future. But counting on him in Championship would be dicey with the way WRs Christian Watson and Matthew Golden typically dominate targets for the Packers. Plus, Williams primarily lines up in the slot, and the Packers have a Week 17 matchup with a Texans defense that has allowed the fewest fantasy points per target and second-fewest fantasy points per game to slot receivers, per Fantasy Points Data."
+  },
+  {
+   "name": "Ja'Kobi Lane",
+   "position": "WR",
+   "nfl_team": "BAL",
+   "proj": 10.41,
+   "ros_rank": 96.0,
+   "fp_waiver_rank": 14.0,
+   "injury": "ACTIVE",
+   "replaces": "Tre Tucker",
+   "ros_rank_gain": 5.0,
+   "week_proj_gain": 2.38,
+   "priority": "LOW",
+   "availability": "ESPN_WAIVERS",
+   "espn_pct_owned": 3.8,
+   "fp_waiver_note": "Third-round rookie Jakobi Lane drew a lot of buzz in Ravens training camp and is now starting to make regular weekly contributions. Over his last three games, Lane has had 3-80 against the Buccaneers, 4-63-0 against the Steelers, and 5-78-0 against the Browns. Lane played eight more snaps than Zay Flowers on Sunday and ran the same number of routes (40). Ravens WR Rashod Bateman has been placed on the commissioner's exempt list after being indicted on domestic violence charges. Bateman's absence makes Lane the Ravens' clear No. 2 receiver behind Flowers. Lane might be a waiver option in deeper leagues this week. He gets a Thursday-night date with the Bengals."
+  },
+  {
+   "name": "Jahan Dotson",
+   "position": "WR",
+   "nfl_team": "ATL",
+   "proj": 6.94,
+   "ros_rank": 150.0,
+   "fp_waiver_rank": 15.0,
+   "injury": "ACTIVE",
+   "replaces": "Tre Tucker",
+   "ros_rank_gain": -49.0,
+   "week_proj_gain": -1.09,
+   "priority": "LOW",
+   "availability": "ESPN_WAIVERS",
+   "espn_pct_owned": 2.6,
+   "fp_waiver_note": "Jahan Dotson had 5-77-0 on seven targets against the Buccaneers in Week 16 and had 4-80-1 on seven targets against the Commanders in Week 15. But Falcons alpha receiver Drake London played 22 of Atlanta's 78 offensive snaps in Week 15 before sustaining a concussion, then missed Week 16. If London returns this week, Dotson returns to understudy status. And even if London remains out, it would be hard to trust Dotson in Championship Week with Daniel Jones as his quarterback."
+  },
+  {
+   "name": "Tyrone Tracy Jr.",
+   "position": "RB",
+   "nfl_team": "NYG",
+   "proj": 9.18,
+   "ros_rank": 148.0,
+   "fp_waiver_rank": 16.0,
+   "injury": "ACTIVE",
+   "replaces": "Austin Ekeler",
+   "ros_rank_gain": 30.0,
+   "week_proj_gain": -2.1,
+   "priority": "LOW",
+   "availability": "ESPN_WAIVERS",
+   "espn_pct_owned": 6.0,
+   "fp_waiver_note": null
+  },
+  {
+   "name": "Gunnar Helm",
+   "position": "TE",
+   "nfl_team": "TEN",
+   "proj": 6.36,
+   "ros_rank": 121.0,
+   "fp_waiver_rank": null,
+   "injury": "ACTIVE",
+   "replaces": "Pat Freiermuth",
+   "ros_rank_gain": 3.0,
+   "week_proj_gain": -1.37,
+   "priority": "LOW",
+   "availability": "ESPN_WAIVERS",
+   "espn_pct_owned": 25.7,
+   "fp_waiver_note": null
+  },
+  {
+   "name": "Michael Mayer",
+   "position": "TE",
+   "nfl_team": "LV",
+   "proj": 8.46,
+   "ros_rank": 122.0,
+   "fp_waiver_rank": null,
+   "injury": "QUESTIONABLE",
+   "replaces": "Pat Freiermuth",
+   "ros_rank_gain": 2.0,
+   "week_proj_gain": 0.73,
+   "priority": "LOW",
+   "availability": "ESPN_WAIVERS",
+   "espn_pct_owned": 17.5,
+   "fp_waiver_note": null
+  }
+ ],
+ "unmatched_roster_players": [],
+ "roster_notes": [],
+ "last_week": {
+  "week": 16,
+  "players": [
+   {
+    "name": "Bijan Robinson",
+    "position": "RB",
+    "nfl_team": "ATL",
+    "espn_id": "4430807",
+    "injury_status": "NORMAL",
+    "proj": 0.0,
+    "pct_owned": 99.4,
+    "slot": "RB",
+    "actual": 0.0
+   },
+   {
+    "name": "CeeDee Lamb",
+    "position": "WR",
+    "nfl_team": "DAL",
+    "espn_id": "4241389",
+    "injury_status": "NORMAL",
+    "proj": 20.48,
+    "pct_owned": 99.6,
+    "slot": "BN",
+    "actual": 11.2
+   },
+   {
+    "name": "Tetairoa McMillan",
+    "position": "WR",
+    "nfl_team": "CAR",
+    "espn_id": "4685472",
+    "injury_status": "NORMAL",
+    "proj": 14.23,
+    "pct_owned": 97.8,
+    "slot": "WR",
+    "actual": 23.7
+   },
+   {
+    "name": "Luther Burden III",
+    "position": "WR",
+    "nfl_team": "CHI",
+    "espn_id": "4685278",
+    "injury_status": "NORMAL",
+    "proj": 13.58,
+    "pct_owned": 92.9,
+    "slot": "WR",
+    "actual": 5.2
+   },
+   {
+    "name": "Josh Downs",
+    "position": "WR",
+    "nfl_team": "KC",
+    "espn_id": "4688813",
+    "injury_status": "NORMAL",
+    "proj": 8.52,
+    "pct_owned": 72.0,
+    "slot": "FLEX",
+    "actual": 6.2
+   },
+   {
+    "name": "Dylan Sampson",
+    "position": "RB",
+    "nfl_team": "CLE",
+    "espn_id": "5081397",
+    "injury_status": "NORMAL",
+    "proj": 8.74,
+    "pct_owned": 44.5,
+    "slot": "RB",
+    "actual": 8.6
+   },
+   {
+    "name": "Kaelon Black",
+    "position": "RB",
+    "nfl_team": "SF",
+    "espn_id": "4696044",
+    "injury_status": "NORMAL",
+    "proj": 5.96,
+    "pct_owned": 30.6,
+    "slot": "BN",
+    "actual": 1.0
+   },
+   {
+    "name": "Ryan Flournoy",
+    "position": "WR",
+    "nfl_team": "DAL",
+    "espn_id": "5083754",
+    "injury_status": "NORMAL",
+    "proj": 8.01,
+    "pct_owned": 18.1,
+    "slot": "BN",
+    "actual": 0.0
+   },
+   {
+    "name": "Chig Okonkwo",
+    "position": "TE",
+    "nfl_team": "WAS",
+    "espn_id": "4360635",
+    "injury_status": "NORMAL",
+    "proj": 6.93,
+    "pct_owned": 47.1,
+    "slot": "TE",
+    "actual": 4.6
+   },
+   {
+    "name": "Sam Darnold",
+    "position": "QB",
+    "nfl_team": "SEA",
+    "espn_id": "3912547",
+    "injury_status": "NORMAL",
+    "proj": 16.25,
+    "pct_owned": 37.5,
+    "slot": "BN",
+    "actual": 13.22
+   },
+   {
+    "name": "Fernando Mendoza",
+    "position": "QB",
+    "nfl_team": "LV",
+    "espn_id": "4837248",
+    "injury_status": "NORMAL",
+    "proj": 26.33,
+    "pct_owned": 65.0,
+    "slot": "QB",
+    "actual": 11.24
+   },
+   {
+    "name": "Pat Freiermuth",
+    "position": "TE",
+    "nfl_team": "PIT",
+    "espn_id": "4361411",
+    "injury_status": "NORMAL",
+    "proj": 0.0,
+    "pct_owned": 36.5,
+    "slot": "BN",
+    "actual": 0.0
+   },
+   {
+    "name": "Austin Ekeler",
+    "position": "RB",
+    "nfl_team": "WAS",
+    "espn_id": "3068267",
+    "injury_status": "NORMAL",
+    "proj": 6.33,
+    "pct_owned": 13.8,
+    "slot": "BN",
+    "actual": 3.5
+   },
+   {
+    "name": "Jets D/ST",
+    "position": "D/ST",
+    "nfl_team": "NYJ",
+    "espn_id": "-16020",
+    "injury_status": "NORMAL",
+    "proj": 8.78,
+    "pct_owned": 27.8,
+    "slot": "BN",
+    "actual": 11.0
+   },
+   {
+    "name": "Tre Tucker",
+    "position": "WR",
+    "nfl_team": "LV",
+    "espn_id": "4428718",
+    "injury_status": "NORMAL",
+    "proj": 10.42,
+    "pct_owned": 38.0,
+    "slot": "FLEX",
+    "actual": 1.8
+   },
+   {
+    "name": "Panthers D/ST",
+    "position": "D/ST",
+    "nfl_team": "CAR",
+    "espn_id": "-16029",
+    "injury_status": "NORMAL",
+    "proj": 8.34,
+    "pct_owned": 16.7,
+    "slot": "D/ST",
+    "actual": 16.0
+   }
+  ],
+  "starter_points": 77.34
+ },
+ "matchup": {
+  "week": 17,
+  "opponent_team_id": 7,
+  "opponent": "SHOWSTOPPERS",
+  "opponent_abbrev": "BE3",
+  "opponent_record": "4-10-0",
+  "opponent_points_for": 1579.56,
+  "my_proj": 111.32,
+  "opponent_proj": 125.55,
+  "opponent_starters": [
+   {
+    "slot": "WR",
+    "name": "Malik Nabers",
+    "nfl_team": "NYG",
+    "proj": 16.92,
+    "injury_status": "NORMAL"
+   },
+   {
+    "slot": "WR",
+    "name": "Jameson Williams",
+    "nfl_team": "DET",
+    "proj": 13.12,
+    "injury_status": "NORMAL"
+   },
+   {
+    "slot": "RB",
+    "name": "Kyren Williams",
+    "nfl_team": "LAR",
+    "proj": 11.22,
+    "injury_status": "NORMAL"
+   },
+   {
+    "slot": "RB",
+    "name": "Blake Corum",
+    "nfl_team": "LAR",
+    "proj": 19.11,
+    "injury_status": "NORMAL"
+   },
+   {
+    "slot": "FLEX",
+    "name": "Tony Pollard",
+    "nfl_team": "TEN",
+    "proj": 16.91,
+    "injury_status": "NORMAL"
+   },
+   {
+    "slot": "FLEX",
+    "name": "Jakobi Meyers",
+    "nfl_team": "JAX",
+    "proj": 10.53,
+    "injury_status": "NORMAL"
+   },
+   {
+    "slot": "TE",
+    "name": "Kyle Pitts Sr.",
+    "nfl_team": "ATL",
+    "proj": 8.11,
+    "injury_status": "NORMAL"
+   },
+   {
+    "slot": "QB",
+    "name": "Jordan Love",
+    "nfl_team": "GB",
+    "proj": 21.4,
+    "injury_status": "NORMAL"
+   },
+   {
+    "slot": "D/ST",
+    "name": "Browns D/ST",
+    "nfl_team": "CLE",
+    "proj": 8.23,
+    "injury_status": "NORMAL"
+   }
+  ]
+ },
+ "faab_market": {
+  "by_position": {
+   "D/ST": {
+    "claims": 28,
+    "paid_claims": 28,
+    "median": 3.0,
+    "p75": 3.0,
+    "max": 7
+   },
+   "QB": {
+    "claims": 20,
+    "paid_claims": 20,
+    "median": 3.0,
+    "p75": 8.0,
+    "max": 13
+   },
+   "RB": {
+    "claims": 28,
+    "paid_claims": 28,
+    "median": 9.0,
+    "p75": 14.0,
+    "max": 25
+   },
+   "TE": {
+    "claims": 17,
+    "paid_claims": 17,
+    "median": 6.0,
+    "p75": 7.0,
+    "max": 9
+   },
+   "WR": {
+    "claims": 33,
+    "paid_claims": 33,
+    "median": 5.0,
+    "p75": 8.0,
+    "max": 19
+   }
+  },
+  "budgets": [
+   {
+    "team": "Joe's Finest Team",
+    "abbrev": "JFT",
+    "remaining": 100,
+    "spent": 0
+   },
+   {
+    "team": "Geno Smith",
+    "abbrev": "GENO",
+    "remaining": 79,
+    "spent": 21
+   },
+   {
+    "team": "Horton",
+    "abbrev": "CCT",
+    "remaining": 71,
+    "spent": 29
+   },
+   {
+    "team": "$Cmoney$",
+    "abbrev": "C$",
+    "remaining": 52,
+    "spent": 48
+   },
+   {
+    "team": "DeVonta Be Kidding Me",
+    "abbrev": "ME",
+    "remaining": 46,
+    "spent": 54
+   },
+   {
+    "team": "Bills Mafia",
+    "abbrev": "BM",
+    "remaining": 40,
+    "spent": 60
+   },
+   {
+    "team": "I Loveland Rice Krispies",
+    "abbrev": "AAGD",
+    "remaining": 30,
+    "spent": 70
+   },
+   {
+    "team": "Tom Brady of Ass",
+    "abbrev": "JDD",
+    "remaining": 27,
+    "spent": 73
+   },
+   {
+    "team": "SHOWSTOPPERS",
+    "abbrev": "BE3",
+    "remaining": 22,
+    "spent": 78
+   },
+   {
+    "team": "T.N.T",
+    "abbrev": "FFT",
+    "remaining": 16,
+    "spent": 84
+   },
+   {
+    "team": "Justmyluck3",
+    "abbrev": "J3",
+    "remaining": 15,
+    "spent": 85
+   },
+   {
+    "team": "You're a JaGoff",
+    "abbrev": "PbP",
+    "remaining": 5,
+    "spent": 95
+   }
+  ],
+  "median_overpay_vs_runner_up": 2.0,
+  "observed_at": "2026-12-29T13:25:48Z"
+ },
+ "reconcile_status": {
+  "status": "NEEDS_INGEST",
+  "unlogged_moves": 18,
+  "roster_diff": {
+   "on_espn_not_in_repo": [
+    "Austin Ekeler",
+    "Fernando Mendoza",
+    "Jets D/ST",
+    "Panthers D/ST",
+    "Pat Freiermuth",
+    "Tre Tucker"
+   ],
+   "in_repo_not_on_espn": [
+    "Bam Knight",
+    "Commanders D/ST",
+    "J.J. McCarthy",
+    "Keaton Mitchell",
+    "Kendre Miller",
+    "Kyler Murray"
+   ]
+  }
+ }
+}

@@ -2,7 +2,7 @@
  "league": "mongo",
  "espn_league_id": "1470431049",
  "season": 2026,
- "observed_at": "2026-12-29T11:13:49Z",
+ "observed_at": "2026-12-29T13:25:48Z",
  "scoring_period": 17,
  "authority": "ESPN current ownership evidence as of observed_at (read-only API). Does not by itself write transactions; availability must be re-checked before a claim.",
  "faab_budget": 100,
@@ -115,7 +115,7 @@
     "espn_id": "4360635",
     "injury_status": "NORMAL",
     "proj": 5.21,
-    "pct_owned": 47.2,
+    "pct_owned": 47.1,
     "slot": "TE"
    },
    {
@@ -2175,7 +2175,7 @@
    "espn_id": "4035538",
    "injury_status": "INJURY_RESERVE",
    "proj": 0.0,
-   "pct_owned": 49.2,
+   "pct_owned": 49.1,
    "status": "WAIVERS"
   },
   {
@@ -2405,7 +2405,7 @@
    "espn_id": "4686728",
    "injury_status": "ACTIVE",
    "proj": 6.36,
-   "pct_owned": 25.8,
+   "pct_owned": 25.7,
    "status": "WAIVERS"
   },
   {
@@ -2483,7 +2483,7 @@
    "position": "WR",
    "nfl_team": "JAX",
    "espn_id": "4685415",
-   "injury_status": "OUT",
+   "injury_status": "QUESTIONABLE",
    "proj": 2.54,
    "pct_owned": 21.7,
    "status": "WAIVERS"
@@ -2523,7 +2523,7 @@
    "position": "RB",
    "nfl_team": "DET",
    "espn_id": "4361529",
-   "injury_status": "OUT",
+   "injury_status": "QUESTIONABLE",
    "proj": 1.84,
    "pct_owned": 18.1,
    "status": "WAIVERS"
@@ -2533,7 +2533,7 @@
    "position": "TE",
    "nfl_team": "LV",
    "espn_id": "4429086",
-   "injury_status": "OUT",
+   "injury_status": "QUESTIONABLE",
    "proj": 8.46,
    "pct_owned": 17.5,
    "status": "WAIVERS"
@@ -2553,9 +2553,9 @@
    "position": "TE",
    "nfl_team": "CAR",
    "espn_id": "2576925",
-   "injury_status": "OUT",
+   "injury_status": "QUESTIONABLE",
    "proj": 6.25,
-   "pct_owned": 16.2,
+   "pct_owned": 16.1,
    "status": "WAIVERS"
   },
   {
@@ -2793,7 +2793,7 @@
    "position": "WR",
    "nfl_team": "PHI",
    "espn_id": "4715355",
-   "injury_status": "OUT",
+   "injury_status": "QUESTIONABLE",
    "proj": 6.76,
    "pct_owned": 5.4,
    "status": "WAIVERS"
@@ -3013,7 +3013,7 @@
    "position": "RB",
    "nfl_team": "PHI",
    "espn_id": "4431545",
-   "injury_status": "OUT",
+   "injury_status": "QUESTIONABLE",
    "proj": 6.28,
    "pct_owned": 2.6,
    "status": "WAIVERS"
@@ -3343,7 +3343,7 @@
    "position": "QB",
    "nfl_team": "ARI",
    "espn_id": "4428512",
-   "injury_status": "OUT",
+   "injury_status": "QUESTIONABLE",
    "proj": 0.0,
    "pct_owned": 1.1,
    "status": "WAIVERS"
@@ -3423,7 +3423,7 @@
    "position": "WR",
    "nfl_team": "NYG",
    "espn_id": "4040655",
-   "injury_status": "OUT",
+   "injury_status": "QUESTIONABLE",
    "proj": 6.47,
    "pct_owned": 0.9,
    "status": "WAIVERS"
@@ -3789,6 +3789,16 @@
    "status": "WAIVERS"
   },
   {
+   "name": "Brevyn Spann-Ford",
+   "position": "TE",
+   "nfl_team": "DAL",
+   "espn_id": "4360967",
+   "injury_status": "ACTIVE",
+   "proj": 5.63,
+   "pct_owned": 0.3,
+   "status": "WAIVERS"
+  },
+  {
    "name": "Cole Kmet",
    "position": "TE",
    "nfl_team": "CHI",
@@ -3815,16 +3825,6 @@
    "espn_id": "4597703",
    "injury_status": "ACTIVE",
    "proj": 0.44,
-   "pct_owned": 0.3,
-   "status": "WAIVERS"
-  },
-  {
-   "name": "Brevyn Spann-Ford",
-   "position": "TE",
-   "nfl_team": "DAL",
-   "espn_id": "4360967",
-   "injury_status": "ACTIVE",
-   "proj": 5.63,
    "pct_owned": 0.3,
    "status": "WAIVERS"
   },
@@ -3943,7 +3943,7 @@
    "position": "RB",
    "nfl_team": "JAX",
    "espn_id": "4911851",
-   "injury_status": "OUT",
+   "injury_status": "QUESTIONABLE",
    "proj": 0.83,
    "pct_owned": 0.3,
    "status": "WAIVERS"
@@ -4143,7 +4143,7 @@
    "position": "WR",
    "nfl_team": "NO",
    "espn_id": "4698597",
-   "injury_status": "OUT",
+   "injury_status": "DOUBTFUL",
    "proj": 0.0,
    "pct_owned": 0.2,
    "status": "WAIVERS"
@@ -4717,7 +4717,7 @@
     "espn_id": "4360635",
     "injury_status": "NORMAL",
     "proj": 6.93,
-    "pct_owned": 47.2,
+    "pct_owned": 47.1,
     "slot": "TE",
     "actual": 4.6
    },
