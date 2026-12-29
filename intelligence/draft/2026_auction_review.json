@@ -1,7 +1,7 @@
 {
  "league": "mongo",
  "season": 2026,
- "observed_at": "2026-12-28T11:13:46Z",
+ "observed_at": "2026-12-29T11:13:54Z",
  "kind": "INTELLIGENCE_AUCTION_REVIEW_FOR_NEXT_DRAFT",
  "auction_budget": 200,
  "by_position": {
@@ -64,7 +64,7 @@
    "tiers": {
     "$30+": {
      "count": 16,
-     "median_points": 215.9
+     "median_points": 219.2
     },
     "$10-29": {
      "count": 13,
@@ -110,7 +110,7 @@
    "total_spent": 32,
    "median_price": 1.5,
    "max_price": 5,
-   "median_points": 113.5,
+   "median_points": 116.5,
    "tiers": {
     "$30+": {
      "count": 0,
@@ -126,7 +126,7 @@
     },
     "$1": {
      "count": 8,
-     "median_points": 114.0
+     "median_points": 117.0
     }
    }
   }
@@ -145,12 +145,12 @@
    "nominated_by": "SHOWSTOPPERS",
    "keeper": false,
    "season_points": 202.9,
-   "season_proj": 27.87,
+   "season_proj": 27.86,
    "pts_per_dollar": 202.9,
    "price_rank": 57,
-   "points_rank": 16,
-   "rank_gain": 41,
-   "value_label": "paid like WR57, scored like WR16"
+   "points_rank": 17,
+   "rank_gain": 40,
+   "value_label": "paid like WR57, scored like WR17"
   },
   {
    "pick": 179,
@@ -205,7 +205,7 @@
    "nominated_by": "Bills Mafia",
    "keeper": false,
    "season_points": 149.2,
-   "season_proj": 23.17,
+   "season_proj": 23.84,
    "pts_per_dollar": 149.2,
    "price_rank": 60,
    "points_rank": 26,
@@ -225,7 +225,7 @@
    "nominated_by": "You're a JaGoff",
    "keeper": false,
    "season_points": 365.2,
-   "season_proj": 45.78,
+   "season_proj": 45.77,
    "pts_per_dollar": 60.87,
    "price_rank": 35,
    "points_rank": 2,
@@ -245,7 +245,7 @@
    "nominated_by": "Justmyluck3",
    "keeper": false,
    "season_points": 187.3,
-   "season_proj": 22.05,
+   "season_proj": 22.45,
    "pts_per_dollar": 187.3,
    "price_rank": 53,
    "points_rank": 20,
@@ -265,7 +265,7 @@
    "nominated_by": "Joe's Finest Team",
    "keeper": false,
    "season_points": 266.7,
-   "season_proj": 32.18,
+   "season_proj": 32.19,
    "pts_per_dollar": 53.34,
    "price_rank": 38,
    "points_rank": 7,
@@ -285,7 +285,7 @@
    "nominated_by": "I Loveland Rice Krispies",
    "keeper": false,
    "season_points": 163.2,
-   "season_proj": 20.6,
+   "season_proj": 21.25,
    "pts_per_dollar": 163.2,
    "price_rank": 58,
    "points_rank": 27,
@@ -305,12 +305,12 @@
    "nominated_by": "SHOWSTOPPERS",
    "keeper": false,
    "season_points": 276.86,
-   "season_proj": 31.82,
+   "season_proj": 31.83,
    "pts_per_dollar": 30.76,
    "price_rank": 33,
-   "points_rank": 4,
-   "rank_gain": 29,
-   "value_label": "paid like WR33, scored like WR4"
+   "points_rank": 5,
+   "rank_gain": 28,
+   "value_label": "paid like WR33, scored like WR5"
   },
   {
    "pick": 165,
@@ -365,7 +365,7 @@
    "nominated_by": "Bills Mafia",
    "keeper": false,
    "season_points": 132.9,
-   "season_proj": 24.58,
+   "season_proj": 24.57,
    "pts_per_dollar": 132.9,
    "price_rank": 61,
    "points_rank": 36,
@@ -467,7 +467,7 @@
    "nominated_by": "Horton",
    "keeper": false,
    "season_points": 67.2,
-   "season_proj": 24.29,
+   "season_proj": 24.28,
    "pts_per_dollar": 2.4,
    "price_rank": 15,
    "points_rank": 47,
@@ -607,7 +607,7 @@
    "nominated_by": "Justmyluck3",
    "keeper": false,
    "season_points": 106.0,
-   "season_proj": 24.16,
+   "season_proj": 0.0,
    "pts_per_dollar": 5.58,
    "price_rank": 21,
    "points_rank": 43,
@@ -668,7 +668,7 @@
    "one_dollar_players": 1,
    "most_expensive": "Derrick Henry",
    "most_expensive_price": 44,
-   "season_points_drafted": 2550.9
+   "season_points_drafted": 2556.4
   },
   {
    "team_id": 1,
@@ -704,25 +704,7 @@
    "one_dollar_players": 8,
    "most_expensive": "Amon-Ra St. Brown",
    "most_expensive_price": 55,
-   "season_points_drafted": 2471.2
-  },
-  {
-   "team_id": 4,
-   "team": "You're a JaGoff",
-   "abbrev": "PbP",
-   "spent": 200,
-   "position_split": {
-    "QB": 4,
-    "RB": 79,
-    "WR": 111,
-    "TE": 4,
-    "D/ST": 2
-   },
-   "top3_share": 0.6,
-   "one_dollar_players": 7,
-   "most_expensive": "Jonathan Taylor",
-   "most_expensive_price": 50,
-   "season_points_drafted": 2450.7
+   "season_points_drafted": 2488.6
   },
   {
    "team_id": 5,
@@ -740,7 +722,25 @@
    "one_dollar_players": 7,
    "most_expensive": "Kenneth Walker III",
    "most_expensive_price": 39,
-   "season_points_drafted": 2436.5
+   "season_points_drafted": 2471.3
+  },
+  {
+   "team_id": 4,
+   "team": "You're a JaGoff",
+   "abbrev": "PbP",
+   "spent": 200,
+   "position_split": {
+    "QB": 4,
+    "RB": 79,
+    "WR": 111,
+    "TE": 4,
+    "D/ST": 2
+   },
+   "top3_share": 0.6,
+   "one_dollar_players": 7,
+   "most_expensive": "Jonathan Taylor",
+   "most_expensive_price": 50,
+   "season_points_drafted": 2467.7
   },
   {
    "team_id": 12,
@@ -758,7 +758,7 @@
    "one_dollar_players": 3,
    "most_expensive": "Jahmyr Gibbs",
    "most_expensive_price": 67,
-   "season_points_drafted": 2320.5
+   "season_points_drafted": 2346.9
   },
   {
    "team_id": 6,
@@ -812,7 +812,7 @@
    "one_dollar_players": 5,
    "most_expensive": "A.J. Brown",
    "most_expensive_price": 44,
-   "season_points_drafted": 1933.9
+   "season_points_drafted": 1956.5
   },
   {
    "team_id": 2,
@@ -886,7 +886,7 @@
     "nominated_by": "Justmyluck3",
     "keeper": false,
     "season_points": 322.8,
-    "season_proj": 42.84,
+    "season_proj": 40.52,
     "pts_per_dollar": 6.09,
     "price_rank": 5,
     "points_rank": 2,
@@ -926,12 +926,12 @@
     "nominated_by": "Bills Mafia",
     "keeper": false,
     "season_points": 270.1,
-    "season_proj": 32.83,
+    "season_proj": 32.82,
     "pts_per_dollar": 15.01,
     "price_rank": 22,
-    "points_rank": 5,
-    "rank_gain": 17,
-    "value_label": "paid like WR22, scored like WR5"
+    "points_rank": 6,
+    "rank_gain": 16,
+    "value_label": "paid like WR22, scored like WR6"
    },
    {
     "pick": 63,
@@ -946,12 +946,12 @@
     "nominated_by": "I Loveland Rice Krispies",
     "keeper": false,
     "season_points": 202.1,
-    "season_proj": 25.54,
+    "season_proj": 25.53,
     "pts_per_dollar": 20.21,
     "price_rank": 29,
-    "points_rank": 17,
-    "rank_gain": 12,
-    "value_label": "paid like WR29, scored like WR17"
+    "points_rank": 18,
+    "rank_gain": 11,
+    "value_label": "paid like WR29, scored like WR18"
    },
    {
     "pick": 76,
@@ -1026,7 +1026,7 @@
     "nominated_by": "Tom Brady of Ass",
     "keeper": false,
     "season_points": 102.4,
-    "season_proj": 10.28,
+    "season_proj": 11.16,
     "pts_per_dollar": 102.4,
     "price_rank": 12,
     "points_rank": 16,
@@ -1046,7 +1046,7 @@
     "nominated_by": "Tom Brady of Ass",
     "keeper": false,
     "season_points": 80.0,
-    "season_proj": 13.27,
+    "season_proj": 13.24,
     "pts_per_dollar": 80.0,
     "price_rank": 9,
     "points_rank": 15,
@@ -1066,7 +1066,7 @@
     "nominated_by": "You're a JaGoff",
     "keeper": false,
     "season_points": 117.0,
-    "season_proj": 15.73,
+    "season_proj": 15.68,
     "pts_per_dollar": 117.0,
     "price_rank": 10,
     "points_rank": 7,
@@ -1126,7 +1126,7 @@
     "nominated_by": "$Cmoney$",
     "keeper": false,
     "season_points": 61.1,
-    "season_proj": 19.6,
+    "season_proj": 19.57,
     "pts_per_dollar": 61.1,
     "price_rank": 62,
     "points_rank": 57,
