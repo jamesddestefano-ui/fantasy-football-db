@@ -1,14 +1,8 @@
 {
  "league": "mongo",
- "observed_at": "2026-12-29T13:25:48Z",
+ "observed_at": "2026-12-30T11:13:00Z",
  "kind": "INTELLIGENCE_FAAB_MARKET",
  "budgets": [
-  {
-   "team": "Joe's Finest Team",
-   "abbrev": "JFT",
-   "remaining": 100,
-   "spent": 0
-  },
   {
    "team": "Geno Smith",
    "abbrev": "GENO",
@@ -20,6 +14,12 @@
    "abbrev": "CCT",
    "remaining": 71,
    "spent": 29
+  },
+  {
+   "team": "Joe's Finest Team",
+   "abbrev": "JFT",
+   "remaining": 59,
+   "spent": 41
   },
   {
    "team": "$Cmoney$",
@@ -36,8 +36,8 @@
   {
    "team": "Bills Mafia",
    "abbrev": "BM",
-   "remaining": 40,
-   "spent": 60
+   "remaining": 35,
+   "spent": 65
   },
   {
    "team": "I Loveland Rice Krispies",
@@ -72,28 +72,28 @@
   {
    "team": "You're a JaGoff",
    "abbrev": "PbP",
-   "remaining": 5,
-   "spent": 95
+   "remaining": 0,
+   "spent": 100
   }
  ],
  "by_position": {
   "D/ST": {
-   "claims": 28,
-   "paid_claims": 28,
+   "claims": 29,
+   "paid_claims": 29,
    "median": 3.0,
    "p75": 3.0,
    "max": 7
   },
   "QB": {
-   "claims": 20,
-   "paid_claims": 20,
+   "claims": 21,
+   "paid_claims": 21,
    "median": 3.0,
    "p75": 8.0,
    "max": 13
   },
   "RB": {
-   "claims": 28,
-   "paid_claims": 28,
+   "claims": 29,
+   "paid_claims": 29,
    "median": 9.0,
    "p75": 14.0,
    "max": 25
@@ -106,11 +106,11 @@
    "max": 9
   },
   "WR": {
-   "claims": 33,
-   "paid_claims": 33,
-   "median": 5.0,
+   "claims": 34,
+   "paid_claims": 34,
+   "median": 5.5,
    "p75": 8.0,
-   "max": 19
+   "max": 41
   }
  },
  "by_week": {
@@ -193,9 +193,29 @@
    "claims": 5,
    "spent": 40,
    "max": 25
+  },
+  "17": {
+   "claims": 4,
+   "spent": 51,
+   "max": 41
   }
  },
  "top_claims": [
+  {
+   "processed_at": "2026-12-30T08:56:24Z",
+   "week": 17,
+   "player": "Caleb Douglas",
+   "position": "WR",
+   "nfl_team": "MIA",
+   "team": "Joe's Finest Team",
+   "team_id": 13,
+   "winning_bid": 41,
+   "losing_bids": [
+    25
+   ],
+   "runner_up_bid": 25,
+   "overpay_vs_runner_up": 16
+  },
   {
    "processed_at": "2026-12-23T08:51:30Z",
    "week": 16,
@@ -415,19 +435,6 @@
    ],
    "runner_up_bid": 4,
    "overpay_vs_runner_up": 8
-  },
-  {
-   "processed_at": "2026-10-07T07:34:14Z",
-   "week": 5,
-   "player": "Dohnte Meyers",
-   "position": "WR",
-   "nfl_team": "CIN",
-   "team": "Justmyluck3",
-   "team_id": 3,
-   "winning_bid": 11,
-   "losing_bids": [],
-   "runner_up_bid": null,
-   "overpay_vs_runner_up": null
   }
  ],
  "median_overpay_vs_runner_up": 2.0,
@@ -2259,6 +2266,60 @@
    "team": "DeVonta Be Kidding Me",
    "team_id": 8,
    "winning_bid": 25,
+   "losing_bids": [],
+   "runner_up_bid": null,
+   "overpay_vs_runner_up": null
+  },
+  {
+   "processed_at": "2026-12-30T08:56:24Z",
+   "week": 17,
+   "player": "Tyrone Tracy Jr.",
+   "position": "RB",
+   "nfl_team": "NYG",
+   "team": "Bills Mafia",
+   "team_id": 10,
+   "winning_bid": 2,
+   "losing_bids": [],
+   "runner_up_bid": null,
+   "overpay_vs_runner_up": null
+  },
+  {
+   "processed_at": "2026-12-30T08:56:24Z",
+   "week": 17,
+   "player": "Spencer Rattler",
+   "position": "QB",
+   "nfl_team": "NO",
+   "team": "Bills Mafia",
+   "team_id": 10,
+   "winning_bid": 3,
+   "losing_bids": [],
+   "runner_up_bid": null,
+   "overpay_vs_runner_up": null
+  },
+  {
+   "processed_at": "2026-12-30T08:56:24Z",
+   "week": 17,
+   "player": "Caleb Douglas",
+   "position": "WR",
+   "nfl_team": "MIA",
+   "team": "Joe's Finest Team",
+   "team_id": 13,
+   "winning_bid": 41,
+   "losing_bids": [
+    25
+   ],
+   "runner_up_bid": 25,
+   "overpay_vs_runner_up": 16
+  },
+  {
+   "processed_at": "2026-12-30T08:56:24Z",
+   "week": 17,
+   "player": "Rams D/ST",
+   "position": "D/ST",
+   "nfl_team": "LAR",
+   "team": "You're a JaGoff",
+   "team_id": 4,
+   "winning_bid": 5,
    "losing_bids": [],
    "runner_up_bid": null,
    "overpay_vs_runner_up": null
