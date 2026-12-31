@@ -3,12 +3,12 @@
   "espn_league_id": "1470431049",
   "espn_team_id": 2,
   "team": "Tom Brady of Ass / JDD",
-  "pulse_id": "mongo-grok-pulse-2026-12-31T071200Z",
-  "generated_at": "2026-12-31T07:05:00Z",
-  "completed_at": "2026-12-31T07:12:00Z",
+  "pulse_id": "mongo-grok-pulse-2026-12-31T110500Z",
+  "generated_at": "2026-12-31T11:00:00Z",
+  "completed_at": "2026-12-31T11:05:00Z",
   "week": 17,
   "season": 2026,
-  "run_type": "overnight_2am_et",
+  "run_type": "overnight_6am_et",
   "source_status": {
     "official_nfl_team": "OK",
     "beat_reporting": "OK",
@@ -26,7 +26,7 @@
     "props_touched": false
   },
   "roster_context": {
-    "source": "Authenticated ESPN snapshot data/espn_api/latest.json observed_at 2026-12-30T11:13:00Z. FAAB remaining $27. Record 4-10-0. Roster 16 players (Tre Tucker and Panthers D/ST on roster). Intelligence only. Overnight Thursday Dec 31 ~2:12 AM ET. Post-Week 16, Week 17 prep. No ownership or FAAB change by this Pulse.",
+    "source": "Authenticated ESPN snapshot data/espn_api/latest.json observed_at 2026-12-30T11:13:00Z. FAAB remaining $27. Record 4-10-0. Roster 16 players (Tre Tucker and Panthers D/ST on roster). Intelligence only. Overnight Thursday Dec 31 ~6:05 AM ET. Post-Week 16, Week 17 prep. No ownership or FAAB change by this Pulse.",
     "faab_remaining": 27,
     "roster_count": 16,
     "record": "4-10-0",
@@ -37,7 +37,7 @@
       "player": "CeeDee Lamb",
       "team": "DAL",
       "status": "ATTRIBUTED_REPORT",
-      "summary": "Remains in concussion protocol. HC Brian Schottenheimer confirmed Wednesday that Lamb is still in protocol. Did not practice (DNP) on Wednesday Dec 30. No designation yet for Week 17 vs Giants. Status TBD pending further protocol progression and practice participation later in the week.",
+      "summary": "Remains in concussion protocol. HC Brian Schottenheimer confirmed Wednesday that Lamb is still in protocol. Did not practice (DNP) on Wednesday Dec 30. No new Thursday updates or practice reports as of ~6 AM ET Dec 31. No designation yet for Week 17 vs Giants. Status TBD pending further protocol progression and practice participation later in the week.",
       "mongo_impact": "OWNED WR (bench). Potential reduced availability Week 17. Increases role for owned Ryan Flournoy if limited. Intelligence only.",
       "urgency": "HIGH",
       "availability": "OWNED",
@@ -47,7 +47,7 @@
       "player": "Bijan Robinson",
       "team": "ATL",
       "status": "ATTRIBUTED_REPORT",
-      "summary": "Returned to full practice participation Wednesday. Said he will play Week 17 vs Saints. Knee issue described as bursa sac (no structural damage per imaging). HC Stefanski: trending in the right direction; will play if healthy. No plan to shut down.",
+      "summary": "Returned to full practice participation Wednesday. Said he will play Week 17 vs Saints. Knee issue described as bursa sac (no structural damage per imaging). HC Stefanski: trending in the right direction; will play if healthy. No plan to shut down. No new Thursday updates as of ~6 AM ET.",
       "mongo_impact": "OWNED RB. Positive update for Week 17 availability. Intelligence only.",
       "urgency": "MEDIUM",
       "availability": "OWNED",
@@ -57,7 +57,7 @@
       "player": "Pat Freiermuth",
       "team": "PIT",
       "status": "ATTRIBUTED_REPORT",
-      "summary": "Limited participant in Wednesday walkthrough practice (knee/hamstring). Trending in the right direction after missing Week 16. Hopeful for Week 17 return @ Titans. Status TBD pending further practice participation.",
+      "summary": "Limited participant in Wednesday walkthrough practice (knee/hamstring). Trending in the right direction after missing Week 16. Hopeful for Week 17 return @ Titans. Status TBD pending further practice participation. No new Thursday updates as of ~6 AM ET.",
       "mongo_impact": "OWNED TE. Contingency if needed. Intelligence only.",
       "urgency": "MEDIUM",
       "availability": "OWNED",
@@ -67,7 +67,7 @@
       "player": "Ryan Flournoy",
       "team": "DAL",
       "status": "EXPERT_OPINION",
-      "summary": "Potential increased target share if CeeDee Lamb limited or out due to concussion protocol. Experts flag him as primary Dallas contingency option (slot role). No new injury reports. Wednesday DNP for Lamb elevates the watch.",
+      "summary": "Potential increased target share if CeeDee Lamb limited or out due to concussion protocol. Experts flag him as primary Dallas contingency option (slot role). No new injury reports. Wednesday DNP for Lamb elevates the watch. No overnight changes.",
       "mongo_impact": "OWNED WR. Watch for elevated role Week 17. Intelligence only.",
       "urgency": "MEDIUM",
       "availability": "OWNED"
@@ -76,9 +76,9 @@
   "waiver_signals": [],
   "lineup_signals": [
     {
-      "type": "overnight_2am_post_week16_injury_updates",
+      "type": "overnight_6am_post_week16_injury_holds",
       "status": "ATTRIBUTED_REPORT",
-      "summary": "Wednesday practice reports now available. CeeDee Lamb DNP (still in concussion protocol). Bijan Robinson full practice and says he will play. Pat Freiermuth limited. No overnight further changes. Lineup decisions for Week 17 pending Thursday/Friday practice and official designations. Intelligence only.",
+      "summary": "No new Thursday practice reports or overnight status changes as of ~6 AM ET Dec 31. Wednesday reports hold: CeeDee Lamb DNP (still in concussion protocol). Bijan Robinson full practice and says he will play. Pat Freiermuth limited. Lineup decisions for Week 17 pending Thursday/Friday practice and official designations. Intelligence only.",
       "urgency": "HIGH"
     }
   ],
@@ -86,18 +86,14 @@
     {
       "topic": "Week 17 injury monitoring for owned players",
       "status": "ATTRIBUTED_REPORT",
-      "summary": "Practice reports confirm: Lamb remains in protocol with Wednesday DNP (concerning for Week 17 availability). Bijan full practice + player confirmation he will play (positive). Freiermuth limited and trending up. Experts note Flournoy as key contingency if Lamb sits. No new reports alter the ownership or require action. Intelligence only.",
+      "summary": "No material overnight updates. Practice reports from Wednesday hold: Lamb remains in protocol with Wednesday DNP (concerning for Week 17 availability). Bijan full practice + player confirmation he will play (positive). Freiermuth limited and trending up. Experts note Flournoy as key contingency if Lamb sits. No new reports alter the ownership or require action. Intelligence only.",
       "mongo_impact": "Owned Lamb availability risk elevated; Bijan and Freiermuth looking better for Week 17. Intelligence only."
     }
   ],
-  "material_changes": [
-    "Wednesday practice reports posted: CeeDee Lamb DNP (still in concussion protocol per HC Schottenheimer).",
-    "Bijan Robinson full practice Wednesday; player says he will play Week 17 (bursa sac, no structural).",
-    "Pat Freiermuth limited participant Wednesday (trending up after missing Week 16)."
-  ],
-  "no_material_change": false,
-  "summary": "2:00 AM ET overnight Dec 31 refresh (post-Week 16, Week 17 prep). Material changes vs prior 6 AM ET Dec 30 pulse: Wednesday practice reports available. Lamb still in concussion protocol, DNP Wednesday. Bijan full practice and confirms he will play. Freiermuth limited and trending up. ESPN snapshot updated to 2026-12-30T11:13:00Z: record 4-10-0, roster 16 including Tre Tucker and Panthers D/ST, FAAB $27 holds. No ownership/FAAB/lineup action. Intelligence only.",
-  "prior_pulse_id": "mongo-grok-pulse-2026-12-30T110000Z",
-  "prior_completed_at": "2026-12-30T11:00:00Z",
-  "source_status_notes": "Official NFL/team and beat reporting OK (Wednesday practice reports and HC/player statements). x_direct LIMITED. Experts OK. Analytics LIMITED. ESPN ownership snapshot 2026-12-30T11:13:00Z authoritative for current roster/record/FAAB; no ownership change by this Pulse."
+  "material_changes": [],
+  "no_material_change": true,
+  "summary": "6:00 AM ET overnight Dec 31 refresh (post-Week 16, Week 17 prep). No material changes since prior 2:12 AM ET Dec 31 pulse. Wednesday practice reports hold: CeeDee Lamb still in concussion protocol, DNP Wednesday. Bijan full practice and confirms he will play. Freiermuth limited and trending up. No Thursday practice reports yet. ESPN snapshot remains 2026-12-30T11:13:00Z: record 4-10-0, roster 16 including Tre Tucker and Panthers D/ST, FAAB $27 holds. No ownership/FAAB/lineup action. Intelligence only.",
+  "prior_pulse_id": "mongo-grok-pulse-2026-12-31T071200Z",
+  "prior_completed_at": "2026-12-31T07:12:00Z",
+  "source_status_notes": "Official NFL/team and beat reporting OK (Wednesday practice reports and HC/player statements hold; no overnight changes; Thursday practices not yet reported). x_direct LIMITED. Experts OK. Analytics LIMITED. ESPN ownership snapshot 2026-12-30T11:13:00Z authoritative for current roster/record/FAAB; no ownership change by this Pulse."
 }
