@@ -1,4 +1,4 @@
-# Mongo FAAB market (as of 2027-01-02T11:11:22Z)
+# Mongo FAAB market (as of 2027-01-02T13:25:20Z)
 
 _What Mongo managers actually pay. Use for bid sizing; never availability._
 

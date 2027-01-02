@@ -2,7 +2,7 @@
  "league": "mongo",
  "espn_league_id": "1470431049",
  "season": 2026,
- "observed_at": "2027-01-02T11:11:22Z",
+ "observed_at": "2027-01-02T13:25:20Z",
  "scoring_period": 17,
  "authority": "ESPN current ownership evidence as of observed_at (read-only API). Does not by itself write transactions; availability must be re-checked before a claim.",
  "faab_budget": 100,
@@ -85,7 +85,7 @@
     "espn_id": "5081397",
     "injury_status": "NORMAL",
     "proj": 11.29,
-    "pct_owned": 45.9,
+    "pct_owned": 46.0,
     "slot": "RB"
    },
    {
@@ -95,7 +95,7 @@
     "espn_id": "4696044",
     "injury_status": "NORMAL",
     "proj": 17.29,
-    "pct_owned": 65.7,
+    "pct_owned": 65.8,
     "slot": "BN"
    },
    {
@@ -105,7 +105,7 @@
     "espn_id": "5083754",
     "injury_status": "NORMAL",
     "proj": 10.77,
-    "pct_owned": 20.8,
+    "pct_owned": 20.9,
     "slot": "BN"
    },
    {
@@ -135,7 +135,7 @@
     "espn_id": "4837248",
     "injury_status": "NORMAL",
     "proj": 23.77,
-    "pct_owned": 70.1,
+    "pct_owned": 70.2,
     "slot": "QB"
    },
    {
@@ -2225,7 +2225,7 @@
    "espn_id": "-16018",
    "injury_status": "ACTIVE",
    "proj": 8.31,
-   "pct_owned": 39.0,
+   "pct_owned": 38.9,
    "status": "FREEAGENT"
   },
   {
@@ -2385,7 +2385,7 @@
    "espn_id": "4360689",
    "injury_status": "INJURY_RESERVE",
    "proj": 0.0,
-   "pct_owned": 28.1,
+   "pct_owned": 28.0,
    "status": "FREEAGENT"
   },
   {
@@ -2575,7 +2575,7 @@
    "espn_id": "4686728",
    "injury_status": "ACTIVE",
    "proj": 8.25,
-   "pct_owned": 16.1,
+   "pct_owned": 16.0,
    "status": "FREEAGENT"
   },
   {
@@ -3069,22 +3069,22 @@
    "status": "FREEAGENT"
   },
   {
-   "name": "Will Shipley",
-   "position": "RB",
-   "nfl_team": "PHI",
-   "espn_id": "4431545",
-   "injury_status": "OUT",
-   "proj": 0.0,
-   "pct_owned": 2.5,
-   "status": "FREEAGENT"
-  },
-  {
    "name": "Titans D/ST",
    "position": "D/ST",
    "nfl_team": "TEN",
    "espn_id": "-16010",
    "injury_status": "ACTIVE",
    "proj": 8.02,
+   "pct_owned": 2.5,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Will Shipley",
+   "position": "RB",
+   "nfl_team": "PHI",
+   "espn_id": "4431545",
+   "injury_status": "OUT",
+   "proj": 0.0,
    "pct_owned": 2.5,
    "status": "FREEAGENT"
   },
@@ -3229,6 +3229,16 @@
    "status": "WAIVERS"
   },
   {
+   "name": "Demarcus Robinson",
+   "position": "WR",
+   "nfl_team": "SF",
+   "espn_id": "3043116",
+   "injury_status": "ACTIVE",
+   "proj": 10.2,
+   "pct_owned": 1.8,
+   "status": "FREEAGENT"
+  },
+  {
    "name": "KaVontae Turpin",
    "position": "WR",
    "nfl_team": "DAL",
@@ -3245,16 +3255,6 @@
    "espn_id": "3886598",
    "injury_status": "ACTIVE",
    "proj": 1.69,
-   "pct_owned": 1.8,
-   "status": "FREEAGENT"
-  },
-  {
-   "name": "Demarcus Robinson",
-   "position": "WR",
-   "nfl_team": "SF",
-   "espn_id": "3043116",
-   "injury_status": "ACTIVE",
-   "proj": 10.2,
    "pct_owned": 1.8,
    "status": "FREEAGENT"
   },
@@ -4219,22 +4219,22 @@
    "status": "FREEAGENT"
   },
   {
-   "name": "Lan Larison",
-   "position": "RB",
-   "nfl_team": "NE",
-   "espn_id": "4698253",
-   "injury_status": "ACTIVE",
-   "proj": 0.68,
-   "pct_owned": 0.2,
-   "status": "FREEAGENT"
-  },
-  {
    "name": "Britain Covey",
    "position": "WR",
    "nfl_team": "PHI",
    "espn_id": "3926231",
    "injury_status": "ACTIVE",
    "proj": 2.58,
+   "pct_owned": 0.2,
+   "status": "FREEAGENT"
+  },
+  {
+   "name": "Lan Larison",
+   "position": "RB",
+   "nfl_team": "NE",
+   "espn_id": "4698253",
+   "injury_status": "ACTIVE",
+   "proj": 0.68,
    "pct_owned": 0.2,
    "status": "FREEAGENT"
   },
@@ -4399,6 +4399,16 @@
    "status": "FREEAGENT"
   },
   {
+   "name": "DeAndre Hopkins",
+   "position": "WR",
+   "nfl_team": "FA",
+   "espn_id": "15795",
+   "injury_status": "ACTIVE",
+   "proj": null,
+   "pct_owned": 0.1,
+   "status": "FREEAGENT"
+  },
+  {
    "name": "Elijah Arroyo",
    "position": "TE",
    "nfl_team": "SEA",
@@ -4425,16 +4435,6 @@
    "espn_id": "4259305",
    "injury_status": "ACTIVE",
    "proj": 1.99,
-   "pct_owned": 0.1,
-   "status": "FREEAGENT"
-  },
-  {
-   "name": "DeAndre Hopkins",
-   "position": "WR",
-   "nfl_team": "FA",
-   "espn_id": "15795",
-   "injury_status": "ACTIVE",
-   "proj": null,
    "pct_owned": 0.1,
    "status": "FREEAGENT"
   },
@@ -4684,7 +4684,7 @@
     "espn_id": "5081397",
     "injury_status": "NORMAL",
     "proj": 8.74,
-    "pct_owned": 45.9,
+    "pct_owned": 46.0,
     "slot": "RB",
     "actual": 8.6
    },
@@ -4695,7 +4695,7 @@
     "espn_id": "4696044",
     "injury_status": "NORMAL",
     "proj": 5.96,
-    "pct_owned": 65.7,
+    "pct_owned": 65.8,
     "slot": "BN",
     "actual": 1.0
    },
@@ -4706,7 +4706,7 @@
     "espn_id": "5083754",
     "injury_status": "NORMAL",
     "proj": 8.01,
-    "pct_owned": 20.8,
+    "pct_owned": 20.9,
     "slot": "BN",
     "actual": 0.0
    },
@@ -4739,7 +4739,7 @@
     "espn_id": "4837248",
     "injury_status": "NORMAL",
     "proj": 26.33,
-    "pct_owned": 70.1,
+    "pct_owned": 70.2,
     "slot": "QB",
     "actual": 11.24
    },
