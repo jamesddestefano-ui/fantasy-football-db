@@ -1,11 +1,11 @@
 {
  "league": "mongo",
- "observed_at": "2027-01-01T11:13:02Z",
+ "observed_at": "2027-01-02T11:11:22Z",
  "season": 2026,
  "authority": "ESPN transaction log (read-only). Completed (EXECUTED) rows are ownership evidence; ingest into data/imports is a separate reviewed step.",
  "raw_type_counts": {
   "DRAFT": 192,
-  "FREEAGENT": 177,
+  "FREEAGENT": 179,
   "FUTURE_ROSTER": 45,
   "ROSTER": 744,
   "TRADE_DECLINE": 1,
@@ -11648,7 +11648,7 @@
      "espn_id": "3886598",
      "name": "Jauan Jennings",
      "position": "WR",
-     "nfl_team": "FA",
+     "nfl_team": "WAS",
      "from_team_id": 0,
      "to_team_id": 10
     }
@@ -14119,6 +14119,70 @@
      "position": "D/ST",
      "nfl_team": "LAC",
      "from_team_id": 13,
+     "to_team_id": 0
+    }
+   ]
+  },
+  {
+   "id": "759076b2-629b-4079-b743-9ee92e0e1c7c",
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "team_id": 10,
+   "team": "Bills Mafia",
+   "bid": 0,
+   "scoring_period": 17,
+   "processed_at": "2027-01-02T00:46:28Z",
+   "adds": [
+    {
+     "type": "ADD",
+     "espn_id": "4685397",
+     "name": "Jordan James",
+     "position": "RB",
+     "nfl_team": "SF",
+     "from_team_id": 0,
+     "to_team_id": 10
+    }
+   ],
+   "drops": [
+    {
+     "type": "DROP",
+     "espn_id": "5123663",
+     "name": "Isaac TeSlaa",
+     "position": "WR",
+     "nfl_team": "DET",
+     "from_team_id": 10,
+     "to_team_id": 0
+    }
+   ]
+  },
+  {
+   "id": "5e5c0753-3539-4867-af1d-e8fd3f71b9b5",
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "team_id": 10,
+   "team": "Bills Mafia",
+   "bid": 0,
+   "scoring_period": 17,
+   "processed_at": "2027-01-02T00:47:48Z",
+   "adds": [
+    {
+     "type": "ADD",
+     "espn_id": "4239934",
+     "name": "AJ Dillon",
+     "position": "RB",
+     "nfl_team": "PHI",
+     "from_team_id": 0,
+     "to_team_id": 10
+    }
+   ],
+   "drops": [
+    {
+     "type": "DROP",
+     "espn_id": "4569559",
+     "name": "Devaughn Vele",
+     "position": "WR",
+     "nfl_team": "NO",
+     "from_team_id": 10,
      "to_team_id": 0
     }
    ]
