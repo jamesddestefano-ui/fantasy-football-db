@@ -1,1 +1,104 @@
-PLACEHOLDER_LATEST
+{
+  "league": "mongo",
+  "espn_league_id": "1470431049",
+  "espn_team_id": 2,
+  "team": "Tom Brady of Ass / JDD",
+  "pulse_id": "mongo-grok-pulse-2027-01-02T051500Z",
+  "generated_at": "2027-01-02T05:05:00Z",
+  "completed_at": "2027-01-02T05:15:00Z",
+  "week": 17,
+  "season": 2026,
+  "run_type": "overnight_12am_et",
+  "source_status": {
+    "official_nfl_team": "OK",
+    "beat_reporting": "OK",
+    "x_direct": "LIMITED",
+    "experts": "OK",
+    "analytics": "LIMITED"
+  },
+  "scope": {
+    "repository": "jamesddestefano-ui/fantasy-football-db",
+    "branch": "main",
+    "internal_league_id": "mongo",
+    "intelligence_only": true,
+    "sparta_touched": false,
+    "dfs_touched": false,
+    "props_touched": false
+  },
+  "roster_context": {
+    "source": "Authenticated ESPN snapshot data/espn_api/latest.json observed_at 2027-01-01T11:13:02Z. FAAB remaining $27. Record 4-10-0. Roster 16 players (Tre Tucker and Panthers D/ST on roster). Intelligence only. Overnight Saturday Jan 2 ~12:15 AM ET. Post-Week 16, Week 17 prep. No ownership or FAAB change by this Pulse.",
+    "faab_remaining": 27,
+    "roster_count": 16,
+    "record": "4-10-0",
+    "current_roster_names": ["Bijan Robinson", "CeeDee Lamb", "Tetairoa McMillan", "Luther Burden III", "Josh Downs", "Dylan Sampson", "Kaelon Black", "Ryan Flournoy", "Chig Okonkwo", "Sam Darnold", "Fernando Mendoza", "Pat Freiermuth", "Austin Ekeler", "Jets D/ST", "Tre Tucker", "Panthers D/ST"]
+  },
+  "player_signals": [
+    {
+      "player": "CeeDee Lamb",
+      "team": "DAL",
+      "status": "ATTRIBUTED_REPORT",
+      "summary": "Remains in concussion protocol. DNP on Friday Jan 1 (third consecutive after Wed/Thu DNP). HC Brian Schottenheimer stated Friday he does not expect Lamb to make enough progress to play Week 17 vs Giants. Officially listed as DOUBTFUL on final injury report. Experts and beat reports confirm high unlikelihood of playing. Status TBD only if late clearance, but not expected.",
+      "mongo_impact": "OWNED WR (bench). Elevated to doubtful / not expected to play Week 17. Increases role for owned Ryan Flournoy. Intelligence only.",
+      "urgency": "HIGH",
+      "availability": "OWNED",
+      "sources": ["Friday practice report DNP via multiple beat/NFL.com", "HC Schottenheimer Friday comments via Cowboys.com/Tommy Yarrish, Fort Worth Star-Telegram/Nick Harris, Schefter", "Final injury report DOUBTFUL via Jon Machota/The Athletic, RotoWire, NBC Sports"]
+    },
+    {
+      "player": "Bijan Robinson",
+      "team": "ATL",
+      "status": "ATTRIBUTED_REPORT",
+      "summary": "Full participant all week (Wed-Fri). No injury designation for Week 17 vs Saints. Cleared to play after knee (bursa sac, no structural). Player and team confirmation of availability.",
+      "mongo_impact": "OWNED RB. Confirmed available and expected to play Week 17. Intelligence only.",
+      "urgency": "LOW",
+      "availability": "OWNED",
+      "sources": ["Friday game designations / no designation via Falcons.com, RotoWire, ESPN"]
+    },
+    {
+      "player": "Pat Freiermuth",
+      "team": "PIT",
+      "status": "ATTRIBUTED_REPORT",
+      "summary": "Upgraded to full practice participation on Friday Jan 1. Off the Week 17 injury report / no designation for game at Titans. Cleared for return after missing Week 16 (knee/hamstring).",
+      "mongo_impact": "OWNED TE. Confirmed available for Week 17. Intelligence only.",
+      "urgency": "LOW",
+      "availability": "OWNED",
+      "sources": ["Friday full practice and off report via ESPN Brooke Pryor, RotoWire, Steelers.com"]
+    },
+    {
+      "player": "Ryan Flournoy",
+      "team": "DAL",
+      "status": "EXPERT_OPINION",
+      "summary": "Primary Dallas WR contingency with CeeDee Lamb listed doubtful / not expected to play due to concussion protocol. Experts flag elevated target share and WR3/flex upside vs Giants. No injury.",
+      "mongo_impact": "OWNED WR. Elevated watch for larger role Week 17. Intelligence only.",
+      "urgency": "MEDIUM",
+      "availability": "OWNED",
+      "sources": ["Expert analysis (DraftSharks, RotoWire, NBC Sports) tied to Lamb doubtful status"]
+    }
+  ],
+  "waiver_signals": [],
+  "lineup_signals": [
+    {
+      "type": "overnight_12am_post_friday_designations",
+      "status": "ATTRIBUTED_REPORT",
+      "summary": "Friday Jan 1 practice and final designations: CeeDee Lamb DNP Friday + HC does not expect to play + listed DOUBTFUL. Bijan Robinson no designation / cleared to play. Pat Freiermuth full Friday + off report / cleared. Lineup: treat Lamb as unlikely; Bijan and Freiermuth available. Intelligence only.",
+      "urgency": "HIGH"
+    }
+  ],
+  "expert_signals": [
+    {
+      "topic": "Week 17 injury designations for owned players after Friday reports",
+      "status": "ATTRIBUTED_REPORT",
+      "summary": "Material updates from Friday: Lamb third DNP + HC Schottenheimer does not expect play + DOUBTFUL designation. Bijan no designation after full week of practice. Freiermuth full Friday and cleared (off report). Experts highlight Flournoy role increase if Lamb sits. No ownership change required. Intelligence only.",
+      "mongo_impact": "Owned Lamb availability risk confirmed elevated to doubtful; Bijan and Freiermuth looking solid for Week 17. Intelligence only."
+    }
+  ],
+  "material_changes": [
+    "CeeDee Lamb: Friday DNP (third straight), HC does not expect to play, officially DOUBTFUL for Week 17 (upgraded certainty from prior 'unlikely pending Friday').",
+    "Bijan Robinson: No injury designation / cleared to play Week 17 after full practices.",
+    "Pat Freiermuth: Full practice Friday, off injury report / cleared for Week 17 return."
+  ],
+  "no_material_change": false,
+  "summary": "12:00 AM ET overnight Jan 2 refresh (post-Week 16, Week 17 prep). Material changes from Friday practice/designations: CeeDee Lamb DNP Friday + HC Schottenheimer does not expect him to play + listed DOUBTFUL. Bijan Robinson no designation / cleared after full week. Pat Freiermuth full Friday + off report / cleared. ESPN snapshot updated to 2027-01-01T11:13:02Z: record 4-10-0, roster 16 including Tre Tucker and Panthers D/ST, FAAB $27 holds. No ownership/FAAB/lineup action. Intelligence only.",
+  "prior_pulse_id": "mongo-grok-pulse-2027-01-01T092000Z",
+  "prior_completed_at": "2027-01-01T09:20:00Z",
+  "source_status_notes": "Official NFL/team and beat reporting OK (Friday practice reports and final designations published). x_direct LIMITED. Experts OK. Analytics LIMITED. ESPN ownership snapshot 2027-01-01T11:13:02Z authoritative for current roster/record/FAAB; no ownership change by this Pulse."
+}
